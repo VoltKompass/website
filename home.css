@@ -435,3 +435,13 @@
   .beratung-fakten{grid-template-columns:1fr}
   .beratung-box .hero-ctas .btn{flex:1 1 100%;justify-content:center}
 }
+
+/* Feste Links zu den Schaltplan-Seiten unter dem Schnellfinder */
+.pf-seiten{margin-top:22px}
+.pf-seiten h3{margin:0 0 12px;font-size:1rem;color:var(--text-2);font-weight:600}
+.sp-links{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.sp-links a{display:inline-block;padding:7px 13px;border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);text-decoration:none;font-size:.9rem}
+.sp-links a:hover{border-color:rgba(230,178,0,.55);color:#fff}
+.pf-detail{margin:12px 0 0;font-size:.9rem}
+.pf-detail a{color:var(--text-2)}
+.pf-detail a:hover{color:#fff}

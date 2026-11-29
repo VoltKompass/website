@@ -30,7 +30,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css?v=20261028-2" />
 <link rel="stylesheet" href="theme.css?v=20261127-2" />
-<link rel="stylesheet" href="home.css?v=20261127-4" />
+<link rel="stylesheet" href="home.css?v=20261129-1" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -92,7 +92,7 @@
         "priceCurrency": "EUR",
         "lowPrice": "15",
         "highPrice": "18",
-        "offerCount": "60",
+        "offerCount": "90",
         "availability": "https://schema.org/InStock"
       }
     },
@@ -332,7 +332,7 @@
 
   <div class="wrap">
     <div class="hero-meta" id="heroMeta">
-      <div><b>60</b><span>Fertige Pläne</span></div>
+      <div><b>90</b><span>Fertige Pläne</span></div>
       <div><b>ab 15 €</b><span>Sofort-Download als PDF</span></div>
       <div><b>18+</b><span>Jahre Elektrotechnik</span></div>
     </div>
@@ -355,11 +355,15 @@
         <span class="eyebrow">Schnellfinder</span>
         <h2>In 4 Klicks zu <span class="accent">deinem Plan</span></h2>
       </div>
-      <p>Wähle, was in dein Fahrzeug soll. Du siehst sofort, welcher der <b id="pfAnzahl">60</b> fertigen Pläne passt und was er kostet.</p>
+      <p>Wähle, was in dein Fahrzeug soll. Du siehst sofort, welcher der <b id="pfAnzahl">90</b> fertigen Pläne passt und was er kostet.</p>
     </div>
     <div class="pf-box reveal">
       <div class="pf-fragen" id="pfFragen"></div>
       <div class="pf-ergebnis" id="pfErgebnis" aria-live="polite"></div>
+    </div>
+    <div class="pf-seiten reveal">
+      <h3>Alle Schaltpläne zum Selbstausbau nach Akku, Wechselrichter, Solar und Ladebooster</h3>
+      <ul class="sp-links"><li><a href="/schaltplan/akku-100ah.html">100 Ah LiFePO4</a></li><li><a href="/schaltplan/akku-200ah.html">200 Ah LiFePO4</a></li><li><a href="/schaltplan/akku-320ah.html">320 Ah LiFePO4</a></li><li><a href="/schaltplan/akku-640ah.html">640 Ah LiFePO4</a></li><li><a href="/schaltplan/ohne-wechselrichter.html">Nur 12 V ohne Wechselrichter</a></li><li><a href="/schaltplan/wechselrichter-1000w.html">1000 W Wechselrichter</a></li><li><a href="/schaltplan/wechselrichter-1500w.html">1500 W Wechselrichter</a></li><li><a href="/schaltplan/wechselrichter-2000w.html">2000 W Wechselrichter</a></li><li><a href="/schaltplan/wechselrichter-3000w.html">3000 W Wechselrichter</a></li><li><a href="/schaltplan/solar-100w.html">100 W Solar</a></li><li><a href="/schaltplan/solar-200w.html">200 W Solar</a></li><li><a href="/schaltplan/solar-300w.html">300 W Solar</a></li><li><a href="/schaltplan/ladebooster-30a.html">30 A Ladebooster</a></li><li><a href="/schaltplan/ladebooster-50a.html">50 A Ladebooster</a></li></ul>
     </div>
   </div>
 </section>
@@ -947,6 +951,7 @@
           <a class="btn btn-primary" href="stromlaufplaene.html?plan=${slug(p)}">Plan ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           ${p.digistore ? `<a class="btn btn-ghost" href="${kaufLink(p)}" target="_blank" rel="noopener">Direkt kaufen</a>` : ''}
         </div>
+        <p class="pf-detail"><a href="/schaltplan/wohnmobil-${p.akku}ah-lifepo4-${p.inverter ? p.inverter + 'w-wechselrichter' : '12v-ohne-wechselrichter'}.html#solar${p.solar}-booster${p.booster}">Schaltplan mit allen Werten ansehen →</a></p>
       </div>`;
     if (p.vorschau) pfKarussell(document.querySelector('#pfErgebnis .pf-3d'), p);
   }
