@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kabelrechner und Sicherungsrechner fürs Wohnmobil | VoltKompass</title>
+  <meta name="description" content="Kostenlose Rechner für die Wohnmobil-Elektrik: Kabelrechner für Querschnitt, Länge, Strom und Spannungsabfall bei 12, 24 und 48 Volt und Sicherungsrechner für die passende Sicherung zu Kabel oder Gerät.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://voltkompass.com/rechner.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="VoltKompass">
+  <meta property="og:title" content="Kabelrechner und Sicherungsrechner fürs Wohnmobil | VoltKompass">
+  <meta property="og:description" content="Kabelquerschnitt und Sicherung für deine Wohnmobil-Elektrik berechnen.">
+  <meta property="og:url" content="https://voltkompass.com/rechner.html">
+  <meta property="og:image" content="https://voltkompass.com/assets/blog/kabelquerschnitt-kabelrechner/1120-ampere-70mm2-titelbild.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261028-2">
+  <link rel="stylesheet" href="blog.css?v=20260730-1">
+<link rel="stylesheet" href="theme.css?v=20261127-2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="alternate icon" href="/favicon.ico" sizes="any">
+
+  <style>
+    /* Erzeugt von werkzeuge/rechner_seite.py: nicht von Hand ändern */
+
+    /* Nur auf dieser Seite: Sicherungsrechner, Strom-Animation, Tabelle */
+    .blog-wrap > h3{margin-top:44px;margin-bottom:14px}
+    .chapter-list{columns:2;column-gap:28px;padding-left:1.1em}
+    .chapter-list li{margin:0 0 6px;break-inside:avoid}
+
+    .calc{margin:28px 0 8px;border:1px solid var(--line-2);border-radius:var(--radius);background:linear-gradient(180deg,rgba(230,178,0,.06),rgba(255,255,255,.015) 40%),var(--ink-2);padding:26px;box-shadow:var(--shadow)}
+    .calc-step{margin:0 0 20px}
+    .calc-step > b{display:block;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+    .seg{display:flex;flex-wrap:wrap;gap:8px}
+    .seg label{position:relative;cursor:pointer}
+    .seg input{position:absolute;opacity:0;pointer-events:none}
+    .seg span{display:inline-flex;align-items:center;gap:6px;padding:11px 16px;border-radius:12px;border:1px solid var(--line-2);background:rgba(0,0,0,.22);font-size:.95rem;font-weight:600;color:var(--text-2);transition:border-color .2s,background .2s,color .2s}
+    .seg input:checked + span{border-color:var(--gold);background:rgba(230,178,0,.13);color:#fff}
+    .seg input:focus-visible + span{outline:2px solid var(--gold-hi);outline-offset:2px}
+    .seg-big span{font-family:"Orbitron",var(--font);font-size:1.05rem;padding:12px 22px}
+    .calc-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-bottom:6px}
+    .calc-field{display:flex;flex-direction:column;gap:6px}
+    .calc-field[hidden]{display:none}
+    .calc-field label{font-size:.82rem;font-weight:600;color:var(--text-2)}
+    .calc-field .inp{display:flex;align-items:stretch;border:1px solid var(--line-2);border-radius:12px;background:rgba(0,0,0,.28);overflow:hidden;transition:border-color .2s}
+    .calc-field .inp:focus-within{border-color:var(--gold)}
+    .calc-field input,.calc-field select{flex:1;min-width:0;padding:13px 14px;border:0;background:transparent;color:var(--text);font:inherit;font-size:1rem}
+    .calc-field select{appearance:none;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--gold) 50%),linear-gradient(135deg,var(--gold) 50%,transparent 50%);background-position:calc(100% - 18px) 55%,calc(100% - 12px) 55%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
+    .calc-field select option{background:#0e1626;color:#e9eef7}
+    .calc-field input:focus,.calc-field select:focus{outline:none}
+    .calc-field .unit{display:flex;align-items:center;padding:0 14px;color:var(--mute);font-size:.9rem;border-left:1px solid var(--line);background:rgba(255,255,255,.03)}
+    .calc-field .unit-toggle{display:flex;border-left:1px solid var(--line)}
+    .calc-field .unit-toggle button{border:0;background:transparent;color:var(--mute);font:inherit;font-size:.88rem;font-weight:600;padding:0 12px;cursor:pointer}
+    .calc-field .unit-toggle button[aria-pressed="true"]{background:rgba(230,178,0,.16);color:var(--gold-hi)}
+    .calc-field small{color:var(--mute);font-size:.78rem;line-height:1.4}
+    .calc-result{margin-top:22px;border-top:1px solid var(--line-2);padding-top:22px}
+    .calc-main{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 14px}
+    .calc-main .lbl{width:100%;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+    .calc-main .big{font-family:"Orbitron",var(--font);font-size:clamp(2rem,6vw,3.1rem);font-weight:800;color:var(--gold);line-height:1.05}
+    .calc-main .sub{color:var(--text-2);font-size:1rem}
+    .calc-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}
+    .calc-kpis div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(0,0,0,.2)}
+    .calc-kpis span{display:block;font-size:.74rem;color:var(--mute);margin-bottom:4px}
+    .calc-kpis strong{font-size:1.08rem;color:#fff;font-weight:600}
+    .calc-msgs{display:grid;gap:8px;margin-top:14px}
+    .calc-msg{border-radius:12px;padding:11px 14px;font-size:.92rem;line-height:1.45;border:1px solid}
+    .calc-msg.ok{border-color:rgba(74,222,128,.35);background:rgba(74,222,128,.08);color:#c8f5d8}
+    .calc-msg.warn{border-color:rgba(251,146,60,.45);background:rgba(251,146,60,.09);color:#fed7aa}
+    .calc-msg.bad{border-color:rgba(248,113,113,.5);background:rgba(248,113,113,.1);color:#fecaca}
+    .calc-msg.info{border-color:rgba(106,180,240,.35);background:rgba(106,180,240,.08);color:#cfe6fb}
+    .calc-overview{margin-top:20px}
+    .calc-overview summary{cursor:pointer;font-weight:600;color:var(--text-2);padding:6px 0}
+    .calc-table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:10px}
+    .calc-table th,.calc-table td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+    .calc-table th:first-child,.calc-table td:first-child{text-align:left}
+    .calc-table thead th{color:var(--mute);font-weight:600;font-size:.78rem}
+    .calc-table tr.is-rec td{background:rgba(230,178,0,.12);color:#fff;font-weight:600}
+    .calc-table .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+    .calc-table .dot.g{background:#4ade80}.calc-table .dot.o{background:#fb923c}.calc-table .dot.r{background:#f87171}
+    .calc-wrap-table{overflow-x:auto}
+    .calc-foot{margin-top:16px;font-size:.8rem;color:var(--mute);line-height:1.5}
+
+    .calc-modehint{display:block;margin-top:10px;color:var(--mute);font-size:.84rem;line-height:1.45}
+    .calc-field small a{color:var(--gold-hi)}
+    .calc-field select option:disabled{color:#5b6577}
+    .calc-main .big.is-bad{color:#f87171}
+    .formula{font-family:"Orbitron",var(--font);font-size:clamp(1.1rem,3.4vw,1.5rem);font-weight:800;color:var(--gold);margin:14px 0;letter-spacing:.02em}
+    .blog-quote{margin:18px 0;padding:16px 18px;border-left:3px solid var(--gold);background:rgba(230,178,0,.07);border-radius:0 12px 12px 0;color:#fff;font-size:1.02rem;line-height:1.55}
+    .blog-quote cite{display:block;margin-top:8px;color:var(--mute);font-size:.8rem;font-style:normal}
+    .sk-table td.g{color:var(--gold-hi);font-weight:600}
+    .sk-table tr.hl th,.sk-table tr.hl td{background:rgba(230,178,0,.13);color:#fff}
+
+    .sim{margin:20px 0 4px;border:1px solid var(--line-2);border-radius:16px;background:radial-gradient(120% 140% at 50% 0%,rgba(230,178,0,.06),rgba(0,0,0,.25) 60%);padding:14px 14px 16px;transition:box-shadow .4s}
+    .sim.is-hot{box-shadow:0 0 0 1px rgba(248,113,113,.45),0 0 40px rgba(248,113,113,.18) inset}
+    .sim-svg{display:block;width:100%;height:auto}
+    .sim-cable-plus{stroke:#c8312f;fill:none;stroke-linecap:round;transition:stroke .4s}
+    .sim-cable-minus{stroke:#2a2f38;fill:none;stroke-linecap:round}
+    .sim-glow{stroke:#fb923c;fill:none;stroke-linecap:round;opacity:0;transition:opacity .5s,stroke .4s}
+    .sim-flow{stroke:rgba(255,255,255,.85);fill:none;stroke-linecap:round;stroke-dasharray:3 17;transition:opacity .3s}
+    .sim-fuse{fill:#2a2410;stroke:var(--gold);stroke-width:2}
+    .sim-fusewire{stroke:#f6d46a;stroke-width:3;fill:none;transition:opacity .2s}
+    #sr-gFuse.is-broken .sim-fusewire{stroke-dasharray:16 14 60;stroke:#7a6420}
+    .sim-spark{transition:opacity .2s}
+    .sim-t{fill:#e9eef7;font:600 15px var(--body,Inter,sans-serif)}
+    .sim-ts{font-size:13px;font-weight:500;fill:#c3cddd}
+    .sim-tc{text-anchor:middle}
+    .sim-gold{fill:var(--gold-hi,#f6d46a)}
+    .sim-mute{fill:#8b97ab}
+    .sim-good{fill:#86efac}
+    .sim-bad{fill:#fca5a5;font-weight:700}
+    .sim-ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .sim-btn{border:1px solid var(--line-2);background:rgba(0,0,0,.25);color:var(--text-2);font:inherit;font-size:.86rem;font-weight:600;padding:9px 13px;border-radius:10px;cursor:pointer}
+    .sim-btn[aria-pressed="true"]{border-color:var(--gold);background:rgba(230,178,0,.13);color:#fff}
+    .sim-btn:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+    .sim-note{margin:10px 2px 0;font-size:.9rem;color:var(--text-2);line-height:1.5;min-height:2.9em}
+    .bars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:end;height:150px;margin-top:14px;padding:0 6px;border-bottom:1px solid var(--line-2)}
+    .bar{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+    .bar i{display:block;width:min(70px,80%);border-radius:8px 8px 0 0;transition:height .5s ease}
+    .bar span{position:absolute;bottom:-22px;font-size:.78rem;color:var(--mute)}
+    .bar b{order:-1;margin-bottom:4px;font-size:.85rem;color:#fff}
+    .b-dev i{background:linear-gradient(180deg,#8cc8f5,#4a95d6)}
+    .b-fuse i{background:linear-gradient(180deg,#f6d46a,#c99a00)}
+    .b-cab i{background:linear-gradient(180deg,#fdba74,#ea7a2a)}
+    #sr-bars{margin-bottom:26px}
+    @media (prefers-reduced-motion: reduce){.bar i,.sim-glow,.sim-cable-plus{transition:none}}
+    @media (max-width:600px){
+      .sim{padding:10px 8px 14px}
+      .sim-t{font-size:24px}
+      .sim-ts{font-size:21px}
+      #sr-tState,#sr-tFlow{display:none}
+      .sim-note{font-size:.88rem}
+      .bars{height:130px}
+      .calc-kpis{grid-template-columns:1fr 1fr}
+    }
+
+    @media (max-width:760px){
+      .calc{padding:18px}
+      .chapter-list{columns:1}
+      .amm-row{grid-template-columns:64px 1fr}
+    }
+  
+    /* Rechner-Seite: Umschalter */
+    .rechner-kopf{padding:clamp(28px,4vw,48px) 0 8px}
+    .rechner-kopf h1{margin:10px 0 12px}
+    .rechner-tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 0}
+    .rechner-tab{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 20px;border-radius:16px;border:1px solid var(--line-2);background:rgba(0,0,0,.22);color:var(--text-2);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+    .rechner-tab b{font-family:"Orbitron",var(--font);font-size:clamp(1rem,2.4vw,1.25rem);color:#fff}
+    .rechner-tab span{font-size:.88rem;color:var(--mute)}
+    .rechner-tab[aria-selected="true"]{border-color:var(--gold);background:rgba(230,178,0,.12)}
+    .rechner-tab[aria-selected="true"] b{color:var(--gold)}
+    .rechner-tab:focus-visible{outline:2px solid var(--gold-hi);outline-offset:2px}
+    .rechner-panel{padding:8px 0 clamp(40px,5vw,72px)}
+    .rechner-panel[hidden]{display:none}
+    .rechner-panel .calc{margin-top:18px}
+    .rechner-panel h2{margin:18px 0 6px;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+    .rechner-panel .blog-intro{margin:0}
+    @media (max-width:560px){.rechner-tab{padding:12px 14px}.rechner-tab span{display:none}}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://voltkompass.com/rechner.html#page",
+    "name": "Kabelrechner und Sicherungsrechner fürs Wohnmobil",
+    "url": "https://voltkompass.com/rechner.html",
+    "inLanguage": "de-DE",
+    "publisher": {"@id": "https://voltkompass.com/#organization"},
+    "hasPart": [
+      {"@type": "WebApplication", "name": "Kabelrechner", "applicationCategory": "UtilityApplication", "operatingSystem": "Browser", "url": "https://voltkompass.com/rechner.html#kabel", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+      {"@type": "WebApplication", "name": "Sicherungsrechner", "applicationCategory": "UtilityApplication", "operatingSystem": "Browser", "url": "https://voltkompass.com/rechner.html#sicherung", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
+    ],
+    "breadcrumb": {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://voltkompass.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Rechner", "item": "https://voltkompass.com/rechner.html"}
+      ]
+    }
+  }
+  </script>
+</head>
+<body class="blog-page">
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html#top" class="brand"><img class="brand-mark" src="compass.svg" alt="" width="28" height="28" /><span><span class="v">Volt</span><span class="k">Kompass</span></span></a>
+    <ul>
+      <li><a href="index.html#planfinder">Plan finden</a></li>
+      <li><a href="index.html#inhalt">Was drin ist</a></li>
+      <li><a href="rechner.html">Rechner</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="index.html#ueber">Über mich</a></li>
+      <li><a href="einkaufsliste.html">Einkaufsliste</a></li>
+      <li><a href="index.html#beratung">Beratung</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="einkaufsliste.html" class="nav-blog-mobile nav-einkauf" aria-label="Einkaufsliste" title="Einkaufsliste"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.6l2.4 11.2a2 2 0 0 0 2 1.6h8.1a2 2 0 0 0 2-1.5L21.5 7H6"/></svg></a>
+      <a href="blog.html" class="nav-blog-mobile">Blog</a>
+      <a href="index.html#beratung" class="nav-blog-mobile">Beratung</a>
+      <a href="stromlaufplaene.html" class="cta">Stromlaufpläne →</a>
+    </div>
+  </div>
+</header>
+
+  <main>
+    <section class="rechner-kopf">
+      <div class="blog-wrap">
+        <nav class="blog-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html#top">Startseite</a>
+          <span>/</span>
+          <span>Rechner</span>
+        </nav>
+        <h1>Rechner für deine Wohnmobil-Elektrik</h1>
+        <p class="blog-lead">Wähle den Rechner aus, den du gerade brauchst.</p>
+        <div class="rechner-tabs" role="tablist" aria-label="Rechner auswählen">
+          <button type="button" class="rechner-tab" role="tab" id="tab-kabel" aria-controls="kabel" aria-selected="true"><b>Kabelrechner</b><span>Querschnitt, Länge, Strom, Spannungsabfall</span></button>
+          <button type="button" class="rechner-tab" role="tab" id="tab-sicherung" aria-controls="sicherung" aria-selected="false" tabindex="-1"><b>Sicherungsrechner</b><span>Passende Sicherung zu Kabel oder Gerät</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="rechner-panel" id="kabel" role="tabpanel" aria-labelledby="tab-kabel">
+      <div class="blog-wrap">
+        <h2>Kabelrechner</h2>
+        <p class="blog-intro">Wähle aus, was du wissen willst, und gib die anderen Werte ein. Der Rechner prüft immer beides: den Spannungsabfall in Plus und Minus und die Wärmegrenze des Kabels.</p>
+        <div class="calc" id="kabelrechner" aria-label="Kabelrechner">
+            <div class="calc-step">
+              <b>1 · Was willst du berechnen?</b>
+              <div class="seg" role="radiogroup" aria-label="Berechnungsart">
+                <label><input type="radio" name="mode" value="querschnitt" checked><span>Querschnitt</span></label>
+                <label><input type="radio" name="mode" value="laenge"><span>Maximale Länge</span></label>
+                <label><input type="radio" name="mode" value="strom"><span>Maximaler Strom</span></label>
+                <label><input type="radio" name="mode" value="abfall"><span>Spannungsabfall</span></label>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <b>2 · Systemspannung</b>
+              <div class="seg seg-big" role="radiogroup" aria-label="Systemspannung">
+                <label><input type="radio" name="sys" value="12" checked><span>12 V</span></label>
+                <label><input type="radio" name="sys" value="24"><span>24 V</span></label>
+                <label><input type="radio" name="sys" value="48"><span>48 V</span></label>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <b>3 · Deine Werte</b>
+              <div class="calc-fields">
+                <div class="calc-field" data-for="querschnitt laenge abfall">
+                  <label for="inI" id="lblI">Strom</label>
+                  <div class="inp">
+                    <input id="inI" type="text" inputmode="decimal" value="100" autocomplete="off">
+                    <div class="unit-toggle" role="group" aria-label="Einheit">
+                      <button type="button" data-unit="A" aria-pressed="true">A</button>
+                      <button type="button" data-unit="W" aria-pressed="false">W</button>
+                    </div>
+                  </div>
+                  <small id="hintI">Dauerstrom, der durch das Kabel fließt.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt laenge abfall" id="fieldEta" hidden>
+                  <label for="inEta">Wirkungsgrad des Geräts</label>
+                  <div class="inp"><input id="inEta" type="text" inputmode="decimal" value="100" autocomplete="off"><span class="unit">%</span></div>
+                  <small>Beim Wechselrichter laut Datenblatt, z. B. 90 %. Sonst 100 lassen.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt strom abfall">
+                  <label for="inL">Abstand Batterie → Gerät</label>
+                  <div class="inp"><input id="inL" type="text" inputmode="decimal" value="2" autocomplete="off"><span class="unit">m</span></div>
+                  <small>Einfacher Weg. Plus und Minus rechnet der Rechner doppelt.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt laenge strom abfall">
+                  <label for="inK">Kabeltyp</label>
+                  <div class="inp"><select id="inK">
+                    <option value="pvc" selected>PVC, Leiter bis 70 °C (wie meine Tabelle)</option>
+                    <option value="sgx">SGX-Batteriekabel, Leiter bis 125 °C</option>
+                  </select></div>
+                  <small id="hintK">Normales flexibles Kupferkabel mit PVC-Isolierung.</small>
+                </div>
+                <div class="calc-field" data-for="laenge strom abfall">
+                  <label for="inA">Querschnitt</label>
+                  <div class="inp"><select id="inA" aria-label="Querschnitt"></select></div>
+                  <small>Flexibles Kupferkabel, feindrähtig.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt laenge strom abfall">
+                  <label for="inDU">Erlaubter Spannungsabfall</label>
+                  <div class="inp"><input id="inDU" type="text" inputmode="decimal" value="0,3" autocomplete="off"><span class="unit">Volt</span></div>
+                  <small id="hintDU">Mein Richtwert bei 12 Volt: 0,3 Volt, Plus und Minus zusammen.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt laenge strom abfall">
+                  <label for="inUb">Batteriespannung</label>
+                  <div class="inp"><input id="inUb" type="text" inputmode="decimal" value="12,8" autocomplete="off"><span class="unit">Volt</span></div>
+                  <small>LiFePO4-Nennspannung. Für Blei-Batterien z. B. 12 Volt eintragen.</small>
+                </div>
+                <div class="calc-field" data-for="querschnitt laenge strom abfall">
+                  <label for="inT">Kabeltemperatur</label>
+                  <div class="inp"><select id="inT">
+                    <option value="125" disabled>heiß, Leiter 125 °C (SGX an der Grenze)</option>
+                    <option value="70" selected>warm, Leiter 70 °C (wie meine Tabelle)</option>
+                    <option value="20">kalt, Leiter 20 °C</option>
+                  </select></div>
+                  <small id="hintT">Warmes Kupfer hat rund 20 % mehr Widerstand.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-result" aria-live="polite">
+              <div class="calc-main">
+                <span class="lbl" id="resLbl">Ergebnis</span>
+                <span class="big" id="resBig">–</span>
+                <span class="sub" id="resSub"></span>
+              </div>
+              <div class="calc-kpis" id="resKpis"></div>
+              <div class="calc-msgs" id="resMsgs"></div>
+              <details class="calc-overview" open>
+                <summary id="ovTitle">Alle Querschnitte im Vergleich</summary>
+                <div class="calc-wrap-table"><table class="calc-table" id="ovTable"></table></div>
+              </details>
+              <p class="calc-foot">Grundlage: Kupfer, feindrähtig (Klasse 5), Leiterwiderstand nach EN 60228. Wärmegrenze als Planwert für eine einadrige PVC-Leitung mit 70 °C Leitertemperatur, einzeln und frei verlegt, Staufach bis 40 °C (DIN VDE 0298-4 Tab. 11 × 0,87, mit Reserve abgerundet). SGX bis 125 °C: eigene Rechnung, höchstens die FraRon-Angabe, × 0,94 für 40 °C. Im Bündel, im Schutzrohr oder bei mehr Wärme ist sie niedriger. Kabelschuhe, Sicherungen und Schalter sind nicht eingerechnet. Richtwerte zur Orientierung, keine Installationsanleitung. Die Anleitung deines Geräts geht immer vor.</p>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section class="rechner-panel" id="sicherung" role="tabpanel" aria-labelledby="tab-sicherung" hidden>
+      <div class="blog-wrap">
+        <h2>Sicherungsrechner</h2>
+        <p class="blog-intro">Wähle aus, wovon du ausgehst: von einem Kabel, das schon liegt, von einem Gerät, für das du Kabel und Sicherung suchst, oder von einer Sicherung, die der Hersteller vorschreibt.</p>
+        <div class="calc" id="sr-sicherungsrechner" aria-label="Sicherungsrechner">
+            <div class="calc-step">
+              <b>1 · Wovon gehst du aus?</b>
+              <div class="seg" role="radiogroup" aria-label="Ausgangspunkt">
+                <label><input type="radio" name="sr-mode" value="kabel" checked><span>Ich habe ein Kabel</span></label>
+                <label><input type="radio" name="sr-mode" value="geraet"><span>Ich habe ein Gerät</span></label>
+                <label><input type="radio" name="sr-mode" value="vorgabe"><span>Hersteller gibt Sicherung vor</span></label>
+              </div>
+              <small class="calc-modehint" id="sr-modeHint"></small>
+            </div>
+
+            <div class="calc-step">
+              <b>2 · Systemspannung</b>
+              <div class="seg seg-big" role="radiogroup" aria-label="Systemspannung">
+                <label><input type="radio" name="sr-sys" value="12" checked><span>12 V</span></label>
+                <label><input type="radio" name="sr-sys" value="24"><span>24 V</span></label>
+                <label><input type="radio" name="sr-sys" value="48"><span>48 V</span></label>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <b>3 · Kabel und Einbau</b>
+              <div class="calc-fields">
+                <div class="calc-field" data-for="kabel vorgabe">
+                  <label for="sr-inA">Querschnitt</label>
+                  <div class="inp"><select id="sr-inA"></select></div>
+                  <small>Kupfer, feindrähtig, einadrig (Plus und Minus als eigene Leitung).</small>
+                </div>
+                <div class="calc-field" data-for="vorgabe">
+                  <label for="sr-inN">Kabel parallel je Pol</label>
+                  <div class="inp"><select id="sr-inN">
+                    <option value="1" selected>1 Kabel</option>
+                    <option value="2">2 Kabel parallel</option>
+                  </select></div>
+                  <small>Große Wechselrichter haben oft je zwei Plus- und Minus-Anschlüsse.</small>
+                </div>
+                <div class="calc-field" data-for="kabel geraet vorgabe">
+                  <label for="sr-inTyp">Kabeltyp (Isolierung)</label>
+                  <div class="inp"><select id="sr-inTyp">
+                    <option value="pvc" selected>PVC, Leiter bis 70 °C (z. B. H07V-K)</option>
+                    <option value="sgx">SGX-Batteriekabel, Leiter bis 125 °C</option>
+                  </select></div>
+                  <small id="sr-hintTyp">Steht auf dem Kabel oder im Datenblatt.</small>
+                </div>
+                <div class="calc-field" data-for="kabel vorgabe" id="sr-fieldEigen" hidden>
+                  <label for="sr-inEigen">Belastbarkeit laut Datenblatt</label>
+                  <div class="inp"><input id="sr-inEigen" type="text" inputmode="decimal" value="" placeholder="z. B. 245" autocomplete="off"><span class="unit">A</span></div>
+                  <small>Gilt nur unter den Bedingungen, die im Datenblatt stehen. Der Rechner mindert hier nichts ab.</small>
+                </div>
+                <div class="calc-field" data-for="kabel geraet vorgabe" data-norm="1">
+                  <label for="sr-inUmg">Temperatur am Einbauort</label>
+                  <div class="inp"><select id="sr-inUmg">
+                    <option value="30" selected>30 °C (Normalwert der Kabelnorm)</option>
+                    <option value="40">40 °C (warmes Staufach)</option>
+                    <option value="50">50 °C (heißes Fach, neben Geräten)</option>
+                    <option value="60">60 °C</option>
+                  </select></div>
+                  <small>Die Luft rund ums Kabel, nicht die Außentemperatur.</small>
+                </div>
+                <div class="calc-field" data-for="kabel geraet vorgabe" data-norm="1">
+                  <label for="sr-inB">Verlegung</label>
+                  <div class="inp"><select id="sr-inB">
+                    <option value="1" selected>einzeln, frei verlegt</option>
+                    <option value="2">gebündelt mit 1 anderen Stromkreis / im Kabelkanal</option>
+                    <option value="3">gebündelt, 3 Stromkreise</option>
+                    <option value="4">gebündelt, 4 Stromkreise</option>
+                    <option value="6">gebündelt, 6 Stromkreise</option>
+                  </select></div>
+                  <small>Plus und Minus desselben Geräts zählen zusammen als ein Stromkreis.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-step">
+              <b id="sr-stepGeraet">4 · Gerät</b>
+              <div class="calc-fields">
+                <div class="calc-field" data-for="kabel geraet vorgabe">
+                  <label for="sr-inI" id="sr-lblI">Dauerstrom des Geräts</label>
+                  <div class="inp">
+                    <input id="sr-inI" type="text" inputmode="decimal" value="" autocomplete="off">
+                    <div class="unit-toggle" role="group" aria-label="Einheit">
+                      <button type="button" data-unit="A" aria-pressed="true">A</button>
+                      <button type="button" data-unit="W" aria-pressed="false">W</button>
+                    </div>
+                  </div>
+                  <small id="sr-hintI">Was das Gerät dauerhaft aus der Batterie zieht.</small>
+                </div>
+                <div class="calc-field" data-for="kabel geraet vorgabe" id="sr-fieldEta" hidden>
+                  <label for="sr-inEta">Wirkungsgrad des Geräts</label>
+                  <div class="inp"><input id="sr-inEta" type="text" inputmode="decimal" value="100" autocomplete="off"><span class="unit">%</span></div>
+                  <small>Beim Wechselrichter laut Datenblatt, z. B. 92 %. Sonst 100 lassen.</small>
+                </div>
+                <div class="calc-field" data-for="vorgabe">
+                  <label for="sr-inF">Sicherung laut Anleitung</label>
+                  <div class="inp"><input id="sr-inF" type="text" inputmode="decimal" value="400" autocomplete="off"><span class="unit">A</span></div>
+                  <small>Der Wert, den der Hersteller in der Anleitung nennt.</small>
+                </div>
+                <div class="calc-field" data-for="geraet">
+                  <label for="sr-inL">Abstand Batterie → Gerät (optional)</label>
+                  <div class="inp"><input id="sr-inL" type="text" inputmode="decimal" value="" placeholder="leer = nur Wärme" autocomplete="off"><span class="unit">m</span></div>
+                  <small>Mit Abstand prüft der Rechner auch den Spannungsabfall, wie im <a href="#kabel" data-tab-link="kabel">Kabelrechner</a>.</small>
+                </div>
+                <div class="calc-field" data-for="geraet" id="sr-fieldDU" hidden>
+                  <label for="sr-inDU">Erlaubter Spannungsabfall</label>
+                  <div class="inp"><input id="sr-inDU" type="text" inputmode="decimal" value="0,3" autocomplete="off"><span class="unit">Volt</span></div>
+                  <small id="sr-hintDU">Mein Richtwert bei 12 Volt: 0,3 Volt, Plus und Minus zusammen.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-result" aria-live="polite">
+              <div class="calc-main">
+                <span class="lbl" id="sr-resLbl">Ergebnis</span>
+                <span class="big" id="sr-resBig">–</span>
+                <span class="sub" id="sr-resSub"></span>
+              </div>
+              <div class="calc-kpis" id="sr-resKpis"></div>
+
+              <div class="sim" id="sr-sim">
+                <svg class="sim-svg" viewBox="0 0 760 230" role="img" aria-labelledby="sr-simTitle">
+                  <title id="sr-simTitle">Stromkreis: Batterie, Sicherung, Kabel und Gerät</title>
+                  <defs>
+                    <filter id="sr-simGlow" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="7"/></filter>
+                    <linearGradient id="sr-simBat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3445"/><stop offset="1" stop-color="#151b26"/></linearGradient>
+                  </defs>
+                  <!-- Minus-Leitung -->
+                  <path id="sr-pMinus" class="sim-cable-minus" d="M128 168 H632"/>
+                  <path id="sr-fMinus" class="sim-flow" d="M632 168 H128"/>
+                  <!-- Plus vor der Sicherung -->
+                  <path class="sim-cable-plus" id="sr-pPlus0" d="M128 70 H196"/>
+                  <!-- Glühen und Plus nach der Sicherung -->
+                  <path id="sr-pGlow" class="sim-glow" d="M274 70 H632" filter="url(#sr-simGlow)"/>
+                  <path class="sim-cable-plus" id="sr-pPlus" d="M274 70 H632"/>
+                  <path id="sr-fPlus" class="sim-flow" d="M128 70 H632"/>
+                  <!-- Batterie -->
+                  <rect x="20" y="40" width="110" height="160" rx="12" fill="url(#sr-simBat)" stroke="rgba(255,255,255,.18)"/>
+                  <rect x="40" y="28" width="22" height="14" rx="3" fill="#d23b3b"/>
+                  <rect x="88" y="28" width="22" height="14" rx="3" fill="#30343c"/>
+                  <text x="75" y="118" class="sim-t sim-tc">Batterie</text>
+                  <text x="75" y="140" class="sim-t sim-ts sim-tc" id="sr-tBat">12,8 V</text>
+                  <!-- Sicherung -->
+                  <g id="sr-gFuse">
+                    <rect x="194" y="48" width="82" height="44" rx="9" class="sim-fuse"/>
+                    <path id="sr-fuseWire" d="M204 70 C220 70 222 62 235 62 C248 62 250 78 263 78 C268 78 270 70 268 70" class="sim-fusewire"/>
+                    <text x="235" y="114" class="sim-t sim-tc sim-gold" id="sr-tFuse">Sicherung</text>
+                  </g>
+                  <g id="sr-gSpark" class="sim-spark" opacity="0">
+                    <path d="M235 40 l-6 14 h9 l-8 16" stroke="#fff6c2" stroke-width="3" fill="none"/>
+                    <circle cx="235" cy="70" r="20" fill="rgba(255,220,120,.35)"/>
+                  </g>
+                  <!-- Gerät -->
+                  <rect x="630" y="40" width="112" height="160" rx="12" fill="#1d4e89" stroke="rgba(255,255,255,.2)"/>
+                  <text x="686" y="112" class="sim-t sim-tc">Gerät</text>
+                  <text x="686" y="134" class="sim-t sim-ts sim-tc" id="sr-tDev">–</text>
+                  <!-- Beschriftung Kabel -->
+                  <text x="453" y="44" class="sim-t sim-tc" id="sr-tCable">Kabel</text>
+                  <text x="453" y="128" class="sim-t sim-ts sim-tc" id="sr-tState"></text>
+                  <text x="380" y="212" class="sim-t sim-ts sim-tc sim-mute" id="sr-tFlow"></text>
+                </svg>
+                <div class="sim-ctrl" role="group" aria-label="Fehlerfall durchspielen">
+                  <button type="button" class="sim-btn" data-sim="normal" aria-pressed="true">Normalbetrieb</button>
+                  <button type="button" class="sim-btn" data-sim="ueberlast" aria-pressed="false">Überlast: Strom = Sicherungswert</button>
+                  <button type="button" class="sim-btn" data-sim="kurz" aria-pressed="false">Kurzschluss</button>
+                </div>
+                <p class="sim-note" id="sr-simNote"></p>
+
+                <div class="bars" id="sr-bars" aria-hidden="true">
+                  <div class="bar b-dev"><i></i><span>Gerät</span><b id="sr-vDev">–</b></div>
+                  <div class="bar b-fuse"><i></i><span>Sicherung</span><b id="sr-vFuse">–</b></div>
+                  <div class="bar b-cab"><i></i><span>Kabel</span><b id="sr-vCab">–</b></div>
+                </div>
+              </div>
+
+              <div class="calc-msgs" id="sr-resMsgs"></div>
+              <details class="calc-overview" open>
+                <summary id="sr-ovTitle">Alle Querschnitte im Vergleich</summary>
+                <div class="calc-wrap-table"><table class="calc-table" id="sr-ovTable"></table></div>
+              </details>
+              <p class="calc-foot">Grundlage: Kabel verträgt nach DIN VDE 0298-4 Tabelle 11, einadrig, frei in Luft, 30 °C (Bayka TD06DE). SGX 125 °C: eigene Rechnung nach derselben Formel wie die Temperaturfaktoren der Norm, höchstens die FraRon-Angabe. Wärmer: Umrechnungsfaktoren nach VDE 0298-4 Tabelle 17, Bündel nach Tabelle 21 (Lapp, Technische Tabellen T12). Sicherung höchstens = größter gängiger Wert, der nicht über dem Kabelwert liegt (Regel aus ISO 10133:2012, 8.2 und Victron „Wiring Unlimited“ 4.6). Die Wertereihe der Sicherungen ist eine Auswahl gängiger Größen, keine Norm. Spannungsabfall wie im Kabelrechner: Leiter warm (70 °C), Plus und Minus. Richtwerte zur Orientierung, keine Installationsanleitung. Die Anleitung deines Geräts und das Datenblatt deines Kabels gehen immer vor.</p>
+            </div>
+          </div>
+      </div>
+    </section>
+  </main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <a href="index.html#top" class="brand"><img class="brand-mark" src="compass.svg" alt="" width="28" height="28" /><span><span class="v">Volt</span><span class="k">Kompass</span></span></a>
+      <p>© 2026 VoltKompass — Wohnmobil-Beratung für Strom &amp; Autarkie</p>
+    </div>
+    <nav>
+      <a href="index.html#top">Startseite</a>
+      <a href="blog.html">Blog</a>
+      <a href="stromlaufplaene.html">Stromlaufpläne</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="index.html#kontakt">Kontakt</a>
+      <button type="button" class="cookie-settings-link" data-cookie-settings>Cookie-Einstellungen</button>
+    </nav>
+  </div>
+</footer>
+
+  <script src="cookie-consent.js"></script>
+  <script>
+  /* ===== VoltKompass Kabelrechner ===== */
+  (function () {
+    // Querschnitt mm², Leiterwiderstand Klasse 5 bei 20 °C (Ω/km, EN 60228), Wärmegrenze-Planwert (A)
+    var SIZES = [1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120];
+    var R20   = [13.3, 7.98, 4.95, 3.3, 1.91, 1.21, 0.78, 0.554, 0.386, 0.272, 0.206, 0.161];
+    var PLAN  = [20, 27, 36, 46, 60, 80, 110, 135, 170, 200, 250, 290];
+    var K70 = 1.1965;
+    // SGX-Batteriekabel (XLPE bis 125 °C, SAE J-1127), Größen wie im FraRon-Datenblatt.
+    // Wärmegrenze: eigene Rechnung für 125 °C Leiter (Tab. 11 × 1,42, höchstens FraRon-Angabe), × 0,94 für Staufach 40 °C,
+    // auf 5 A abgerundet. Widerstand: 0,017241 Ω·mm²/m × 1,02 ÷ Litzenquerschnitt laut Datenblatt.
+    var SETS = {
+      pvc: { S: SIZES.slice(), R: R20.slice(), P: PLAN.slice() },
+      sgx: { S: [14, 22, 34, 42, 54, 70, 95, 110], R: [1.295, 0.814, 0.554, 0.418, 0.337, 0.275, 0.214, 0.168],
+             P: [105, 150, 200, 235, 285, 320, 375, 445] }
+    };
+    var KT = { '20': 1, '70': K70, '125': 1.4126 };
+    var aktSet = 'pvc';
+    var SYS = { '12': { ub: 12.8, du: 0.3 }, '24': { ub: 25.6, du: 0.6 }, '48': { ub: 51.2, du: 1.2 } };
+
+    var $ = function (id) { return document.getElementById(id); };
+    var root = $('kabelrechner');
+    if (!root) return;
+    var unit = 'A';
+    var duTouched = false, ubTouched = false;
+
+    // Querschnitt-Auswahl füllen
+    var sel = $('inA');
+    SIZES.forEach(function (s, i) {
+      var o = document.createElement('option');
+      o.value = i; o.textContent = fmt(s, s < 10 && s % 1 ? 1 : 0) + ' mm²';
+      if (s === 35) o.selected = true;
+      sel.appendChild(o);
+    });
+
+    function fmt(x, d) {
+      return x.toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+    function num(id) {
+      var v = String($(id).value).trim().replace(/\s/g, '').replace(',', '.');
+      if (v === '') return NaN;
+      return Number(v);
+    }
+    function fA(x) { return fmt(x, x < 10 ? 1 : 0) + ' A'; }
+    function fV(x) { return fmt(x, x < 10 ? 2 : 1) + ' Volt'; }
+    function fW(x) { return fmt(x, x < 10 ? 1 : 0) + ' W'; }
+    function fM(x) { return fmt(x, x < 1 ? 2 : 1) + ' m'; }
+    function fS(i) { var s = SIZES[i]; return fmt(s, s % 1 ? 1 : 0) + ' mm²'; }
+    function radio(name) { return root.querySelector('input[name="' + name + '"]:checked').value; }
+    function rpm(i) { return R20[i] / 1000 * KT[$('inT').value]; } // Ω pro Meter Leiter
+
+    function kpi(label, value) { return '<div><span>' + label + '</span><strong>' + value + '</strong></div>'; }
+    function msg(cls, text) { return '<div class="calc-msg ' + cls + '">' + text + '</div>'; }
+
+    function syncFields(mode) {
+      root.querySelectorAll('.calc-field[data-for]').forEach(function (f) {
+        var show = f.getAttribute('data-for').split(' ').indexOf(mode) >= 0;
+        if (f.id === 'fieldEta') show = show && unit === 'W';
+        f.hidden = !show;
+      });
+    }
+
+    function fuelle(arr, neu) { arr.length = 0; neu.forEach(function (x) { arr.push(x); }); }
+    function setzeKabelSatz() {
+      var soll = $('inK').value;
+      if (soll === aktSet) return;
+      var alt = SIZES[Number(sel.value)] || 35;
+      aktSet = soll;
+      fuelle(SIZES, SETS[soll].S); fuelle(R20, SETS[soll].R); fuelle(PLAN, SETS[soll].P);
+      sel.innerHTML = '';
+      var best = 0;
+      SIZES.forEach(function (q, i) {
+        var o = document.createElement('option'); o.value = i; o.textContent = fS(i); sel.appendChild(o);
+        if (Math.abs(q - alt) < Math.abs(SIZES[best] - alt)) best = i;
+      });
+      sel.value = best;
+      var o125 = $('inT').querySelector('option[value="125"]');
+      o125.disabled = soll !== 'sgx';
+      $('inT').value = soll === 'sgx' ? '125' : ($('inT').value === '125' ? '70' : $('inT').value);
+      $('hintK').innerHTML = soll === 'sgx'
+        ? 'Hochtemperatur-Kabel mit XLPE-Mantel (SAE J-1127), Größen wie bei <a href="https://www.fraron.de/downloads/flyer/FraRon_Katalog_SGX_Konfektion_low.pdf" target="_blank" rel="noopener">FraRon</a>.'
+        : 'Normales flexibles Kupferkabel mit PVC-Isolierung.';
+      $('hintT').textContent = soll === 'sgx'
+        ? 'An der Wärmegrenze wird SGX bis 125 °C heiß und hat dann rund 41 % mehr Widerstand als kalt.'
+        : 'Warmes Kupfer hat rund 20 % mehr Widerstand.';
+    }
+
+    function calc() {
+      var mode = radio('mode');
+      var sys = radio('sys');
+      setzeKabelSatz();
+      syncFields(mode);
+
+      var ub = num('inUb');
+      var dmax = num('inDU');
+      var L = num('inL');
+      var ai = Number(sel.value);
+      var raw = num('inI');
+      var eta = num('inEta');
+      var I = raw;
+      if (unit === 'W') I = raw / ub / ((eta > 0 ? eta : 100) / 100);
+
+      var needI = mode !== 'strom', needL = mode !== 'laenge';
+      var bad = [];
+      if (!(ub > 0)) bad.push('Batteriespannung');
+      if (!(dmax > 0)) bad.push('erlaubter Spannungsabfall');
+      if (needI && !(I > 0)) bad.push(unit === 'W' ? 'Leistung' : 'Strom');
+      if (needL && !(L > 0)) bad.push('Abstand');
+      if (unit === 'W' && needI && !(eta > 0 && eta <= 100)) bad.push('Wirkungsgrad (1 bis 100 %)');
+
+      var lbl = $('resLbl'), big = $('resBig'), sub = $('resSub'), kp = $('resKpis'), ms = $('resMsgs'), ov = $('ovTable'), ot = $('ovTitle');
+      if (bad.length) {
+        lbl.textContent = 'Ergebnis'; big.textContent = '–';
+        sub.textContent = 'Bitte prüfen: ' + bad.join(', ') + '.';
+        kp.innerHTML = ''; ms.innerHTML = ''; ov.innerHTML = '';
+        return;
+      }
+
+      var K = [], M = [], rows = '';
+      var head = '';
+      var pctOf = function (du) { return fmt(du / ub * 100, 1) + ' %'; };
+      var wNote = unit === 'W' ? ' (aus ' + fmt(raw, 0) + ' W' + (eta < 100 ? ', ' + fmt(eta, 0) + ' % Wirkungsgrad' : '') + ')' : '';
+
+      if (mode === 'querschnitt') {
+        var rec = -1, recV = -1;
+        head = '<thead><tr><th>Querschnitt</th><th>Spannungsabfall</th><th>Verlust</th><th>Wärmegrenze</th><th>Bewertung</th></tr></thead><tbody>';
+        SIZES.forEach(function (s, i) {
+          var du = I * rpm(i) * 2 * L, p = du * I;
+          var okV = du <= dmax + 1e-9, okT = I <= PLAN[i];
+          if (okV && recV < 0) recV = i;
+          if (okV && okT && rec < 0) rec = i;
+          var dot = okV && okT ? 'g' : (okT ? 'o' : 'r');
+          var txt = okV && okT ? 'passt' : (!okT ? 'zu warm' : 'Abfall zu hoch');
+          rows += '<tr' + (i === rec && rec >= 0 ? ' class="is-rec"' : '') + '><td>' + fS(i) + '</td><td>' + fV(du) + '</td><td>' + fW(p) + '</td><td>' + PLAN[i] + ' A</td><td><span class="dot ' + dot + '"></span>' + txt + '</td></tr>';
+        });
+        lbl.textContent = 'Mindestens nötiger Querschnitt';
+        ot.textContent = 'Alle Querschnitte bei ' + fA(I) + ' und ' + fM(L) + ' Abstand';
+        if (rec < 0) {
+          big.textContent = 'über ' + fS(SIZES.length - 1);
+          sub.textContent = 'bei ' + fA(I) + wNote + ' und ' + fM(L) + ' Abstand';
+          M.push(msg('bad', 'Selbst ' + fS(SIZES.length - 1) + ' reicht hier nicht. Verkürze den Weg, verringere den Strom oder plane eine höhere Systemspannung. Parallele Leitungen nur nach Anleitung des Geräts und mit passender Absicherung.'));
+        } else {
+          var du = I * rpm(rec) * 2 * L, p = du * I;
+          big.textContent = fS(rec);
+          sub.textContent = 'bei ' + fA(I) + wNote + ' und ' + fM(L) + ' Abstand';
+          K.push(kpi('Spannungsabfall', fV(du) + ' · ' + pctOf(du)));
+          K.push(kpi('Spannung am Gerät', fmt(ub - du, 2) + ' Volt'));
+          K.push(kpi('Verlust im Kabel', fW(p) + ' · ' + fmt(p / (ub * I) * 100, 1) + ' %'));
+          K.push(kpi('Wärmegrenze ' + fS(rec), PLAN[rec] + ' A'));
+          if (recV >= 0 && recV < rec) {
+            M.push(msg('warn', 'Vom Spannungsabfall her würde schon ' + fS(recV) + ' reichen. Bei ' + fA(I) + ' wird es aber zu warm. Hier entscheidet die Wärme, nicht die Spannung.'));
+          } else {
+            M.push(msg('ok', 'Hier entscheidet der Spannungsabfall. Die Wärmegrenze von ' + fS(rec) + ' liegt mit ' + PLAN[rec] + ' A über deinem Strom.'));
+          }
+          if (rec + 1 < SIZES.length) {
+            var du2 = I * rpm(rec + 1) * 2 * L;
+            M.push(msg('info', 'Eine Nummer größer (' + fS(rec + 1) + '): ' + fV(du2) + ' Spannungsabfall und ' + fW(du2 * I) + ' Verlust. Weniger Verlust heißt mehr Energie in der Batterie.'));
+          }
+        }
+      }
+
+      if (mode === 'laenge') {
+        var r = rpm(ai);
+        var Lmax = dmax / (I * r * 2);
+        var okT = I <= PLAN[ai];
+        lbl.textContent = 'Maximaler Abstand Batterie → Gerät';
+        big.textContent = fM(Lmax);
+        sub.textContent = 'mit ' + fS(ai) + ' bei ' + fA(I) + wNote + ', das sind ' + fM(2 * Lmax) + ' Kabel (Plus und Minus)';
+        K.push(kpi('Spannungsabfall dann', fV(dmax) + ' · ' + pctOf(dmax)));
+        K.push(kpi('Verlust im Kabel dann', fW(dmax * I)));
+        K.push(kpi('Wärmegrenze ' + fS(ai), PLAN[ai] + ' A'));
+        M.push(okT
+          ? msg('ok', 'Die Wärme passt: ' + fA(I) + ' liegen innerhalb der Wärmegrenze von ' + PLAN[ai] + ' A. Je kürzer, desto weniger Verlust.')
+          : msg('bad', 'Zu warm: ' + fA(I) + ' liegen über der Wärmegrenze von ' + PLAN[ai] + ' A für ' + fS(ai) + '. Das gilt unabhängig von der Länge. Nimm einen größeren Querschnitt.'));
+        head = '<thead><tr><th>Querschnitt</th><th>max. Abstand</th><th>Wärmegrenze</th><th>Bewertung</th></tr></thead><tbody>';
+        SIZES.forEach(function (s, i) {
+          var lm = dmax / (I * rpm(i) * 2), ok = I <= PLAN[i];
+          rows += '<tr' + (i === ai ? ' class="is-rec"' : '') + '><td>' + fS(i) + '</td><td>' + (ok ? fM(lm) : '–') + '</td><td>' + PLAN[i] + ' A</td><td><span class="dot ' + (ok ? 'g' : 'r') + '"></span>' + (ok ? 'passt' : 'zu warm') + '</td></tr>';
+        });
+        ot.textContent = 'Maximaler Abstand je Querschnitt bei ' + fA(I);
+      }
+
+      if (mode === 'strom') {
+        var Iv = dmax / (rpm(ai) * 2 * L);
+        var Imax = Math.min(Iv, PLAN[ai]);
+        var byHeat = PLAN[ai] < Iv;
+        var duA = Imax * rpm(ai) * 2 * L;
+        lbl.textContent = 'Maximaler Dauerstrom';
+        big.textContent = fA(Imax);
+        sub.textContent = 'mit ' + fS(ai) + ' bei ' + fM(L) + ' Abstand, das sind rund ' + fmt(Imax * ub, 0) + ' W bei ' + fmt(ub, 1) + ' Volt';
+        K.push(kpi('Grenze Spannungsabfall', fA(Iv)));
+        K.push(kpi('Grenze Wärme', PLAN[ai] + ' A'));
+        K.push(kpi('Spannungsabfall dann', fV(duA) + ' · ' + pctOf(duA)));
+        K.push(kpi('Verlust im Kabel dann', fW(duA * Imax)));
+        M.push(byHeat
+          ? msg('warn', 'Hier begrenzt die Wärme. Vom Spannungsabfall her wären ' + fA(Iv) + ' möglich, das Kabel würde dabei aber zu warm.')
+          : msg('ok', 'Hier begrenzt der Spannungsabfall. Die Wärmegrenze liegt mit ' + PLAN[ai] + ' A höher.'));
+        head = '<thead><tr><th>Querschnitt</th><th>max. Strom</th><th>begrenzt durch</th><th>Verlust</th></tr></thead><tbody>';
+        SIZES.forEach(function (s, i) {
+          var iv = dmax / (rpm(i) * 2 * L), im = Math.min(iv, PLAN[i]), h = PLAN[i] < iv;
+          var d = im * rpm(i) * 2 * L;
+          rows += '<tr' + (i === ai ? ' class="is-rec"' : '') + '><td>' + fS(i) + '</td><td>' + fA(im) + '</td><td><span class="dot ' + (h ? 'o' : 'g') + '"></span>' + (h ? 'Wärme' : 'Spannungsabfall') + '</td><td>' + fW(d * im) + '</td></tr>';
+        });
+        ot.textContent = 'Maximaler Strom je Querschnitt bei ' + fM(L) + ' Abstand';
+      }
+
+      if (mode === 'abfall') {
+        var du = I * rpm(ai) * 2 * L, p = du * I, okT = I <= PLAN[ai];
+        lbl.textContent = 'Spannungsabfall im Kabel';
+        big.textContent = fV(du);
+        sub.textContent = pctOf(du) + ' von ' + fmt(ub, 1) + ' Volt · ' + fS(ai) + ', ' + fA(I) + wNote + ', ' + fM(L) + ' Abstand';
+        K.push(kpi('Spannung am Gerät', fmt(ub - du, 2) + ' Volt'));
+        K.push(kpi('Verlust im Kabel', fW(p)));
+        K.push(kpi('Anteil der Leistung', fmt(p / (ub * I) * 100, 1) + ' %'));
+        K.push(kpi('Widerstand Plus + Minus', fmt(rpm(ai) * 2 * L * 1000, 2) + ' mΩ'));
+        M.push(du <= dmax + 1e-9
+          ? msg('ok', 'Unter deinem Richtwert von ' + fV(dmax) + '.')
+          : msg('warn', 'Über deinem Richtwert von ' + fV(dmax) + '. Kürzerer Weg oder größerer Querschnitt.'));
+        M.push(okT
+          ? msg('ok', 'Wärme passt: ' + fA(I) + ' liegen innerhalb der Wärmegrenze von ' + PLAN[ai] + ' A.')
+          : msg('bad', 'Zu warm: ' + fA(I) + ' liegen über der Wärmegrenze von ' + PLAN[ai] + ' A für ' + fS(ai) + '.'));
+        head = '<thead><tr><th>Querschnitt</th><th>Spannungsabfall</th><th>Verlust</th><th>Wärmegrenze</th><th>Bewertung</th></tr></thead><tbody>';
+        SIZES.forEach(function (s, i) {
+          var d = I * rpm(i) * 2 * L, okV = d <= dmax + 1e-9, ok = I <= PLAN[i];
+          var dot = okV && ok ? 'g' : (ok ? 'o' : 'r');
+          rows += '<tr' + (i === ai ? ' class="is-rec"' : '') + '><td>' + fS(i) + '</td><td>' + fV(d) + '</td><td>' + fW(d * I) + '</td><td>' + PLAN[i] + ' A</td><td><span class="dot ' + dot + '"></span>' + (okV && ok ? 'passt' : (!ok ? 'zu warm' : 'Abfall zu hoch')) + '</td></tr>';
+        });
+        ot.textContent = 'Alle Querschnitte bei ' + fA(I) + ' und ' + fM(L) + ' Abstand';
+      }
+
+      if (aktSet === 'sgx') M.push(msg('warn', 'SGX: Wärmegrenze aus meiner eigenen Rechnung für 125 °C Leitertemperatur im 40 °C warmen Staufach, höchstens die Angabe von FraRon. Kabelschuhe, Sicherungshalter, Busbar und Geräteklemmen werden genauso heiß: Prüf, ob sie das aushalten.'));
+      if (unit === 'W' && needI) M.push(msg('info', 'Aus ' + fmt(raw, 0) + ' W bei ' + fmt(ub, 1) + ' Volt' + (eta < 100 ? ' und ' + fmt(eta, 0) + ' % Wirkungsgrad' : '') + ' ergeben sich ' + fA(I) + ' aus der Batterie. Sinkt die Batteriespannung, steigt der Strom.'));
+      if (sys !== '12' && !duTouched) M.push(msg('info', 'Startwert ' + fV(dmax) + ': derselbe Anteil wie meine 0,3 Volt bei 12 Volt. Du kannst ihn ändern.'));
+
+      kp.innerHTML = K.join('');
+      ms.innerHTML = M.join('');
+      ov.innerHTML = head + rows + '</tbody>';
+    }
+
+    // Ereignisse
+    root.addEventListener('input', function (e) {
+      if (e.target.id === 'inDU') duTouched = true;
+      if (e.target.id === 'inUb') ubTouched = true;
+      calc();
+    });
+    root.addEventListener('change', function (e) {
+      if (e.target.name === 'sys') {
+        var s = SYS[e.target.value];
+        if (!duTouched) $('inDU').value = fmt(s.du, 1);
+        if (!ubTouched) $('inUb').value = fmt(s.ub, 1);
+        $('hintDU').textContent = e.target.value === '12'
+          ? 'Mein Richtwert bei 12 Volt: 0,3 Volt, Plus und Minus zusammen.'
+          : 'Startwert ' + fmt(s.du, 1) + ' Volt: gleicher Anteil wie 0,3 Volt bei 12 Volt.';
+      }
+      calc();
+    });
+    root.querySelectorAll('.unit-toggle button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (unit === b.dataset.unit) return;
+        var ub = num('inUb') > 0 ? num('inUb') : 12.8;
+        var v = num('inI');
+        unit = b.dataset.unit;
+        root.querySelectorAll('.unit-toggle button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        if (v > 0) $('inI').value = unit === 'W' ? fmt(Math.round(v * ub), 0) : fmt(Math.round(v / ub * 10) / 10, 1);
+        $('lblI').textContent = unit === 'W' ? 'Leistung des Geräts' : 'Strom';
+        $('hintI').textContent = unit === 'W' ? 'Dauerleistung, z. B. 2000 W beim Wechselrichter.' : 'Dauerstrom, der durch das Kabel fließt.';
+        calc();
+      });
+    });
+    calc();
+  })();
+  </script>
+  <script>
+  /* ===== VoltKompass Sicherungsrechner ===== */
+  (function () {
+    var SIZES = [1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150];
+    // DIN VDE 0298-4 Tab. 11, einadrig, frei in Luft, 30 °C (Bayka TD06DE)
+    var IZ30 = [24, 32, 42, 54, 73, 98, 129, 158, 198, 245, 292, 344, 391];
+    // Leiterwiderstand Klasse 5, 20 °C (Ω/km, EN 60228)
+    var R20 = [13.3, 7.98, 4.95, 3.3, 1.91, 1.21, 0.78, 0.554, 0.386, 0.272, 0.206, 0.161, 0.129];
+    var K70 = 1.1965;
+    // SGX-Batteriekabel (XLPE, bis 125 °C, SAE J-1127), Größen wie im FraRon-Datenblatt (6 AWG bis 4/0 AWG).
+    // Kabel verträgt bei 30 °C: eigene Rechnung für 125 °C Leiter (Tab. 11 × √((125−30)/(70−30) ÷ R125/R70) = × 1,42,
+    // über den Leiterwiderstand eingeordnet), höchstens die FraRon-Angabe (115/160/215/250/335/390/450/505 A).
+    // Widerstand: Kupfer 0,017241 Ω·mm²/m × 1,02 (Verseilung) ÷ Litzenquerschnitt laut Datenblatt (z. B. 1615 × 0,254 mm = 82 mm²).
+    var SETS = {
+      norm: { S: SIZES.slice(), IZ: IZ30.slice(), R: R20.slice(), K: K70 },
+      sgx:  { S: [14, 22, 34, 42, 54, 70, 95, 110], IZ: [115, 160, 215, 250, 305, 345, 404, 474],
+              R: [1.295, 0.814, 0.554, 0.418, 0.337, 0.275, 0.214, 0.168], K: 1.4126 }
+    };
+    var aktSet = 'norm';
+    // VDE 0298-4 Tab. 17 (Lapp T12-2)
+    var TEMP = {
+      pvc:   { 30: 1, 40: 0.87, 50: 0.71, 60: 0.50 },
+      gummi: { 30: 1, 40: 0.82, 50: 0.58, 60: null },
+      xlpe:  { 30: 1, 40: 0.91, 50: 0.82, 60: 0.71 },
+      // gleiche Formel wie Tab. 17: √((125 − Umgebung) ÷ (125 − 30)), abgerundet
+      sgx:   { 30: 1, 40: 0.94, 50: 0.88, 60: 0.82 }
+    };
+    var TYPNAME = { pvc: 'PVC 70 °C', gummi: 'Gummi 60 °C', xlpe: 'vernetzt 90 °C', sgx: 'SGX 125 °C', eigen: 'Datenblatt' };
+    // VDE 0298-4 Tab. 21 (Lapp T12-5)
+    var BUND = { 1: 1, 2: 0.80, 3: 0.70, 4: 0.65, 6: 0.57 };
+    var FUSES = [5, 7.5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 100, 125, 150, 175, 200, 225, 250, 300, 350, 400, 500];
+    var SYS = { '12': { ub: 12.8, du: 0.3 }, '24': { ub: 25.6, du: 0.6 }, '48': { ub: 51.2, du: 1.2 } };
+    var HINT = {
+      kabel: 'Du hast ein Kabel verlegt oder ausgesucht und willst wissen, wie groß die Sicherung höchstens sein darf.',
+      geraet: 'Du kennst den Strom oder die Leistung deines Geräts und suchst Kabel und Sicherung.',
+      vorgabe: 'Die Anleitung nennt eine Sicherung, z. B. beim Wechselrichter. Der Rechner prüft, ob dein Kabel sie tragen kann.'
+    };
+
+    var $ = function (id) { return document.getElementById('sr-' + id); };
+    var root = $('sicherungsrechner');
+    if (!root) return;
+    var unit = 'A', duTouched = false;
+    var vis = { ib: 0, fuse: 0, iz: 0, size: 35, n: 1 };
+    var simMode = 'normal';
+
+    var sel = $('inA');
+    SIZES.forEach(function (s, i) {
+      var o = document.createElement('option');
+      o.value = i; o.textContent = fS(i);
+      if (s === 35) o.selected = true;
+      sel.appendChild(o);
+    });
+
+    function fmt(x, d) { return x.toLocaleString('de-DE', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+    function num(id) {
+      var v = String($(id).value).trim().replace(/\s/g, '').replace(',', '.');
+      return v === '' ? NaN : Number(v);
+    }
+    function fuelle(arr, neu) { arr.length = 0; neu.forEach(function (x) { arr.push(x); }); }
+    function setzeKabelSatz() {
+      var soll = $('inTyp').value === 'sgx' ? 'sgx' : 'norm';
+      if (soll === aktSet) return;
+      var alt = SIZES[Number(sel.value)] || 35;
+      aktSet = soll;
+      var s = SETS[soll];
+      fuelle(SIZES, s.S); fuelle(IZ30, s.IZ); fuelle(R20, s.R); K70 = s.K;
+      sel.innerHTML = '';
+      var best = 0;
+      SIZES.forEach(function (q, i) {
+        var o = document.createElement('option'); o.value = i; o.textContent = fS(i); sel.appendChild(o);
+        if (Math.abs(q - alt) < Math.abs(SIZES[best] - alt)) best = i;
+      });
+      sel.value = best;
+      $('hintTyp').innerHTML = soll === 'sgx'
+        ? 'Hochtemperatur-Kabel mit XLPE-Mantel (SAE J-1127), Größen wie bei <a href="' + 'https://www.fraron.de/downloads/flyer/FraRon_Katalog_SGX_Konfektion_low.pdf' + '" target="_blank" rel="noopener">FraRon</a>.'
+        : 'Steht auf dem Kabel oder im Datenblatt.';
+    }
+    function fA(x) { return fmt(x, x < 10 && x % 1 ? 1 : 0) + ' A'; }
+    function fV(x) { return fmt(x, x < 10 ? 2 : 1) + ' Volt'; }
+    function fS(i) { var s = SIZES[i]; return fmt(s, s % 1 ? 1 : 0) + ' mm²'; }
+    function radio(name) { return root.querySelector('input[name="sr-' + name + '"]:checked').value; }
+    function kpi(l, v) { return '<div><span>' + l + '</span><strong>' + v + '</strong></div>'; }
+    function msg(c, t) { return '<div class="calc-msg ' + c + '">' + t + '</div>'; }
+    function maxFuse(iz) { var r = 0; FUSES.forEach(function (f) { if (f <= iz + 1e-9) r = f; }); return r; }
+    function fusesBetween(lo, hi) { return FUSES.filter(function (f) { return f > lo + 1e-9 && f <= hi + 1e-9; }); }
+    function passt(a) { return a.length === 1 ? 'Es passt genau eine Sicherung: ' + list(a) : 'Jede Sicherung von ' + list(a) + ' passt'; }
+    function list(a) { return a.map(function (f) { return fmt(f, f % 1 ? 1 : 0); }).join(' · ') + ' A'; }
+
+    function factor() {
+      var typ = $('inTyp').value;
+      if (typ === 'eigen') return 1;
+      var t = TEMP[typ][$('inUmg').value];
+      if (t === null) return null;
+      return t * BUND[$('inB').value];
+    }
+    function izOf(i) {
+      var f = factor();
+      if (f === null) return 0;
+      return IZ30[i] * f;
+    }
+
+    function syncFields(mode) {
+      var typ = $('inTyp');
+      var eigOpt = typ.querySelector('option[value="eigen"]');
+      if (eigOpt) eigOpt.disabled = mode === 'geraet';
+      if (mode === 'geraet' && typ.value === 'eigen') typ.value = 'pvc';
+      var eigen = typ.value === 'eigen';
+      root.querySelectorAll('.calc-field[data-for]').forEach(function (f) {
+        var show = f.getAttribute('data-for').split(' ').indexOf(mode) >= 0;
+        if (f.id === 'sr-fieldEta') show = show && unit === 'W';
+        if (f.id === 'sr-fieldEigen') show = show && eigen;
+        if (f.hasAttribute('data-norm')) show = show && !eigen;
+        if (f.id === 'sr-fieldDU') show = mode === 'geraet' && num('inL') > 0;
+        f.hidden = !show;
+      });
+      $('modeHint').textContent = HINT[mode];
+      $('lblI').textContent = (unit === 'W' ? 'Leistung des Geräts' : 'Dauerstrom des Geräts') + (mode === 'geraet' ? '' : ' (optional)');
+      $('stepGeraet').textContent = mode === 'vorgabe' ? '4 · Gerät und Sicherung' : '4 · Gerät';
+    }
+
+    function condText() {
+      if ($('inTyp').value === 'eigen') return 'laut Datenblatt';
+      var b = $('inB').value;
+      return TYPNAME[$('inTyp').value] + ', ' + $('inUmg').value + ' °C, ' + (b === '1' ? 'einzeln, frei' : 'Bündel ' + b + ' Stromkreise');
+    }
+
+    function calc() {
+      var mode = radio('mode'), sys = radio('sys');
+      setzeKabelSatz();
+      syncFields(mode);
+      var ub = SYS[sys].ub;
+      $('tBat').textContent = fmt(ub, 1) + ' V';
+      var raw = num('inI'), eta = num('inEta');
+      var ib = raw;
+      if (unit === 'W') ib = raw / ub / ((eta > 0 && eta <= 100 ? eta : 100) / 100);
+      var hasIb = ib > 0;
+      var lbl = $('resLbl'), big = $('resBig'), sub = $('resSub'), kp = $('resKpis'), ms = $('resMsgs'), ov = $('ovTable'), ot = $('ovTitle');
+      var K = [], M = [], rows = '', head = '';
+      var f = factor();
+      var eigen = $('inTyp').value === 'eigen';
+      var ibTxt = hasIb ? fA(ib) + (unit === 'W' ? ' (aus ' + fmt(raw, 0) + ' W)' : '') : '';
+
+      function fail(t) {
+        lbl.textContent = 'Ergebnis'; big.textContent = '–'; sub.textContent = t; big.classList.remove('is-bad');
+        kp.innerHTML = ''; ms.innerHTML = ''; ov.innerHTML = '';
+        vis = { ib: 0, fuse: 0, iz: 0, size: SIZES[Number(sel.value)], n: 1 }; draw();
+      }
+      if (f === null) {
+        fail('');
+        ms.innerHTML = msg('bad', 'Für Gummi-Leitungen mit 60 °C Leitertemperatur gibt es bei 60 °C Umgebung keinen Wert: Das Kabel ist dort nicht belastbar. Nimm ein Kabel mit höherer Temperaturklasse.');
+        return;
+      }
+      if (mode === 'geraet' && !hasIb) return fail('Bitte gib den Dauerstrom oder die Leistung deines Geräts ein.');
+
+      // Übersichtstabelle (Kabel verträgt / Sicherung höchstens)
+      function overview(mark) {
+        head = '<thead><tr><th>Querschnitt</th><th>Kabel verträgt</th><th>Sicherung höchstens</th>' + (hasIb ? '<th>für dein Gerät</th>' : '') + '</tr></thead><tbody>';
+        SIZES.forEach(function (s, i) {
+          var iz = IZ30[i] * f, fm = maxFuse(iz), ok = fm > ib;
+          rows += '<tr' + (i === mark ? ' class="is-rec"' : '') + '><td>' + fS(i) + '</td><td>' + fA(Math.floor(iz)) + '</td><td>' + (fm ? fA(fm) : '–') + '</td>' +
+            (hasIb ? '<td><span class="dot ' + (ok ? 'g' : 'r') + '"></span>' + (ok ? 'passt' : 'zu dünn') + '</td>' : '') + '</tr>';
+        });
+        ot.textContent = 'Alle Querschnitte: ' + condText();
+      }
+      function minSizeFor(ibx) {
+        for (var i = 0; i < SIZES.length; i++) if (maxFuse(IZ30[i] * f) > ibx) return i;
+        return -1;
+      }
+
+      if (mode === 'kabel') {
+        var ai = Number(sel.value);
+        var iz = eigen ? num('inEigen') : izOf(ai);
+        if (!(iz > 0)) return fail('Bitte trage die Belastbarkeit aus dem Datenblatt deines Kabels ein.');
+        var fm = maxFuse(iz);
+        lbl.textContent = 'Sicherung höchstens';
+        big.textContent = fm ? fA(fm) : 'keine passende';
+        sub.textContent = 'für ' + fS(ai) + ', ' + condText() + ': Kabel verträgt ' + fA(Math.floor(iz));
+        K.push(kpi('Kabel verträgt', fA(Math.floor(iz))));
+        K.push(kpi('Sicherung höchstens', fm ? fA(fm) : '–'));
+        if (!eigen) K.push(kpi('Faktor Temperatur × Verlegung', fmt(f, 2)));
+        if (hasIb) {
+          K.push(kpi('Gerät dauerhaft', fA(ib)));
+          var rng = fusesBetween(ib, iz);
+          if (!rng.length) {
+            var mi = eigen ? -1 : minSizeFor(ib);
+            M.push(msg('bad', 'Das Kabel ist zu dünn für dein Gerät: Es zieht ' + ibTxt + ', die Sicherung darf aber höchstens ' + fA(fm) + ' haben. Eine größere Sicherung würde das Kabel nicht mehr schützen.' + (mi >= 0 ? ' Unter denselben Bedingungen brauchst du mindestens ' + fS(mi) + '.' : '')));
+          } else {
+            K.push(kpi('Passende Sicherungen', list(rng)));
+            M.push(msg('ok', 'Gerät &lt; Sicherung ≤ Kabel: ' + passt(rng) + '. Je näher am Gerätestrom, desto wärmer läuft die Sicherung. Wie viel Luft sie braucht, zeigt die Abminderungskurve in ihrem Datenblatt.'));
+          }
+        } else {
+          M.push(msg('info', 'Trag den Dauerstrom deines Geräts ein, dann zeigt der Rechner, welche Sicherungswerte dazwischen passen.'));
+        }
+        if (eigen) M.push(msg('warn', 'Datenblattwerte gelten nur unter den dort genannten Bedingungen (Umgebung, Verlegung, Leitertemperatur). Bei Kabeln bis 105 oder 125 °C werden auch Kabelschuhe, Sicherungshalter und Klemmen heiß: Prüf, ob sie das aushalten.'));
+        if (!eigen) overview(ai); else { head = ''; rows = ''; ot.textContent = 'Übersicht nur mit Normwerten'; }
+        vis = { ib: hasIb ? ib : 0, fuse: fm, iz: iz, size: SIZES[ai], n: 1 };
+      }
+
+      if (mode === 'geraet') {
+        var L = num('inL'), dmax = num('inDU'), useL = L > 0;
+        var rpm = function (i) { return R20[i] / 1000 * K70; };
+        var recH = minSizeFor(ib), rec = -1;
+        for (var i = Math.max(recH, 0); recH >= 0 && i < SIZES.length; i++) {
+          if (!useL || ib * rpm(i) * 2 * L <= dmax + 1e-9) { rec = i; break; }
+        }
+        if (useL && !(dmax > 0)) return fail('Bitte prüfe den erlaubten Spannungsabfall.');
+        if (rec < 0) {
+          lbl.textContent = 'Kabel und Sicherung';
+          big.textContent = 'über ' + fS(SIZES.length - 1);
+          sub.textContent = 'für ' + ibTxt;
+          M.push(msg('bad', 'Kein einzelnes Kabel bis ' + fS(SIZES.length - 1) + ' reicht. Verkürze den Weg, plane eine höhere Systemspannung oder zwei parallele Kabel nach Anleitung des Geräts.'));
+          overview(-1);
+          vis = { ib: ib, fuse: 0, iz: 0, size: SIZES[SIZES.length - 1], n: 1 };
+        } else {
+          var izr = izOf(rec), fmr = maxFuse(izr), rng2 = fusesBetween(ib, izr);
+          lbl.textContent = 'Mindestens nötig';
+          big.textContent = fS(rec) + ' · bis ' + fA(fmr);
+          sub.textContent = 'für ' + ibTxt + ', ' + condText();
+          K.push(kpi('Kabel verträgt', fA(Math.floor(izr))));
+          K.push(kpi('Passende Sicherungen', list(rng2)));
+          if (useL) {
+            var du = ib * rpm(rec) * 2 * L;
+            K.push(kpi('Spannungsabfall (' + fmt(L, 1) + ' m)', fV(du)));
+          }
+          if (rec > recH) {
+            M.push(msg('warn', 'Von der Wärme her würde schon ' + fS(recH) + ' reichen (Sicherung bis ' + fA(maxFuse(izOf(recH))) + '). Wegen des Spannungsabfalls auf ' + fmt(L, 1) + ' m brauchst du aber ' + fS(rec) + '. Die Sicherung richtet sich nach dem Kabel, das du tatsächlich verlegst.'));
+          } else {
+            M.push(msg('ok', 'Gerät &lt; Sicherung ≤ Kabel: ' + passt(rng2) + ' (Kabel ' + fS(rec) + ').' + (rng2.length > 1 ? ' Die größte schützt das Kabel gerade noch und lässt der Sicherung am meisten Luft.' : ' Mehr Luft gibt es mit dem nächstgrößeren Kabel.')));
+          }
+          if (!useL) M.push(msg('info', 'Ohne Abstand prüft der Rechner nur die Wärme. Trag den Abstand Batterie → Gerät ein, dann prüft er auch den Spannungsabfall.'));
+          M.push(msg('info', 'Nennt die Anleitung deines Geräts eine Sicherung? Dann nimm die und prüf im Modus „Hersteller gibt Sicherung vor“, ob dein Kabel sie tragen kann.'));
+          overview(rec);
+          vis = { ib: ib, fuse: fmr, iz: izr, size: SIZES[rec], n: 1 };
+        }
+      }
+
+      if (mode === 'vorgabe') {
+        var aj = Number(sel.value), n = Number($('inN').value), fin = num('inF');
+        if (!(fin > 0)) return fail('Bitte trage die Sicherung aus der Anleitung ein.');
+        var izS = eigen ? num('inEigen') : izOf(aj);
+        if (!(izS > 0)) return fail('Bitte trage die Belastbarkeit aus dem Datenblatt deines Kabels ein.');
+        var tot = izS * n, okF = tot >= fin - 1e-9, okS = !hasIb || izS >= ib;
+        lbl.textContent = n + ' × ' + fS(aj) + ' für ' + fA(fin);
+        big.textContent = okF && okS ? 'passt' : 'zu dünn';
+        big.classList.toggle('is-bad', !(okF && okS));
+        sub.textContent = (n > 1 ? 'zusammen ' : 'Kabel verträgt ') + fA(Math.floor(tot)) + ' · ' + condText();
+        K.push(kpi(n > 1 ? 'Ein Kabel verträgt' : 'Kabel verträgt', fA(Math.floor(izS))));
+        if (n > 1) K.push(kpi('Zusammen', fA(Math.floor(tot))));
+        K.push(kpi('Sicherung laut Anleitung', fA(fin)));
+        if (hasIb) K.push(kpi('Gerät dauerhaft', fA(ib)));
+        M.push(okF
+          ? msg('ok', 'Das Kabel kann den Nennstrom der Sicherung tragen: ' + fA(Math.floor(tot)) + ' ≥ ' + fA(fin) + '.')
+          : msg('bad', 'Das Kabel kann die Sicherung nicht tragen: ' + fA(Math.floor(tot)) + ' &lt; ' + fA(fin) + '. Im Fehlerfall würde es heiß, während die Sicherung hält. Nimm mehr Querschnitt oder genau das Kabel, für das der Hersteller seine Werte angibt.'));
+        if (hasIb && ib >= fin) M.push(msg('bad', 'Dein Gerät zieht ' + ibTxt + ', die Sicherung hat nur ' + fA(fin) + '. Sie muss über dem Dauerstrom liegen. Prüf die Werte in der Anleitung.'));
+        if (n > 1) {
+          M.push(hasIb
+            ? (okS ? msg('ok', 'Löst sich ein Anschluss, trägt ein Kabel allein den Dauerstrom: ' + fA(Math.floor(izS)) + ' &gt; ' + fA(ib) + '.')
+                   : msg('warn', 'Fällt ein Kabel aus, trägt das andere den Dauerstrom von ' + fA(ib) + ' nicht allein (' + fA(Math.floor(izS)) + ').'))
+            : msg('info', 'Trag den Dauerstrom des Geräts ein, dann prüft der Rechner, ob ein Kabel ihn allein tragen kann.'));
+          M.push(msg('info', 'Ob zwei parallele Kabel eine gemeinsame Sicherung haben dürfen, lässt Victron offen und verweist auf örtliche Vorschriften. Streng nach ISO 10133 bekommt jedes Kabel eine eigene Sicherung von höchstens ' + fA(maxFuse(izS)) + '. Liegen die Kabel eng aneinander, vertragen sie etwas weniger.'));
+        }
+        if (!eigen) {
+          head = '<thead><tr><th>Querschnitt</th><th>' + (n > 1 ? n + ' Kabel zusammen' : 'Kabel verträgt') + '</th><th>' + fA(fin) + ' tragbar?</th></tr></thead><tbody>';
+          SIZES.forEach(function (s, i) {
+            var t = izOf(i) * n, ok = t >= fin - 1e-9 && (!hasIb || izOf(i) >= ib);
+            rows += '<tr' + (i === aj ? ' class="is-rec"' : '') + '><td>' + (n > 1 ? n + ' × ' : '') + fS(i) + '</td><td>' + fA(Math.floor(t)) + '</td><td><span class="dot ' + (ok ? 'g' : 'r') + '"></span>' + (ok ? 'ja' : 'nein') + '</td></tr>';
+          });
+          ot.textContent = 'Welche Querschnitte tragen ' + fA(fin) + '? ' + condText();
+        } else { head = ''; ot.textContent = 'Übersicht nur mit Normwerten'; }
+        vis = { ib: hasIb ? ib : 0, fuse: fin, iz: tot, size: SIZES[aj], n: n };
+      }
+      if (mode !== 'vorgabe') big.classList.remove('is-bad');
+      if ($('inTyp').value === 'sgx') M.push(msg('warn', 'SGX darf bis 125 °C heiß werden. Die Werte sind meine eigene Rechnung für 125 °C Leitertemperatur, höchstens die Angabe von FraRon. Kabelschuhe, Sicherungshalter, Busbar und die Klemmen am Gerät werden genauso heiß: Prüf, ob sie das aushalten. Ein heißes Kabel hat außerdem rund 18 % mehr Widerstand als bei 70 °C.'));
+
+      kp.innerHTML = K.join('');
+      ms.innerHTML = M.join('');
+      ov.innerHTML = head ? head + rows + '</tbody>' : '';
+      draw();
+    }
+
+    /* ----- Strom-Animation ----- */
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var fPlus = $('fPlus'), fMinus = $('fMinus'), glow = $('pGlow'), cab = $('pPlus'), cab0 = $('pPlus0'), cabM = $('pMinus');
+    var offset = 0, speed = 0, last = 0, kurzT = null;
+
+    function setWidth(el, w) { el.setAttribute('stroke-width', w); }
+    function draw() {
+      var w = Math.min(30, 6 + Math.sqrt(vis.size) * 2.1) * (vis.n > 1 ? 1.15 : 1);
+      [cab, cab0, cabM].forEach(function (p) { setWidth(p, w); });
+      setWidth(glow, w * 2.4);
+      setWidth(fPlus, Math.max(3, w * 0.28)); setWidth(fMinus, Math.max(3, w * 0.28));
+
+      var I = vis.ib, state = '', note = '', heat = 0, cls = 'ok';
+      var broken = simMode === 'kurz';
+      if (simMode === 'ueberlast') I = vis.fuse;
+      if (vis.iz > 0) heat = I / vis.iz;
+      $('tCable').textContent = (vis.n > 1 ? vis.n + ' × ' : 'Kabel ') + fmt(vis.size, vis.size % 1 ? 1 : 0) + ' mm²' + (vis.iz ? ' · verträgt ' + fA(Math.floor(vis.iz)) : '');
+      $('tFuse').textContent = vis.fuse ? 'Sicherung ' + fA(vis.fuse) : 'Sicherung';
+      $('tDev').textContent = vis.ib ? fA(vis.ib) : '–';
+
+      if (broken) {
+        I = 0; heat = 0;
+        state = 'Sicherung hat getrennt'; cls = 'ok';
+        note = 'Kurzschluss: Ein riesiger Strom fließt, der Schmelzleiter schmilzt in Sekundenbruchteilen und trennt den Stromkreis. Bei Lithium-Batterien muss die Sicherung diesen Strom auch abschalten können (Schaltvermögen).';
+      } else if (simMode === 'ueberlast') {
+        if (!vis.fuse) { note = 'Erst eine Sicherung berechnen.'; }
+        else if (heat > 1.0001) {
+          state = 'Kabel überhitzt – Sicherung hält'; cls = 'bad';
+          note = 'Überlast: Es fließen dauerhaft ' + fA(vis.fuse) + ', genau der Sicherungswert. Die Sicherung trennt dabei nicht, das Kabel verträgt aber nur ' + fA(Math.floor(vis.iz)) + '. Es wird zu heiß. Genau das passiert, wenn die Sicherung zu groß ist.';
+        } else {
+          state = 'Kabel bleibt im grünen Bereich'; cls = 'ok';
+          note = 'Überlast: Selbst wenn dauerhaft ' + fA(vis.fuse) + ' fließen, so viel lässt die Sicherung höchstens dauerhaft durch, bleibt das Kabel innerhalb seiner Belastbarkeit von ' + fA(Math.floor(vis.iz)) + '. Darüber trennt die Sicherung, je nach Überstrom nach Sekunden bis Minuten.';
+        }
+      } else {
+        if (!vis.ib) { state = ''; note = 'Trag den Dauerstrom deines Geräts ein, dann fließt hier der Strom. Mit den Knöpfen spielst du Überlast und Kurzschluss durch.'; }
+        else if (heat > 1.0001) { state = 'Gerät zieht mehr, als das Kabel verträgt'; cls = 'bad'; note = 'Schon im Normalbetrieb liegt der Strom über der Belastbarkeit des Kabels.'; }
+        else { state = 'Normalbetrieb: ' + fmt(Math.round(heat * 100), 0) + ' % der Kabelbelastbarkeit'; cls = 'ok'; note = 'Normalbetrieb: Das Gerät zieht ' + fA(vis.ib) + '. Die Strichel zeigen den Strom: von der Batterie über die Sicherung zum Gerät und über Minus zurück.'; }
+      }
+      var tS = $('tState'); tS.textContent = state; tS.setAttribute('class', 'sim-t sim-ts sim-tc ' + (cls === 'bad' ? 'sim-bad' : 'sim-good'));
+      $('simNote').textContent = note;
+      $('tFlow').textContent = broken ? '' : (I > 0 ? 'Strom im Kabel: ' + fA(I) : '');
+
+      // Wärme: Farbe und Glühen
+      var h = Math.max(0, Math.min(1.6, heat));
+      var g = h < 0.7 ? 0 : Math.min(1, (h - 0.7) / 0.6);
+      glow.style.opacity = g;
+      glow.style.stroke = h > 1 ? '#ffd28a' : '#fb923c';
+      cab.style.stroke = h > 1 ? '#ff6a3d' : (h > 0.85 ? '#e2492f' : '#c8312f');
+      $('sim').classList.toggle('is-hot', h > 1 && !broken);
+      $('gFuse').classList.toggle('is-broken', broken);
+      $('gSpark').setAttribute('opacity', broken ? 1 : 0);
+      fPlus.style.opacity = fMinus.style.opacity = I > 0 ? 1 : 0;
+      speed = vis.iz > 0 ? 40 + Math.min(1.6, I / vis.iz) * 160 : (I > 0 ? 80 : 0);
+
+      // Balken
+      var mx = Math.max(vis.ib, vis.fuse, vis.iz, 1) * 1.22;
+      [['b-dev', vis.ib, 'vDev'], ['b-fuse', vis.fuse, 'vFuse'], ['b-cab', vis.iz, 'vCab']].forEach(function (b) {
+        root.querySelector('.' + b[0] + ' i').style.height = (b[1] / mx * 100) + '%';
+        $(b[2]).textContent = b[1] ? fA(b[0] === 'b-cab' ? Math.floor(b[1]) : b[1]) : '–';
+      });
+      if (reduce) { fPlus.style.strokeDashoffset = 0; fMinus.style.strokeDashoffset = 0; }
+    }
+    function tick(t) {
+      var dt = last ? Math.min(0.05, (t - last) / 1000) : 0; last = t;
+      offset -= speed * dt;
+      fPlus.style.strokeDashoffset = offset;
+      fMinus.style.strokeDashoffset = offset;
+      requestAnimationFrame(tick);
+    }
+    if (!reduce) requestAnimationFrame(tick);
+
+    root.querySelectorAll('.sim-btn').forEach(function (b) {
+      b.addEventListener('click', function () {
+        simMode = b.dataset.sim;
+        root.querySelectorAll('.sim-btn').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        draw();
+      });
+    });
+
+    /* ----- Ereignisse ----- */
+    root.addEventListener('input', function (e) { if (e.target.id === 'sr-inDU') duTouched = true; calc(); });
+    root.addEventListener('change', function (e) {
+      if (e.target.name === 'sys') {
+        var s = SYS[e.target.value];
+        if (!duTouched) $('inDU').value = fmt(s.du, 1);
+        $('hintDU').textContent = e.target.value === '12'
+          ? 'Mein Richtwert bei 12 Volt: 0,3 Volt, Plus und Minus zusammen.'
+          : 'Startwert ' + fmt(s.du, 1) + ' Volt: gleicher Anteil wie 0,3 Volt bei 12 Volt.';
+      }
+      if (e.target.name === 'mode') {
+        if (e.target.value === 'geraet' && !(num('inI') > 0)) $('inI').value = unit === 'W' ? '1000' : '60';
+        if (e.target.value === 'vorgabe') { sel.value = Math.max(0, SIZES.indexOf(95)); $('inN').value = '2'; if (!(num('inI') > 0)) { unit = 'A'; setUnitBtns(); $('inI').value = '215'; } }
+        simMode = 'normal';
+        root.querySelectorAll('.sim-btn').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.sim === 'normal' ? 'true' : 'false'); });
+      }
+      calc();
+    });
+    function setUnitBtns() {
+      root.querySelectorAll('.unit-toggle button').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.unit === unit ? 'true' : 'false'); });
+      $('hintI').textContent = unit === 'W' ? 'Dauerleistung, z. B. 2400 W beim 3000-VA-Wechselrichter.' : 'Was das Gerät dauerhaft aus der Batterie zieht.';
+    }
+    root.querySelectorAll('.unit-toggle button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (unit === b.dataset.unit) return;
+        var ub = SYS[radio('sys')].ub, v = num('inI');
+        unit = b.dataset.unit;
+        setUnitBtns();
+        if (v > 0) $('inI').value = unit === 'W' ? fmt(Math.round(v * ub), 0) : fmt(Math.round(v / ub * 10) / 10, 1);
+        calc();
+      });
+    });
+    // Start: 35 mm² mit einem Gerät von 120 A
+    $('inI').value = '120';
+    calc();
+  })();
+  </script>
+  <script>
+  /* Umschalter: immer nur ein Rechner sichtbar, Auswahl steht in der Adresse (#kabel / #sicherung) */
+  (function () {
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.rechner-tab'));
+    function zeige(name, push) {
+      if (name !== 'kabel' && name !== 'sicherung') name = 'kabel';
+      tabs.forEach(function (t) {
+        var an = t.getAttribute('aria-controls') === name;
+        t.setAttribute('aria-selected', an ? 'true' : 'false');
+        t.tabIndex = an ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !an;
+      });
+      if (push) history.replaceState(null, '', '#' + name);
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { zeige(t.getAttribute('aria-controls'), true); });
+      t.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        var n = tabs[(i + 1) % tabs.length]; n.focus(); zeige(n.getAttribute('aria-controls'), true);
+      });
+    });
+    document.querySelectorAll('[data-tab-link]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        e.preventDefault(); zeige(a.dataset.tabLink, true);
+        document.querySelector('.rechner-tabs').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+    window.addEventListener('hashchange', function () { zeige(location.hash.slice(1), false); });
+    zeige(location.hash.slice(1), false);
+  })();
+  </script>
+<script src="site.js"></script>
+</body>
+</html>
