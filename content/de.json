@@ -11,7 +11,7 @@
       },
       {
         "text": "Rechner",
-        "href": "#solaranlage-beratung"
+        "href": "rechner.html"
       },
       {
         "text": "Blog",
@@ -81,12 +81,12 @@
     "cards": [
       {
         "num": "01 — Kabelrechner",
-        "title": "<a href=\"kabelquerschnitt-wohnmobil-kabelrechner.html#rechner\">Welcher Querschnitt passt?</a>",
+        "title": "<a href=\"rechner.html#kabel\">Welcher Querschnitt passt?</a>",
         "text": "Querschnitt, Länge, Strom und Spannungsabfall für 12, 24 und 48 Volt."
       },
       {
         "num": "02 — Sicherungsrechner",
-        "title": "<a href=\"sicherung-kabel-wohnmobil-sicherungsrechner.html#rechner\">Welche Sicherung gehört zu welchem Kabel?</a>",
+        "title": "<a href=\"rechner.html#sicherung\">Welche Sicherung gehört zu welchem Kabel?</a>",
         "text": "Mit Kabeltyp, Temperatur und Verlegung. Du siehst, wie der Strom fließt und was im Fehlerfall passiert."
       },
       {
