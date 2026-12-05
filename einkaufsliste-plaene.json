@@ -9686,7 +9686,78 @@
   "titel": "Solar 100 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 3000 W"
  },
  "plan-solar200-booster30-akku100": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -9845,15 +9916,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -9922,15 +9993,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -9948,17 +10019,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 100 Ah"
  },
  "plan-solar200-booster30-akku100-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -10145,15 +10294,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -10234,7 +10383,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -10243,15 +10392,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -10276,17 +10418,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 100 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster30-akku200": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -10452,15 +10672,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -10536,15 +10756,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -10562,17 +10782,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 200 Ah"
  },
  "plan-solar200-booster30-akku200-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -10766,15 +11064,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -10862,7 +11160,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -10871,15 +11169,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -10904,17 +11195,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster30-akku200-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -11115,15 +11484,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -11204,7 +11573,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -11213,15 +11582,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -11246,17 +11608,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster30-akku200-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -11457,15 +11897,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -11546,7 +11986,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -11555,15 +11995,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -11588,17 +12021,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster30-akku320": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -11764,15 +12275,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -11848,15 +12359,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -11874,17 +12385,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 320 Ah"
  },
  "plan-solar200-booster30-akku320-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -12078,15 +12667,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -12174,7 +12763,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -12183,15 +12772,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -12216,17 +12798,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster30-akku320-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -12427,15 +13087,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -12516,7 +13176,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -12525,15 +13185,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -12558,17 +13211,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster30-akku320-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -12769,15 +13500,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -12858,7 +13589,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -12867,15 +13598,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -12900,17 +13624,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster30-akku640": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -13076,15 +13878,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -13160,15 +13962,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -13179,17 +13981,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 640 Ah"
  },
  "plan-solar200-booster30-akku640-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -13383,15 +14263,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -13479,7 +14359,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -13488,15 +14368,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -13514,17 +14387,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster30-akku640-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -13725,15 +14676,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -13814,7 +14765,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -13823,15 +14774,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -13849,17 +14793,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster30-akku640-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -14060,15 +15082,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -14149,7 +15171,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -14158,15 +15180,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -14184,17 +15199,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster30-akku640-3000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -14395,15 +15488,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -14484,7 +15577,7 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -14493,15 +15586,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -14519,17 +15605,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 3000 W"
  },
  "plan-solar200-booster50-akku100": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -14688,15 +15852,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -14765,15 +15929,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -14791,17 +15955,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 100 Ah"
  },
  "plan-solar200-booster50-akku100-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -14988,15 +16230,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -15077,7 +16319,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -15086,15 +16328,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -15119,17 +16354,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 100 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster50-akku200": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -15295,15 +16608,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -15379,15 +16692,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -15405,17 +16718,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 200 Ah"
  },
  "plan-solar200-booster50-akku200-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -15609,15 +17000,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -15705,7 +17096,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -15714,15 +17105,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -15747,17 +17131,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster50-akku200-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -15958,15 +17420,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -16047,7 +17509,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -16056,15 +17518,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -16089,17 +17544,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster50-akku200-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -16300,15 +17833,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -16389,7 +17922,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -16398,15 +17931,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -16431,17 +17957,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster50-akku320": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -16607,15 +18211,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -16691,15 +18295,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -16717,17 +18321,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 320 Ah"
  },
  "plan-solar200-booster50-akku320-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -16921,15 +18603,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -17017,7 +18699,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -17026,15 +18708,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -17059,17 +18734,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster50-akku320-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -17270,15 +19023,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -17359,7 +19112,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -17368,15 +19121,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -17401,17 +19147,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster50-akku320-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -17612,15 +19436,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -17701,7 +19525,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -17710,15 +19534,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -17743,17 +19560,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster50-akku640": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -17919,15 +19814,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -18003,15 +19898,15 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
     "packung": "10er-Pack"
    },
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -18022,17 +19917,95 @@
     "packung": "100er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah"
  },
  "plan-solar200-booster50-akku640-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -18226,15 +20199,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -18322,7 +20295,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -18331,15 +20304,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -18357,17 +20323,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 1000 W"
  },
  "plan-solar200-booster50-akku640-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -18568,15 +20612,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -18657,7 +20701,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -18666,15 +20710,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -18692,17 +20729,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 1500 W"
  },
  "plan-solar200-booster50-akku640-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -18903,15 +21018,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -18992,7 +21107,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -19001,15 +21116,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -19027,17 +21135,95 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 2000 W"
  },
  "plan-solar200-booster50-akku640-3000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "1",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 75/15",
+      "p": "l7278b050"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "20 A MIDI",
+      "p": "l375ffab0"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 1 × 200 W statt 2 × 100 W"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -19238,15 +21424,15 @@
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² rot",
-    "p": "led389ad4",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
     "packung": "Meterware"
    },
    {
     "bedarf": "1,5 m",
     "kauf": "2 m",
-    "name": "4 mm² schwarz",
-    "p": "l26faf61c",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
     "packung": "Meterware"
    },
    {
@@ -19327,7 +21513,7 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "2 Stück",
+    "bedarf": "3 Stück",
     "kauf": "1",
     "name": "6 mm² M8",
     "p": "l71398a24",
@@ -19336,15 +21522,8 @@
    {
     "bedarf": "1 Stück",
     "kauf": "1",
-    "name": "4 mm² M8",
-    "p": "lfa4b1c29",
-    "packung": "10er-Pack"
-   },
-   {
-    "bedarf": "1 Stück",
-    "kauf": "1",
-    "name": "4 mm² M6",
-    "p": "leb878ae2",
+    "name": "6 mm² M6",
+    "p": "l86516439",
     "packung": "10er-Pack"
    },
    {
@@ -19362,11 +21541,18 @@
     "packung": "10er-Pack"
    },
    {
-    "bedarf": "8 Stück",
+    "bedarf": "6 Stück",
     "kauf": "1",
     "name": "4 mm² Aderendhülse",
     "p": "ldd794bec",
     "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
    }
   ],
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 3000 W"
