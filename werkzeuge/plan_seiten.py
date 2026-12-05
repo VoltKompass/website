@@ -21,7 +21,7 @@ ORDNER = SITE / "schaltplan"
 HEUTE = datetime.date.today().isoformat()
 STANDARD = (200, 50)                       # vorgewählte Variante: Solar 200 W, Booster 50 A
 LADER = {1000: 20, 1500: 30, 2000: 40, 3000: 40}
-BILD_V = "2"
+BILD_V = "3"
 e = html.escape
 
 
@@ -52,6 +52,17 @@ def seite_datei(akku, wr):
 
 def seite_url(akku, wr):
     return f"/schaltplan/{seite_datei(akku, wr)}"
+
+
+def vorschau_seiten(p):
+    """Seiten im Karussell: [(PDF-Seite, Name)]. 200–400 W haben Seite 6 = Solar-Alternative."""
+    v = [(2, "Gesamtplan"), (3, "Teilplan Batterie"), (4, "Teilplan Ladebooster"), (5, "Teilplan Solar")]
+    n = 6
+    if p["solar"] > 100:
+        v.append((n, "Solar-Alternative")); n += 1
+    if p["inverter"]:
+        v.append((n, "Teilplan 230 V")); n += 1
+    return v + [(n, "Materialliste"), (1, "Hinweise")]
 
 
 def preis_zahl(p):
@@ -253,22 +264,22 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
         ("Solar 100 W", T.SOLAR[100]),
         ("Solar 200 W", T.SOLAR[200]),
         ("Solar 300 W", T.SOLAR[300]),
+        ("Solar 400 W", T.SOLAR[400]),
     ]
     werte = "".join(f"<tr><th>{e(a)}</th><td>{e(b)}</td></tr>" for a, b in zeilen)
 
     # Varianten
     var_json = [{"id": var_id(p), "slug": slug(p), "solar": p["solar"], "booster": p["booster"],
-                 "regler": p["regler"], "preis": p["preis"], "kauf": p["digistore"]} for p in gruppe]
+                 "regler": p["regler"], "preis": p["preis"], "kauf": p["digistore"], "vs": vorschau_seiten(p)} for p in gruppe]
     var_rows = "".join(
         f'<tr data-v="{var_id(p)}"{" class=\"is-on\"" if p is std else ""}><td>{p["solar"]} W</td><td>{p["booster"]} A</td>'
         f'<td>{e(p["regler"])}</td><td class="sp-preis" data-slug="{slug(p)}">{e(p["preis"])}</td>'
         f'<td><a href="{e(p["digistore"])}" class="sp-kauf" data-slug="{slug(p)}" target="_blank" rel="noopener">Kaufen →</a> · '
         f'<a href="#{var_id(p)}" class="sp-zeig">ansehen</a></td></tr>' for p in gruppe)
-    knopf_solar = "".join(f'<a href="#solar{s}-booster{STANDARD[1]}" data-k="solar" data-w="{s}"{" class=\"is-on\"" if s == STANDARD[0] else ""}>{s} W</a>' for s in (100, 200, 300))
+    knopf_solar = "".join(f'<a href="#solar{s}-booster{STANDARD[1]}" data-k="solar" data-w="{s}"{" class=\"is-on\"" if s == STANDARD[0] else ""}>{s} W</a>' for s in (100, 200, 300, 400))
     knopf_boost = "".join(f'<a href="#solar{STANDARD[0]}-booster{b}" data-k="booster" data-w="{b}"{" class=\"is-on\"" if b == STANDARD[1] else ""}>{b} A</a>' for b in (30, 50))
 
-    vorschau = [(2, "Gesamtplan"), (3, "Teilplan Batterie"), (4, "Teilplan Ladebooster"), (5, "Teilplan Solar")]
-    vorschau += [(6, "Teilplan 230 V"), (7, "Materialliste")] if seiten == 7 else [(6, "Materialliste")]
+    vorschau = vorschau_seiten(std)
     slides = "".join(f'<div class="sp-slide{" is-on" if i == 0 else ""}" data-s="{s}" data-n="{n}">'
                      f'<img src="/assets/stromlaufplaene/{slug(std)}/{s}.webp?v={BILD_V}" width="1200" height="600" '
                      f'alt="{n} {e(t["kurz"])}"{" loading=\"lazy\"" if i > 1 else ""}></div>'
@@ -303,7 +314,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
       <section class="blog-hero sp-hero">
         <div class="wrap">
           {breadcrumb_html(teile)}
-          <span class="eyebrow">Fertig verdrahtet · PDF · {seiten} Seiten · 6 Varianten</span>
+          <span class="eyebrow">Fertig verdrahtet · PDF · {seiten} Seiten · {len(gruppe)} Varianten</span>
           <h1>{e(t["h1"])}</h1>
           <p class="blog-lead">{e(t["lead"])}</p>
         </div>
@@ -313,7 +324,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
         <div class="wrap sp-top">
           <div>
             <figure class="sp-3d" id="sp3d" aria-roledescription="Karussell" aria-label="Vorschau aller Seiten">
-              <div class="sp-stage">{slides}</div>
+              <div class="sp-stage" data-slug="{slug(std)}">{slides}</div>
               <div class="sp-3d-bar"><b id="spSeiteName">Gesamtplan</b><br><small id="spSeiteNr">Seite 1 von {len(vorschau)}</small></div>
               <div class="sp-dots" aria-hidden="true">{punkte}</div>
             </figure>
@@ -376,7 +387,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
   </main>
 """
     skript = f"""
-<script src="/plaene-daten.js?v=2"></script>
+<script src="/plaene-daten.js?v=3"></script>
 <script>
 // Varianten umschalten (Solar/Booster), Bild, Preis und Kauf-Link anpassen. Ohne JS bleibt die Standardvariante.
 (() => {{
@@ -391,9 +402,14 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
   }};
   const link = v => {{ const p = P(v.slug); return p && typeof kaufLink === "function" ? kaufLink(p) : v.kauf; }};
   function zeige() {{
-    document.querySelectorAll("#sp3d .sp-slide").forEach(s => {{
-      s.querySelector("img").src = `/assets/stromlaufplaene/${{akt.slug}}/${{s.dataset.s}}.webp?v={BILD_V}`;
-    }});
+    // Karussell je Variante neu aufbauen: 100 W hat keine Solar-Alternative, daher andere Seitenzahl
+    const stage = document.querySelector("#sp3d .sp-stage");
+    if (stage.dataset.slug !== akt.slug) {{
+      stage.dataset.slug = akt.slug;
+      stage.innerHTML = akt.vs.map(([s, n], i) => `<div class="sp-slide" data-s="${{s}}" data-n="${{n}}"><img src="/assets/stromlaufplaene/${{akt.slug}}/${{s}}.webp?v={BILD_V}" width="1200" height="600" alt="${{n}}"${{i > 1 ? ' loading="lazy"' : ""}}></div>`).join("");
+      document.querySelector("#sp3d .sp-dots").innerHTML = akt.vs.map(() => "<span></span>").join("");
+      if (window.spDreh) spDreh(0);
+    }}
     document.getElementById("spTitel").textContent = `Solar ${{akt.solar}} W · Ladebooster ${{akt.booster}} A · ${{AKKU}} Ah` + (WR ? ` · ${{WR}} W` : "");
     document.getElementById("spRegler").textContent = "Laderegler " + akt.regler;
     preisZeigen(document.getElementById("spPreis"), akt, true);
@@ -410,9 +426,9 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
   // 3D-Karussell: dreht sich von selbst weiter, ohne Bedienung
   (() => {{
     const fig = document.getElementById("sp3d");
-    const slides = [...fig.querySelectorAll(".sp-slide")], dots = [...fig.querySelectorAll(".sp-dots span")], n = slides.length;
     let nr = 0;
     const dreh = i => {{
+      const slides = [...fig.querySelectorAll(".sp-slide")], dots = [...fig.querySelectorAll(".sp-dots span")], n = slides.length;
       nr = (i + n) % n;
       slides.forEach((s, j) => {{
         let o = j - nr; if (o > n / 2) o -= n; if (o < -n / 2) o += n;   // Ring: kürzester Weg
@@ -428,6 +444,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
       document.getElementById("spSeiteName").textContent = slides[nr].dataset.n;
       document.getElementById("spSeiteNr").textContent = `Seite ${{nr + 1}} von ${{n}}`;
     }};
+    window.spDreh = dreh;
     dreh(0);
     setInterval(() => document.hidden || dreh(nr + 1), 1600);   // 0,6 s Drehung + 1 s Pause
   }})();
@@ -472,7 +489,7 @@ def uebersicht_seite(art, wert, gruppen):
         else:
             p = next(x for x in g if (x["solar"], x["booster"]) == STANDARD)
         titel = T.SEITEN[(a, w)]["h1"].replace("Schaltplan Wohnmobil: ", "")
-        karten.append(karte(p, titel, f"{p['preis']} · {p['seiten']} Seiten · 6 Varianten", seite_url(a, w) + hash_))
+        karten.append(karte(p, titel, f"{p['preis']} · {p['seiten']} Seiten · {len(g)} Varianten", seite_url(a, w) + hash_))
 
     andere = [v for (k, _), v in T.UEBERSICHT.items() if v is not u]
     andere_html = "".join(f'<li><a href="/schaltplan/{v["datei"]}.html">{e(v["h1"].replace("Schaltpläne mit ", "").replace("Schaltplan mit ", ""))}</a></li>' for v in andere)
@@ -570,8 +587,8 @@ def main():
     if fehlt:
         sys.exit(f"Texte/Werte fehlen für: {fehlt} – in plan_seiten_texte.py ergänzen")
     for k, g in gruppen.items():
-        if len(g) != 6 or not any((p["solar"], p["booster"]) == STANDARD for p in g):
-            sys.exit(f"Gruppe {k} hat nicht die 6 erwarteten Varianten")
+        if len(g) not in (6, 8) or not any((p["solar"], p["booster"]) == STANDARD for p in g):
+            sys.exit(f"Gruppe {k} hat nicht die 6 oder 8 erwarteten Varianten")
 
     ORDNER.mkdir(exist_ok=True)
     urls = []
