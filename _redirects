@@ -97,4 +97,5 @@
 /go/lfa4b1c29/amazon  https://www.amazon.de/dp/B0BY9M4C2Z?tag=voltkompass-21  302
 /go/lfc280a8e/amazon  https://www.amazon.de/dp/B000MMC7SY?tag=voltkompass-21  302
 /go/lfca3f00c/amazon  https://www.amazon.de/dp/B0DJ2CK7DN?tag=voltkompass-21  302
+/go/:plan/:slug  /einkaufsliste.html?plan=:plan&p=:slug  302
 /go/:slug  /einkaufsliste.html?p=:slug  302

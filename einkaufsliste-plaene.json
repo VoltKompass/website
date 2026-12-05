@@ -1,0 +1,467 @@
+{
+ "plan-solar400-booster50-akku640-3000w": {
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 200 W",
+      "p": "l2ce2d591"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/30",
+      "p": "l1f7aa415"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "40 A MIDI",
+      "p": "l04640675"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "0,5 m",
+      "name": "4 mm² rot",
+      "p": "led389ad4"
+     },
+     {
+      "anzahl": "0,5 m",
+      "name": "4 mm² schwarz",
+      "p": "l26faf61c"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "10 mm² rot",
+      "p": "l1906224e"
+     },
+     {
+      "anzahl": "1,5 m",
+      "name": "10 mm² schwarz",
+      "p": "l584b0660"
+     },
+     {
+      "anzahl": "1",
+      "name": "10 mm² M8",
+      "p": "ldf01cb7e"
+     },
+     {
+      "anzahl": "1",
+      "name": "10 mm² M6",
+      "p": "l0e980823"
+     },
+     {
+      "anzahl": "6",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "2",
+      "name": "10 mm² Aderendhülse",
+      "p": "lea7d0d0f"
+     }
+    ],
+    "titel": "Alternative: 2 × 200 W in Reihe"
+   }
+  ],
+  "haupt": [
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Mjbsan LiFePO4-Akku 640 Ah",
+    "p": "l150aaad7",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Victron SmartShunt 500A",
+    "p": "ldc5ff622",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Hauptschalter 350A",
+    "p": "lfca3f00c",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1 Set",
+    "kauf": "1",
+    "name": "Gloaso Busbar 300A",
+    "p": "l42f251f5",
+    "packung": "rot + schwarz"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Victron Orion XS 12/12-50A",
+    "p": "l69cf09ab",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "4",
+    "kauf": "4",
+    "name": "Solarmodul 100 W",
+    "p": "lb7ff30ad",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Victron SmartSolar 100/30",
+    "p": "l1f7aa415",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "DC-Trennschalter PV",
+    "p": "le95391fe",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Abzweigdose",
+    "p": "lf98833e9",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "2",
+    "kauf": "2",
+    "name": "3-Wege-Verteiler",
+    "p": "lb23c172e",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "2",
+    "kauf": "2",
+    "name": "Verteilerblock PTFIX 10/6X4",
+    "p": "lc8fe9eaa",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "4 Paar",
+    "kauf": "1",
+    "name": "MC4-Stecker",
+    "p": "le40745c6",
+    "packung": "6 Paar"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Ective CSI 30 PRO Gen2",
+    "p": "l5557635c",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "Ective RC Pro Fernbedienung",
+    "p": "l07c4a4d9",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "MIDI-Verteiler 3-fach",
+    "p": "l3a2c4132",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "MIDI-Sicherungshalter",
+    "p": "ld64c7f2d",
+    "packung": "2 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "MEGA-Sicherungshalter",
+    "p": "l4f0e743e",
+    "packung": "2 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "300 A Klasse T",
+    "p": "ld1a6f99a",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "350 A Klasse T",
+    "p": "lf3bb8b84",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "2",
+    "kauf": "2",
+    "name": "Klasse-T-Sicherungshalter",
+    "p": "l50ed28ad",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "100 A MEGA",
+    "p": "l34955105",
+    "packung": "2 Stück"
+   },
+   {
+    "bedarf": "2",
+    "kauf": "1",
+    "name": "80 A MIDI",
+    "p": "l2a4fa993",
+    "packung": "3 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "40 A MIDI",
+    "p": "l04640675",
+    "packung": "3 Stück"
+   },
+   {
+    "bedarf": "1",
+    "kauf": "1",
+    "name": "FI/LS Schutzschalter",
+    "p": "l9d02176f",
+    "packung": "1 Stück"
+   },
+   {
+    "bedarf": "2 m",
+    "kauf": "2 m",
+    "name": "95 mm² SGX rot",
+    "p": "ld0e943eb",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "2 m",
+    "kauf": "2 m",
+    "name": "95 mm² SGX schwarz",
+    "p": "la26bf2cd",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "0,5 m",
+    "kauf": "1 m",
+    "name": "25 mm² rot",
+    "p": "l1732f102",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "2 m",
+    "kauf": "2 m",
+    "name": "16 mm² rot",
+    "p": "ldb46eb7e",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "1 m",
+    "kauf": "1 m",
+    "name": "16 mm² schwarz",
+    "p": "l4f5eabbb",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "1 m",
+    "kauf": "1 m",
+    "name": "25 mm² schwarz",
+    "p": "lb9239d2a",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "0,5 m",
+    "kauf": "1 m",
+    "name": "6 mm² rot",
+    "p": "l64186eaa",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "0,5 m",
+    "kauf": "1 m",
+    "name": "6 mm² schwarz",
+    "p": "l3e218847",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "1,5 m",
+    "kauf": "2 m",
+    "name": "10 mm² rot",
+    "p": "l1906224e",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "1,5 m",
+    "kauf": "2 m",
+    "name": "10 mm² schwarz",
+    "p": "l584b0660",
+    "packung": "Meterware"
+   },
+   {
+    "bedarf": "3 m",
+    "kauf": "1",
+    "name": "4 mm² Solarkabel rot/schwarz",
+    "p": "ld71281d9",
+    "packung": "2x 5 m"
+   },
+   {
+    "bedarf": "5 m",
+    "kauf": "1",
+    "name": "6 mm² Solarkabel rot/schwarz",
+    "p": "ldd977fb1",
+    "packung": "5 m"
+   },
+   {
+    "bedarf": "4 m",
+    "kauf": "1",
+    "name": "3x2,5 mm² Leitung",
+    "p": "lcfac3a72",
+    "packung": "5 m Ring"
+   },
+   {
+    "bedarf": "1 m",
+    "kauf": "1",
+    "name": "6 mm² grün/gelb",
+    "p": "lf2e2b438",
+    "packung": "5 m Ring"
+   },
+   {
+    "bedarf": "3 m",
+    "kauf": "1",
+    "name": "1,5 mm² D+ Leitung",
+    "p": "lf0399355",
+    "packung": "5 m Ring"
+   },
+   {
+    "bedarf": "4 Stück",
+    "kauf": "1",
+    "name": "95 mm² M8",
+    "p": "laf90c26b",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "12 Stück",
+    "kauf": "2",
+    "name": "95 mm² M10",
+    "p": "lb65222f0",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "5 Stück",
+    "kauf": "1",
+    "name": "25 mm² M8",
+    "p": "l97affb2a",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "1 Stück",
+    "kauf": "1",
+    "name": "25 mm² M10",
+    "p": "l3556a69f",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "16 mm² M8",
+    "p": "l45be236d",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "3 Stück",
+    "kauf": "1",
+    "name": "16 mm² M6",
+    "p": "l122732b5",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "3 Stück",
+    "kauf": "1",
+    "name": "16 mm² Stiftkabelschuh",
+    "p": "l443b8965",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "6 mm² M8",
+    "p": "l71398a24",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "1 Stück",
+    "kauf": "1",
+    "name": "10 mm² M8",
+    "p": "ldf01cb7e",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "1 Stück",
+    "kauf": "1",
+    "name": "10 mm² M6",
+    "p": "l0e980823",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "1 Stück",
+    "kauf": "1",
+    "name": "1,5 mm² Aderendhülse",
+    "p": "l9c895e29",
+    "packung": "100er-Pack"
+   },
+   {
+    "bedarf": "13 Stück",
+    "kauf": "2",
+    "name": "2,5 mm² Aderendhülse",
+    "p": "ld158f763",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "4 Stück",
+    "kauf": "1",
+    "name": "4 mm² Aderendhülse",
+    "p": "ldd794bec",
+    "packung": "10er-Pack"
+   },
+   {
+    "bedarf": "8 Stück",
+    "kauf": "1",
+    "name": "6 mm² Aderendhülse",
+    "p": "l44b7245e",
+    "packung": "100er-Pack"
+   },
+   {
+    "bedarf": "2 Stück",
+    "kauf": "1",
+    "name": "10 mm² Aderendhülse",
+    "p": "lea7d0d0f",
+    "packung": "150er-Pack"
+   }
+  ],
+  "titel": "Solar 400 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 3000 W"
+ }
+}

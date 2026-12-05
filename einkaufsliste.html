@@ -33,6 +33,11 @@
     @keyframes teil-puls{0%,100%{transform:scale(1);box-shadow:0 0 0 2px var(--gold),0 10px 40px rgba(0,0,0,.45)}50%{transform:scale(1.045);box-shadow:0 0 0 3px var(--gold),0 0 34px rgba(242,193,78,.45),0 16px 50px rgba(0,0,0,.5)}}
     @media (prefers-reduced-motion:no-preference){.teil.gewaehlt{animation:teil-puls 1.6s ease-in-out .6s 6}}
     .teil.gewaehlt::before{content:"Aus deinem Stromlaufplan";font-size:.72rem;font-weight:600;color:var(--gold)}
+    .alle-teile{color:var(--gold);font-weight:600;text-decoration:underline;white-space:nowrap}
+    .teil-menge{margin:0;font-size:.86rem;font-weight:600;color:var(--gold)}
+    .teile-alternative{border-top:1px dashed var(--line-2)}
+    .alt-marke{display:inline-block;margin-bottom:8px;padding:3px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--gold);font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+    [hidden]{display:none !important}
   </style>
 </head>
 <body class="blog-page">
@@ -152,11 +157,80 @@
 <script src="site.js"></script>
 <script>
 (function () {
-  var p = new URLSearchParams(location.search).get("p");
-  var el = p && /^l[0-9a-f]{8}$/.test(p) && document.getElementById(p);
-  if (!el) return;
-  el.classList.add("gewaehlt");
-  setTimeout(function () { el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 150);
+  var q = new URLSearchParams(location.search);
+  var p = q.get("p"), plan = q.get("plan");
+  function zeigen(el) {
+    if (!el) return;
+    el.classList.add("gewaehlt");
+    setTimeout(function () { el.scrollIntoView({ behavior: "smooth", block: "center" }); }, 150);
+  }
+  function menge(karte, text) {
+    var m = document.createElement("p"); m.className = "teil-menge"; m.textContent = text;
+    karte.insertBefore(m, karte.querySelector(".product-btn"));
+  }
+  if (p && !/^l[0-9a-f]{8}$/.test(p)) p = null;
+  if (!plan || !/^plan-[a-z0-9-]+$/.test(plan)) { zeigen(p && document.getElementById(p)); return; }
+  fetch("einkaufsliste-plaene.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : {}; })
+    .catch(function () { return {}; }).then(function (alle) {
+      var d = alle[plan];
+      if (!d) { zeigen(p && document.getElementById(p)); return; }
+      document.body.classList.add("plan-modus");
+      var haupt = {};
+      d.haupt.forEach(function (t) { haupt[t.p] = t; });
+      document.querySelectorAll(".teil").forEach(function (k) {
+        var t = haupt[k.id];
+        if (!t) { k.hidden = true; return; }
+        var txt = "Bedarf: " + t.bedarf;
+        if (t.kauf && t.packung && t.packung !== "1 Stück") {
+          txt += " · Kauf: " + (t.packung === "Meterware" ? t.kauf : t.kauf + " × " + t.packung);
+        }
+        menge(k, txt);
+      });
+      document.querySelectorAll(".teile-gruppe").forEach(function (g) {
+        var sichtbar = g.querySelectorAll(".teil:not([hidden])").length > 0;
+        g.hidden = !sichtbar;
+        var a = document.querySelector('.article-jump a[href="#' + g.id + '"]');
+        if (a) a.hidden = !sichtbar;
+      });
+      var main = document.querySelector("main article");
+      var treffer = p && haupt[p] ? document.getElementById(p) : null;
+      d.alternativen.forEach(function (alt, i) {
+        var sek = document.createElement("section");
+        sek.className = "blog-section teile-gruppe teile-alternative"; sek.id = "alternative-" + (i + 1);
+        sek.innerHTML = '<div class="wrap"><span class="alt-marke">Alternative Lösung</span><h2></h2>' +
+          '<p class="gruppe-text">Diese Teile brauchst du nur, wenn du statt der Solaranlage oben die Alternative aus deinem Plan baust. Sie sind nicht in den Mengen oben enthalten.</p><div class="teile-grid"></div></div>';
+        sek.querySelector("h2").textContent = alt.titel;
+        var grid = sek.querySelector(".teile-grid");
+        alt.teile.forEach(function (t) {
+          var vorlage = document.getElementById(t.p);
+          if (!vorlage) return;
+          var k = vorlage.cloneNode(true);
+          k.hidden = false; k.removeAttribute("id"); k.dataset.slug = t.p;
+          var alteMenge = k.querySelector(".teil-menge"); if (alteMenge) alteMenge.remove();
+          menge(k, "Bedarf: " + t.anzahl);
+          grid.appendChild(k);
+          if (p === t.p && !treffer) treffer = k;
+        });
+        main.appendChild(sek);
+        var nav = document.querySelector(".article-jump .wrap");
+        if (nav) { var a = document.createElement("a"); a.href = "#" + sek.id; a.textContent = "Alternative"; nav.appendChild(a); }
+      });
+      var zahl = d.haupt.length;
+      var eb = document.querySelector(".blog-hero .eyebrow");
+      if (eb) eb.textContent = "Einkaufsliste · " + zahl + " Teile aus deinem Plan";
+      var h1 = document.querySelector(".blog-hero h1");
+      if (h1) h1.textContent = "Einkaufsliste zu deinem Stromlaufplan";
+      var lead = document.querySelector(".blog-hero .blog-lead");
+      if (lead) {
+        lead.textContent = "";
+        var b = document.createElement("strong"); b.textContent = d.titel;
+        lead.appendChild(b);
+        lead.appendChild(document.createTextNode(". Hier siehst du nur die Teile aus diesem Plan, mit dem Bedarf laut Kostenübersicht. Kabellängen sind Richtwerte, miss sie in deinem Fahrzeug nach. "));
+        var alle_ = document.createElement("a"); alle_.href = "einkaufsliste.html" + (p ? "?p=" + p : ""); alle_.textContent = "Alle Teile anzeigen"; alle_.className = "alle-teile";
+        lead.appendChild(alle_);
+      }
+      zeigen(treffer);
+    });
 })();
 </script>
 </body>
