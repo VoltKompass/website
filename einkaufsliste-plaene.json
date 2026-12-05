@@ -21558,7 +21558,93 @@
   "titel": "Solar 200 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 3000 W"
  },
  "plan-solar300-booster30-akku100": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -21851,7 +21937,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 100 Ah"
  },
  "plan-solar300-booster30-akku100-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -22193,7 +22365,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 100 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster30-akku200": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -22500,7 +22758,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 200 Ah"
  },
  "plan-solar300-booster30-akku200-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -22856,7 +23200,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster30-akku200-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -23212,7 +23642,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster30-akku200-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -23568,7 +24084,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 200 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster30-akku320": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -23875,7 +24477,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 320 Ah"
  },
  "plan-solar300-booster30-akku320-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -24231,7 +24919,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster30-akku320-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -24587,7 +25361,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster30-akku320-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -24943,7 +25803,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 320 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster30-akku640": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -25243,7 +26189,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 640 Ah"
  },
  "plan-solar300-booster30-akku640-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -25592,7 +26624,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster30-akku640-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -25941,7 +27059,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster30-akku640-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -26290,7 +27494,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster30-akku640-3000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -26639,7 +27929,93 @@
   "titel": "Solar 300 W · Ladebooster 30 A · Akku 640 Ah · Wechselrichter 3000 W"
  },
  "plan-solar300-booster50-akku100": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -26932,7 +28308,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 100 Ah"
  },
  "plan-solar300-booster50-akku100-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -27274,7 +28736,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 100 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster50-akku200": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -27581,7 +29129,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 200 Ah"
  },
  "plan-solar300-booster50-akku200-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -27937,7 +29571,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster50-akku200-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -28293,7 +30013,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster50-akku200-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -28649,7 +30455,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 200 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster50-akku320": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -28956,7 +30848,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 320 Ah"
  },
  "plan-solar300-booster50-akku320-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -29312,7 +31290,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster50-akku320-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -29668,7 +31732,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster50-akku320-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -30024,7 +32174,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 320 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster50-akku640": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -30324,7 +32560,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 640 Ah"
  },
  "plan-solar300-booster50-akku640-1000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -30673,7 +32995,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 1000 W"
  },
  "plan-solar300-booster50-akku640-1500w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -31022,7 +33430,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 1500 W"
  },
  "plan-solar300-booster50-akku640-2000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
@@ -31371,7 +33865,93 @@
   "titel": "Solar 300 W · Ladebooster 50 A · Akku 640 Ah · Wechselrichter 2000 W"
  },
  "plan-solar300-booster50-akku640-3000w": {
-  "alternativen": [],
+  "alternativen": [
+   {
+    "teile": [
+     {
+      "anzahl": "2",
+      "name": "Solarmodul 150 W",
+      "p": "lc8f37d37"
+     },
+     {
+      "anzahl": "1",
+      "name": "Victron SmartSolar 100/20",
+      "p": "lb50e352d"
+     },
+     {
+      "anzahl": "1",
+      "name": "DC-Trennschalter PV",
+      "p": "le95391fe"
+     },
+     {
+      "anzahl": "1",
+      "name": "Abzweigdose",
+      "p": "lf98833e9"
+     },
+     {
+      "anzahl": "2",
+      "name": "3-Wege-Verteiler",
+      "p": "lb23c172e"
+     },
+     {
+      "anzahl": "2",
+      "name": "Verteilerblock PTFIX 10/6X4",
+      "p": "lc8fe9eaa"
+     },
+     {
+      "anzahl": "4",
+      "name": "MC4-Stecker (Paar)",
+      "p": "le40745c6"
+     },
+     {
+      "anzahl": "1",
+      "name": "30 A MIDI",
+      "p": "laf25c308"
+     },
+     {
+      "anzahl": "3 m",
+      "name": "4 mm² Solarkabel rot/schwarz",
+      "p": "ld71281d9"
+     },
+     {
+      "anzahl": "5 m",
+      "name": "6 mm² Solarkabel rot/schwarz",
+      "p": "ldd977fb1"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² rot",
+      "p": "l64186eaa"
+     },
+     {
+      "anzahl": "2 m",
+      "name": "6 mm² schwarz",
+      "p": "l3e218847"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M8",
+      "p": "l71398a24"
+     },
+     {
+      "anzahl": "1",
+      "name": "6 mm² M6",
+      "p": "l86516439"
+     },
+     {
+      "anzahl": "4",
+      "name": "4 mm² Aderendhülse",
+      "p": "ldd794bec"
+     },
+     {
+      "anzahl": "10",
+      "name": "6 mm² Aderendhülse",
+      "p": "l44b7245e"
+     }
+    ],
+    "titel": "Alternative: 2 × 150 W parallel"
+   }
+  ],
   "haupt": [
    {
     "bedarf": "1",
