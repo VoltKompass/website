@@ -39,7 +39,7 @@ WR = {
 }
 BOOSTER = {
     30: "2 × 60 A MIDI, Leitung 16 mm², D+ 1,5 mm²",
-    50: "2 × 80 A MIDI, Leitung 16 mm², D+ 1,5 mm²",
+    50: "2 × 80 A MIDI, Leitung 16 mm², D+ 1,5 mm² · Starterbatterie-Ladefunktion: per App 15 min mit max. 25 A",
 }
 SOLAR = {
     100: "1 Modul 100 W, Laderegler MPPT 75/10, 20 A MIDI, 4 mm²",

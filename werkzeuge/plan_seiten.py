@@ -334,6 +334,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
             <div class="sp-wahl"><b>Ladebooster</b><div class="sp-knoepfe" id="spBooster">{knopf_boost}</div></div>
             <h2 id="spTitel" style="font-size:1.2rem;margin:0 0 8px">Solar {std["solar"]} W · Ladebooster {std["booster"]} A · {akku} Ah{f" · {wr} W" if wr else ""}</h2>
             <div class="sp-tags"><span>PDF · {seiten} Seiten</span><span id="spRegler">Laderegler {e(std["regler"])}</span>{f"<span>{LADER[wr]} A Landstrom-Ladegerät</span>" if wr else "<span>nur 12 V</span>"}</div>
+            <p id="spStarter" style="margin:10px 0 0;font-size:.95rem"{"" if std["booster"] == 50 else " hidden"}>✓ Ladebooster mit Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku.</p>
             <div class="sp-buy">
               <div class="sp-price" id="spPreis">{e(preis)}<small>Sofort-Download über Digistore24</small></div>
               <a class="btn btn-primary" id="spKauf" href="{e(std["digistore"])}" target="_blank" rel="noopener">Plan kaufen →</a>
@@ -412,6 +413,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
     }}
     document.getElementById("spTitel").textContent = `Solar ${{akt.solar}} W · Ladebooster ${{akt.booster}} A · ${{AKKU}} Ah` + (WR ? ` · ${{WR}} W` : "");
     document.getElementById("spRegler").textContent = "Laderegler " + akt.regler;
+    document.getElementById("spStarter").hidden = akt.booster !== 50;
     preisZeigen(document.getElementById("spPreis"), akt, true);
     document.getElementById("spKauf").href = link(akt);
     for (const [id, k] of [["spSolar", "solar"], ["spBooster", "booster"]])
