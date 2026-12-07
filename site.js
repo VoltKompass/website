@@ -36,13 +36,43 @@
     targets.forEach(t => observer.observe(t));
   }
 
+  // Herkunft des Besuchs (nur Kategorie wie "tiktok"; nichts Persönliches).
+  // Wird je Seitenaufruf aus ?von=, In-App-Browser und Verweis-Domain ermittelt.
+  function ermittleHerkunft() {
+    const von = new URLSearchParams(location.search).get('von');
+    if (von) return von.toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30) || 'direkt';
+    const ua = navigator.userAgent || '';
+    if (/TikTok|musical_ly|BytedanceWebview|ByteLocale/i.test(ua)) return 'tiktok';
+    if (/Instagram/i.test(ua)) return 'instagram';
+    if (/FBAN|FBAV|FB_IAB|FBIOS/i.test(ua)) return 'facebook';
+    let host = '';
+    try { host = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) {}
+    if (!host) return 'direkt';
+    if (host === location.hostname.replace(/^www\./, '')) return 'intern';
+    const liste = [
+      [/tiktok\.com$/, 'tiktok'], [/instagram\.com$/, 'instagram'],
+      [/(^|\.)facebook\.com$|(^|\.)fb\.com$|^fb\.me$/, 'facebook'],
+      [/youtube\.com$|youtu\.be$/, 'youtube'], [/(^|\.)google\./, 'google'],
+      [/bing\.com$/, 'bing'], [/duckduckgo\.com$/, 'duckduckgo'], [/ecosia\.org$/, 'ecosia'],
+      [/digistore24\.com$|checkout-ds24\.com$/, 'digistore'],
+      [/chatgpt\.com$|openai\.com$|perplexity\.ai$|claude\.ai$/, 'ki-suche'],
+      [/pinterest\./, 'pinterest'], [/reddit\.com$/, 'reddit'], [/whatsapp\.com$/, 'whatsapp'],
+      [/(^|\.)t\.co$|twitter\.com$|(^|\.)x\.com$/, 'x']
+    ];
+    for (const [re, name] of liste) if (re.test(host)) return name;
+    return host.slice(0, 40);
+  }
+  // Bewusst nichts im Browser speichern (kein Cookie, kein Storage).
+  let herkunft = 'direkt';
+  try { herkunft = ermittleHerkunft(); } catch (_) {}
+
   // Klickzähler: Klicks auf Digistore-Links anonym zählen (ohne Cookies, ohne IP)
   function meldeKlick(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
     const a = e.target.closest && e.target.closest('a[href*="checkout-ds24.com"], a[href*="digistore24.com"]');
     if (!a) return;
     const m = a.href.match(/product\/(\d+)/);
-    const daten = JSON.stringify({ p: m ? m[1] : '0', s: location.pathname });
+    const daten = JSON.stringify({ p: m ? m[1] : '0', s: location.pathname, h: herkunft });
     try {
       if (!(navigator.sendBeacon && navigator.sendBeacon('/api/klick', new Blob([daten], { type: 'text/plain' })))) {
         fetch('/api/klick', { method: 'POST', body: daten, keepalive: true });

@@ -1,5 +1,5 @@
 // Klickzähler für Digistore-Links (anonym: keine IP, keine Cookies)
-// POST /api/klick  {p: Produkt-ID, s: Seitenpfad}  -> zählt einen Klick
+// POST /api/klick  {p: Produkt-ID, s: Seitenpfad, h: Herkunft wie "tiktok"}  -> zählt einen Klick
 // GET  /api/klick?key=<geheim>[&von=JJJJ-MM-TT][&bis=JJJJ-MM-TT] -> Auswertung (nur mit Schlüssel)
 // DELETE /api/klick?key=<geheim>&id=<id> -> einzelnen Eintrag (z. B. Testklick) löschen
 import { getStore } from "@netlify/blobs";
@@ -19,9 +19,10 @@ export default async (req) => {
     try { daten = JSON.parse(await req.text()); } catch { /* leer lassen */ }
     const p = String(daten.p || "").replace(/[^0-9]/g, "").slice(0, 12);
     const s = String(daten.s || "").replace(/[^a-zA-Z0-9/._-]/g, "").slice(0, 160);
+    const h = String(daten.h || "unbekannt").toLowerCase().replace(/[^a-z0-9.-]/g, "").slice(0, 40) || "unbekannt";
     if (!p) return new Response(null, { status: 204 });
     const tag = tagBerlin();
-    await store.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { p, s, t: new Date().toISOString() });
+    await store.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { p, s, h, t: new Date().toISOString() });
     return new Response(null, { status: 204 });
   }
 
