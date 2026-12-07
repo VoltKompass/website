@@ -18,10 +18,10 @@ export default async (req) => {
     try { daten = JSON.parse(await req.text()); } catch { /* leer lassen */ }
     const p = String(daten.p || "").replace(/[^0-9]/g, "").slice(0, 12);
     const s = String(daten.s || "").replace(/[^a-zA-Z0-9/._-]/g, "").slice(0, 160);
-    if (!p) return new Response("", { status: 204 });
+    if (!p) return new Response(null, { status: 204 });
     const tag = tagBerlin();
     await store.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { p, s, t: new Date().toISOString() });
-    return new Response("", { status: 204 });
+    return new Response(null, { status: 204 });
   }
 
   if (req.method === "GET") {
@@ -43,7 +43,7 @@ export default async (req) => {
     return Response.json({ anzahl: klicks.length, klicks }, { headers: { "Cache-Control": "no-store" } });
   }
 
-  return new Response("", { status: 405 });
+  return new Response(null, { status: 405 });
 };
 
 export const config = { path: "/api/klick" };
