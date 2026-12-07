@@ -241,6 +241,8 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
     shunt, schalter = T.SHUNT.get((akku, wr), T.SHUNT_STANDARD)
     preis = std["preis"]
     seiten = std["seiten"]
+    s_min, s_max = min(p["seiten"] for p in gruppe), max(p["seiten"] for p in gruppe)
+    seiten_text = f"{s_min}" if s_min == s_max else f"{s_min}–{s_max}"
 
     # Planwerte-Tabelle
     zeilen = [
@@ -270,7 +272,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
 
     # Varianten
     var_json = [{"id": var_id(p), "slug": slug(p), "solar": p["solar"], "booster": p["booster"],
-                 "regler": p["regler"], "preis": p["preis"], "kauf": p["digistore"], "vs": vorschau_seiten(p)} for p in gruppe]
+                 "regler": p["regler"], "seiten": p["seiten"], "preis": p["preis"], "kauf": p["digistore"], "vs": vorschau_seiten(p)} for p in gruppe]
     var_rows = "".join(
         f'<tr data-v="{var_id(p)}"{" class=\"is-on\"" if p is std else ""}><td>{p["solar"]} W</td><td>{p["booster"]} A</td>'
         f'<td>{e(p["regler"])}</td><td class="sp-preis" data-slug="{slug(p)}">{e(p["preis"])}</td>'
@@ -314,7 +316,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
       <section class="blog-hero sp-hero">
         <div class="wrap">
           {breadcrumb_html(teile)}
-          <span class="eyebrow">Fertig verdrahtet · PDF · {seiten} Seiten · {len(gruppe)} Varianten</span>
+          <span class="eyebrow">Fertig verdrahtet · PDF · {seiten_text} Seiten · {len(gruppe)} Varianten</span>
           <h1>{e(t["h1"])}</h1>
           <p class="blog-lead">{e(t["lead"])}</p>
         </div>
@@ -333,7 +335,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
             <div class="sp-wahl"><b>Solarleistung</b><div class="sp-knoepfe" id="spSolar">{knopf_solar}</div></div>
             <div class="sp-wahl"><b>Ladebooster</b><div class="sp-knoepfe" id="spBooster">{knopf_boost}</div></div>
             <h2 id="spTitel" style="font-size:1.2rem;margin:0 0 8px">Solar {std["solar"]} W · Ladebooster {std["booster"]} A · {akku} Ah{f" · {wr} W" if wr else ""}</h2>
-            <div class="sp-tags"><span>PDF · {seiten} Seiten</span><span id="spRegler">Laderegler {e(std["regler"])}</span>{f"<span>{LADER[wr]} A Landstrom-Ladegerät</span>" if wr else "<span>nur 12 V</span>"}</div>
+            <div class="sp-tags"><span id="spSeiten">PDF · {seiten} Seiten</span><span id="spRegler">Laderegler {e(std["regler"])}</span>{f"<span>{LADER[wr]} A Landstrom-Ladegerät</span>" if wr else "<span>nur 12 V</span>"}</div>
             <p id="spStarter" style="margin:10px 0 0;font-size:.95rem"{"" if std["booster"] == 50 else " hidden"}>✓ Ladebooster mit Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku.</p>
             <div class="sp-buy">
               <div class="sp-price" id="spPreis">{e(preis)}<small>Sofort-Download über Digistore24</small></div>
@@ -413,6 +415,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
     }}
     document.getElementById("spTitel").textContent = `Solar ${{akt.solar}} W · Ladebooster ${{akt.booster}} A · ${{AKKU}} Ah` + (WR ? ` · ${{WR}} W` : "");
     document.getElementById("spRegler").textContent = "Laderegler " + akt.regler;
+    document.getElementById("spSeiten").textContent = `PDF · ${{akt.seiten}} Seiten`;
     document.getElementById("spStarter").hidden = akt.booster !== 50;
     preisZeigen(document.getElementById("spPreis"), akt, true);
     document.getElementById("spKauf").href = link(akt);
