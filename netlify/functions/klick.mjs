@@ -1,6 +1,7 @@
 // Klickzähler für Digistore-Links (anonym: keine IP, keine Cookies)
 // POST /api/klick  {p: Produkt-ID, s: Seitenpfad}  -> zählt einen Klick
 // GET  /api/klick?key=<geheim>[&von=JJJJ-MM-TT][&bis=JJJJ-MM-TT] -> Auswertung (nur mit Schlüssel)
+// DELETE /api/klick?key=<geheim>&id=<id> -> einzelnen Eintrag (z. B. Testklick) löschen
 import { getStore } from "@netlify/blobs";
 import { createHash, randomUUID } from "node:crypto";
 
@@ -38,9 +39,20 @@ export default async (req) => {
       const tag = b.key.slice(0, 10);
       if (tag < von || tag > bis) continue;
       const d = await store.get(b.key, { type: "json" });
-      if (d) klicks.push({ tag, ...d });
+      if (d) klicks.push({ id: b.key, tag, ...d });
     }
     return Response.json({ anzahl: klicks.length, klicks }, { headers: { "Cache-Control": "no-store" } });
+  }
+
+  if (req.method === "DELETE") {
+    const url = new URL(req.url);
+    if (createHash("sha256").update(url.searchParams.get("key") || "").digest("hex") !== KEY_HASH) {
+      return new Response("Nicht erlaubt", { status: 403 });
+    }
+    const id = url.searchParams.get("id") || "";
+    if (!/^\d{4}-\d{2}-\d{2}\/[\w-]+$/.test(id)) return new Response("id fehlt", { status: 400 });
+    await store.delete(id);
+    return new Response(null, { status: 204 });
   }
 
   return new Response(null, { status: 405 });
