@@ -392,5 +392,5 @@ UEBERSICHT = {
         title="Schaltpläne Wohnmobil mit 50 A Ladebooster",
         h1="Schaltpläne mit 50-A-Ladebooster",
         desc="Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.",
-        text="<p>Der 50-A-Ladebooster lädt während der Fahrt deutlich mehr nach und passt besonders zu großen Akkus. Im Plan ist er mit zwei 80-A-MIDI-Sicherungen und 16 mm² angeschlossen; ist der Weg von der Starterbatterie länger als 3 m, zeigt der Plan die Lösung mit 25 mm². Ob deine Lichtmaschine das schafft, steht im Beitrag <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a>.</p>"),
+        text="<p>Der 50-A-Ladebooster lädt während der Fahrt deutlich mehr nach und passt besonders zu großen Akkus. Im Plan ist er mit zwei 80-A-MIDI-Sicherungen und 16 mm² angeschlossen; ist der Weg von der Starterbatterie länger als 3 m, zeigt der Plan die Lösung mit 25 mm². Dazu hat er eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt der Ladebooster sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Ob deine Lichtmaschine das schafft, steht im Beitrag <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a>.</p>"),
 }
