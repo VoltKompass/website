@@ -322,6 +322,7 @@ function zeichne(hinweis = "") {
       <li>Teilpläne zum schrittweisen Verkabeln</li>
       <li>Materialliste mit Links zu jedem Teil</li>
       <li>Einstellungen für Laderegler und Ladebooster</li>
+      ${p.booster === 50 ? `<li>Ladebooster mit Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku</li>` : ""}
       ${p.inverter ? `<li>230-V-Seite mit FI/LS und Landstrom</li><li>Wechselrichter mit eingebautem ${LADER[p.inverter]}-A-Ladegerät: lädt den Akku am Landstrom</li>` : ""}
     </ul>
     <div class="slp-buy">
