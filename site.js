@@ -35,4 +35,20 @@
     }, { rootMargin: '-40% 0px -55% 0px' });
     targets.forEach(t => observer.observe(t));
   }
+
+  // Klickzähler: Klicks auf Digistore-Links anonym zählen (ohne Cookies, ohne IP)
+  function meldeKlick(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    const a = e.target.closest && e.target.closest('a[href*="checkout-ds24.com"], a[href*="digistore24.com"]');
+    if (!a) return;
+    const m = a.href.match(/product\/(\d+)/);
+    const daten = JSON.stringify({ p: m ? m[1] : '0', s: location.pathname });
+    try {
+      if (!(navigator.sendBeacon && navigator.sendBeacon('/api/klick', new Blob([daten], { type: 'text/plain' })))) {
+        fetch('/api/klick', { method: 'POST', body: daten, keepalive: true });
+      }
+    } catch (_) { /* Zählen darf den Kauf nie stören */ }
+  }
+  document.addEventListener('click', meldeKlick, true);
+  document.addEventListener('auxclick', meldeKlick, true);
 })();

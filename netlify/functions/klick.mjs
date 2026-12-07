@@ -1,0 +1,49 @@
+// Klickzähler für Digistore-Links (anonym: keine IP, keine Cookies)
+// POST /api/klick  {p: Produkt-ID, s: Seitenpfad}  -> zählt einen Klick
+// GET  /api/klick?key=<geheim>[&von=JJJJ-MM-TT][&bis=JJJJ-MM-TT] -> Auswertung (nur mit Schlüssel)
+import { getStore } from "@netlify/blobs";
+import { createHash, randomUUID } from "node:crypto";
+
+const KEY_HASH = "66abc97abfd0489abc43929f3fe49c363825fb42d942ef114b797341fc71674c";
+
+function tagBerlin(d = new Date()) {
+  return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Berlin" }).format(d);
+}
+
+export default async (req) => {
+  const store = getStore({ name: "klicks", consistency: "strong" });
+
+  if (req.method === "POST") {
+    let daten = {};
+    try { daten = JSON.parse(await req.text()); } catch { /* leer lassen */ }
+    const p = String(daten.p || "").replace(/[^0-9]/g, "").slice(0, 12);
+    const s = String(daten.s || "").replace(/[^a-zA-Z0-9/._-]/g, "").slice(0, 160);
+    if (!p) return new Response("", { status: 204 });
+    const tag = tagBerlin();
+    await store.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { p, s, t: new Date().toISOString() });
+    return new Response("", { status: 204 });
+  }
+
+  if (req.method === "GET") {
+    const url = new URL(req.url);
+    const key = url.searchParams.get("key") || "";
+    if (createHash("sha256").update(key).digest("hex") !== KEY_HASH) {
+      return new Response("Nicht erlaubt", { status: 403 });
+    }
+    const von = url.searchParams.get("von") || "0000-00-00";
+    const bis = url.searchParams.get("bis") || "9999-99-99";
+    const { blobs } = await store.list();
+    const klicks = [];
+    for (const b of blobs) {
+      const tag = b.key.slice(0, 10);
+      if (tag < von || tag > bis) continue;
+      const d = await store.get(b.key, { type: "json" });
+      if (d) klicks.push({ tag, ...d });
+    }
+    return Response.json({ anzahl: klicks.length, klicks }, { headers: { "Cache-Control": "no-store" } });
+  }
+
+  return new Response("", { status: 405 });
+};
+
+export const config = { path: "/api/klick" };
