@@ -263,6 +263,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
     zeilen += [
         ("Ladebooster 30 A", T.BOOSTER[30]),
         ("Ladebooster 50 A", T.BOOSTER[50]),
+        *([("Ladebooster 70 A", T.BOOSTER[70])] if any(p["booster"] == 70 for p in gruppe) else []),
         ("Solar 100 W", T.SOLAR[100]),
         ("Solar 200 W", T.SOLAR[200]),
         ("Solar 300 W", T.SOLAR[300]),
@@ -279,7 +280,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
         f'<td><a href="{e(p["digistore"])}" class="sp-kauf" data-slug="{slug(p)}" target="_blank" rel="noopener">Kaufen →</a> · '
         f'<a href="#{var_id(p)}" class="sp-zeig">ansehen</a></td></tr>' for p in gruppe)
     knopf_solar = "".join(f'<a href="#solar{s}-booster{STANDARD[1]}" data-k="solar" data-w="{s}"{" class=\"is-on\"" if s == STANDARD[0] else ""}>{s} W</a>' for s in (100, 200, 300, 400))
-    knopf_boost = "".join(f'<a href="#solar{STANDARD[0]}-booster{b}" data-k="booster" data-w="{b}"{" class=\"is-on\"" if b == STANDARD[1] else ""}>{b} A</a>' for b in (30, 50))
+    knopf_boost = "".join(f'<a href="#solar{STANDARD[0]}-booster{b}" data-k="booster" data-w="{b}"{" class=\"is-on\"" if b == STANDARD[1] else ""}>{b} A</a>' for b in sorted({p["booster"] for p in gruppe}))
 
     vorschau = vorschau_seiten(std)
     slides = "".join(f'<div class="sp-slide{" is-on" if i == 0 else ""}" data-s="{s}" data-n="{n}">'
@@ -337,6 +338,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
             <h2 id="spTitel" style="font-size:1.2rem;margin:0 0 8px">Solar {std["solar"]} W · Ladebooster {std["booster"]} A · {akku} Ah{f" · {wr} W" if wr else ""}</h2>
             <div class="sp-tags"><span id="spSeiten">PDF · {seiten} Seiten</span><span id="spRegler">Laderegler {e(std["regler"])}</span>{f"<span>{LADER[wr]} A Landstrom-Ladegerät</span>" if wr else "<span>nur 12 V</span>"}</div>
             <p id="spStarter" style="margin:10px 0 0;font-size:.95rem"{"" if std["booster"] == 50 else " hidden"}>✓ Ladebooster mit Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku.</p>
+            <p id="spLima" style="margin:10px 0 0;font-size:.95rem"{"" if std["booster"] == 70 else " hidden"}>⚠ Hinweis zur Lichtmaschine: Der 70-A-Ladebooster braucht eine Lichtmaschine ab ca. 220 A.</p>
             <div class="sp-buy">
               <div class="sp-price" id="spPreis">{e(preis)}<small>Sofort-Download über Digistore24</small></div>
               <a class="btn btn-primary" id="spKauf" href="{e(std["digistore"])}" target="_blank" rel="noopener">Plan kaufen →</a>
@@ -350,7 +352,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
       <section class="blog-section{" blog-section-alt" if len(t["abschnitte"]) % 2 else ""}" id="variante">
         <div class="wrap sp-text">
           <h2>Welche Variante passt?</h2>
-          {t["variante"]}
+          {t["variante"]}{T.VARIANTE_70 if any(p["booster"] == 70 for p in gruppe) else ""}
           <p>Mehr dazu: <a href="/ladebooster-30a-oder-50a-wirkungsgrad.html">30 A oder 50 A Ladebooster</a> · <a href="/ladebooster-lichtmaschine.html">Ladebooster und Lichtmaschine</a> · <a href="/mppt-laderegler-wohnmobil.html">MPPT-Laderegler</a></p>
           <div class="sp-tabelle"><table class="sp-varianten">
             <thead><tr><th>Solar</th><th>Ladebooster</th><th>Laderegler</th><th>Preis</th><th></th></tr></thead>
@@ -390,7 +392,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
   </main>
 """
     skript = f"""
-<script src="/plaene-daten.js?v=3"></script>
+<script src="/plaene-daten.js?v=4"></script>
 <script>
 // Varianten umschalten (Solar/Booster), Bild, Preis und Kauf-Link anpassen. Ohne JS bleibt die Standardvariante.
 (() => {{
@@ -417,6 +419,7 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
     document.getElementById("spRegler").textContent = "Laderegler " + akt.regler;
     document.getElementById("spSeiten").textContent = `PDF · ${{akt.seiten}} Seiten`;
     document.getElementById("spStarter").hidden = akt.booster !== 50;
+    const lima = document.getElementById("spLima"); if (lima) lima.hidden = akt.booster !== 70;
     preisZeigen(document.getElementById("spPreis"), akt, true);
     document.getElementById("spKauf").href = link(akt);
     for (const [id, k] of [["spSolar", "solar"], ["spBooster", "booster"]])
@@ -482,7 +485,8 @@ def uebersicht_seite(art, wert, gruppen):
         treffer = [(a, w) for a, w in gruppen if w == wert]
         hash_ = ""
     else:
-        treffer = sorted(gruppen)
+        k = "solar" if art == "solar" else "booster"
+        treffer = sorted(g for g in gruppen if any(p[k] == wert for p in gruppen[g]))
         hash_ = f"#solar{wert}-booster{STANDARD[1]}" if art == "solar" else f"#solar{STANDARD[0]}-booster{wert}"
     karten = []
     for a, w in sorted(treffer):
@@ -592,8 +596,8 @@ def main():
     if fehlt:
         sys.exit(f"Texte/Werte fehlen für: {fehlt} – in plan_seiten_texte.py ergänzen")
     for k, g in gruppen.items():
-        if len(g) not in (6, 8) or not any((p["solar"], p["booster"]) == STANDARD for p in g):
-            sys.exit(f"Gruppe {k} hat nicht die 6 oder 8 erwarteten Varianten")
+        if len(g) not in (6, 8, 12) or not any((p["solar"], p["booster"]) == STANDARD for p in g):
+            sys.exit(f"Gruppe {k} hat nicht die 6, 8 oder 12 erwarteten Varianten")
 
     ORDNER.mkdir(exist_ok=True)
     urls = []

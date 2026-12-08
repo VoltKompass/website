@@ -190,6 +190,7 @@
             <h2 id="spTitel" style="font-size:1.2rem;margin:0 0 8px">Solar 200 W · Ladebooster 50 A · 100 Ah · 1000 W</h2>
             <div class="sp-tags"><span id="spSeiten">PDF · 8 Seiten</span><span id="spRegler">Laderegler MPPT 75/15</span><span>20 A Landstrom-Ladegerät</span></div>
             <p id="spStarter" style="margin:10px 0 0;font-size:.95rem">✓ Ladebooster mit Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku.</p>
+            <p id="spLima" style="margin:10px 0 0;font-size:.95rem" hidden>⚠ Hinweis zur Lichtmaschine: Der 70-A-Ladebooster braucht eine Lichtmaschine ab ca. 220 A.</p>
             <div class="sp-buy">
               <div class="sp-price" id="spPreis">17 €<small>Sofort-Download über Digistore24</small></div>
               <a class="btn btn-primary" id="spKauf" href="https://www.checkout-ds24.com/product/770932" target="_blank" rel="noopener">Plan kaufen →</a>
@@ -260,7 +261,7 @@
   </div>
 </footer>
 
-<script src="/plaene-daten.js?v=3"></script>
+<script src="/plaene-daten.js?v=4"></script>
 <script>
 // Varianten umschalten (Solar/Booster), Bild, Preis und Kauf-Link anpassen. Ohne JS bleibt die Standardvariante.
 (() => {
@@ -287,6 +288,7 @@
     document.getElementById("spRegler").textContent = "Laderegler " + akt.regler;
     document.getElementById("spSeiten").textContent = `PDF · ${akt.seiten} Seiten`;
     document.getElementById("spStarter").hidden = akt.booster !== 50;
+    const lima = document.getElementById("spLima"); if (lima) lima.hidden = akt.booster !== 70;
     preisZeigen(document.getElementById("spPreis"), akt, true);
     document.getElementById("spKauf").href = link(akt);
     for (const [id, k] of [["spSolar", "solar"], ["spBooster", "booster"]])

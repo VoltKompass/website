@@ -4,7 +4,7 @@ Wird von werkzeuge/plan_seiten.py gelesen. Hier nur Inhalte pflegen, kein Layout
 
 WERTE: aus den Materiallisten der PPTX-Pläne (Desktop/claude/Stromlaufplan/Pläne),
 Stand 26.11.2026. Innerhalb einer Seite (Akku + Wechselrichter) sind Hauptsicherung,
-Hauptleitung und Wechselrichter-Teil in allen 8 Varianten gleich.
+Hauptleitung und Wechselrichter-Teil in allen Varianten gleich.
 Ändert sich ein Plan, hier nachziehen.
 """
 
@@ -40,6 +40,7 @@ WR = {
 BOOSTER = {
     30: "2 × 60 A MIDI, Leitung 16 mm², D+ 1,5 mm²",
     50: "2 × 80 A MIDI, Leitung 16 mm², D+ 1,5 mm² · Starterbatterie-Ladefunktion: per App 15 min mit max. 25 A",
+    70: "100 A MEGA an der Starterbatterie, 100 A MIDI im Verteiler, Leitung 25 mm² mit Aderendhülsen, D+ 1,5 mm² · Lichtmaschine ab ca. 220 A",
 }
 SOLAR = {
     100: "1 Modul 100 W, Laderegler MPPT 75/10, 20 A MIDI, 4 mm²",
@@ -90,7 +91,7 @@ SEITEN = {
 (200, 0): dict(
     kurz="200 Ah · nur 12 V",
     title="Schaltplan Wohnmobil 200 Ah LiFePO4 ohne Wechselrichter (12 V)",
-    desc="Schaltplan fürs Wohnmobil mit 200 Ah LiFePO4, Solar 100–400 W und Ladebooster 30 oder 50 A als reine 12-V-Anlage. Fertig verdrahtet mit Querschnitten, Sicherungen, Materialliste und Geräte-Einstellungen.",
+    desc="Schaltplan fürs Wohnmobil mit 200 Ah LiFePO4, Solar 100–400 W und Ladebooster 30, 50 oder 70 A als reine 12-V-Anlage. Fertig verdrahtet mit Querschnitten, Sicherungen, Materialliste und Geräte-Einstellungen.",
     h1="Schaltplan Wohnmobil: 200 Ah LiFePO4, reine 12-V-Anlage",
     lead="Doppelt so viel Energie wie mit 100 Ah, aber dieselbe einfache Verkabelung: Die reine 12-V-Anlage mit 200 Ah ist der Klassiker für längeres Freistehen.",
     abschnitte=[
@@ -156,7 +157,7 @@ SEITEN = {
 (320, 0): dict(
     kurz="320 Ah · nur 12 V",
     title="Schaltplan Wohnmobil 320 Ah LiFePO4 ohne Wechselrichter (12 V)",
-    desc="Schaltplan fürs Wohnmobil mit 320 Ah LiFePO4 als reine 12-V-Anlage: Solar 100–400 W, Ladebooster 30 oder 50 A, Hauptleitung 35 mm². PDF mit Sicherungen, Materialliste und Einstellungen.",
+    desc="Schaltplan fürs Wohnmobil mit 320 Ah LiFePO4 als reine 12-V-Anlage: Solar 100–400 W, Ladebooster 30, 50 oder 70 A, Hauptleitung 35 mm². PDF mit Sicherungen, Materialliste und Einstellungen.",
     h1="Schaltplan Wohnmobil: 320 Ah LiFePO4, reine 12-V-Anlage",
     lead="Viel Speicher, keine 230 V: Mit 320 Ah stehst du lange autark, und die Verkabelung bleibt so einfach wie bei den kleinen Plänen.",
     abschnitte=[
@@ -204,7 +205,7 @@ SEITEN = {
 (320, 2000): dict(
     kurz="320 Ah · 2000 W",
     title="Schaltplan Wohnmobil 320 Ah LiFePO4 mit 2000 W Wechselrichter",
-    desc="Schaltplan Wohnmobil mit 320 Ah LiFePO4, 2000-W-Sinus-Wechselrichter mit 40-A-Ladegerät, Solar 100–400 W und Ladebooster 30/50 A. 70 mm², 250 A Hauptsicherung, FI/LS und Materialliste.",
+    desc="Schaltplan Wohnmobil mit 320 Ah LiFePO4, 2000-W-Sinus-Wechselrichter mit 40-A-Ladegerät, Solar 100–400 W und Ladebooster 30/50/70 A. 70 mm², 250 A Hauptsicherung, FI/LS und Materialliste.",
     h1="Schaltplan Wohnmobil: 320 Ah LiFePO4 und 2000-W-Wechselrichter",
     lead="Die Komplettanlage für den Alltag im Wohnmobil: 320 Ah Speicher, 2000 W an der Steckdose und 40 A Ladestrom am Landstrom.",
     abschnitte=[
@@ -331,7 +332,7 @@ UEBERSICHT = {
         datei="ohne-wechselrichter",
         title="Schaltpläne Wohnmobil ohne Wechselrichter: reine 12-V-Anlage",
         h1="Schaltpläne ohne Wechselrichter (nur 12 V)",
-        desc="Wohnmobil-Schaltpläne als reine 12-V-Anlage ohne Wechselrichter: LiFePO4 100 bis 640 Ah, Solar 100–400 W und Ladebooster 30 oder 50 A. Fertig verdrahtet mit Materialliste.",
+        desc="Wohnmobil-Schaltpläne als reine 12-V-Anlage ohne Wechselrichter: LiFePO4 100 bis 640 Ah, Solar 100–400 W und Ladebooster 30, 50 oder 70 A. Fertig verdrahtet mit Materialliste.",
         text="<p>Ohne Wechselrichter bleibt die Anlage einfach: keine 230-V-Seite, kein Leerlaufverbrauch und eine Hauptleitung mit 35 mm², egal wie groß der Akku ist. Ideal, wenn Kühlschrank, Heizung und Laptop auf 12 V laufen.</p>"),
     ("wr", 1000): dict(
         datei="wechselrichter-1000w",
@@ -393,4 +394,13 @@ UEBERSICHT = {
         h1="Schaltpläne mit 50-A-Ladebooster",
         desc="Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.",
         text="<p>Der 50-A-Ladebooster lädt während der Fahrt deutlich mehr nach und passt besonders zu großen Akkus. Im Plan ist er mit zwei 80-A-MIDI-Sicherungen und 16 mm² angeschlossen; ist der Weg von der Starterbatterie länger als 3 m, zeigt der Plan die Lösung mit 25 mm². Dazu hat er eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt der Ladebooster sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Ob deine Lichtmaschine das schafft, steht im Beitrag <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a>.</p>"),
+    ("booster", 70): dict(
+        datei="ladebooster-70a",
+        title="Schaltpläne Wohnmobil mit 70 A Ladebooster",
+        h1="Schaltpläne mit 70-A-Ladebooster",
+        desc="Wohnmobil-Schaltpläne mit 70-A-Ladebooster: 100 A MEGA und 100 A MIDI, 25 mm² mit Aderendhülsen, für LiFePO4 200 bis 640 Ah, mit Solar und optional Wechselrichter. Lichtmaschine ab ca. 220 A.",
+        text="<p>Der 70-A-Ladebooster lädt während der Fahrt am meisten nach und passt zu großen Akkus. Im Plan ist er mit 25 mm² und Aderendhülsen angeschlossen, abgesichert mit 100 A MEGA an der Starterbatterie und 100 A MIDI im Verteiler. Den 70-A-Ladebooster gibt es für 200, 320 und 640 Ah. Wichtig ist die Lichtmaschine: Der Booster zieht bis ca. 75 A aus ihr, deshalb passt er ab ca. 220 A. Bei 180–200 A den Eingangsstrom in der App begrenzen, bei 110–140 A lieber den 30- oder 50-A-Ladebooster wählen. Mehr dazu im Beitrag <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a>.</p>"),
 }
+
+# Zusatz im Abschnitt „Welche Variante passt?“ auf Seiten mit 70-A-Plänen (200, 320, 640 Ah)
+VARIANTE_70 = "<p>Für Fahrzeuge mit kräftiger Lichtmaschine gibt es den <b>70-A-Ladebooster</b>. Er braucht eine Lichtmaschine ab ca. 220 A. Bei 180–200 A begrenzt du den Eingangsstrom in der App, bei 110–140 A nimmst du besser 30 oder 50 A.</p>"
