@@ -81,4 +81,14 @@
   }
   document.addEventListener('click', meldeKlick, true);
   document.addEventListener('auxclick', meldeKlick, true);
+
+  // Aufrufzähler: Aufrufe der Pläne-Seiten anonym zählen (ohne Cookies, ohne IP)
+  if (/^\/(stromlaufplaene(\.html)?$|schaltplan\/)/.test(location.pathname)) {
+    try {
+      const daten = JSON.stringify({ a: 1, s: location.pathname, v: new URLSearchParams(location.search).get('plan') || '', h: herkunft });
+      if (!(navigator.sendBeacon && navigator.sendBeacon('/api/klick', new Blob([daten], { type: 'text/plain' })))) {
+        fetch('/api/klick', { method: 'POST', body: daten, keepalive: true });
+      }
+    } catch (_) { /* Zählen darf nie stören */ }
+  }
 })();

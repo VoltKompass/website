@@ -1,7 +1,8 @@
 // Klickzähler für Digistore-Links (anonym: keine IP, keine Cookies)
 // POST /api/klick  {p: Produkt-ID, s: Seitenpfad, h: Herkunft wie "tiktok"}  -> zählt einen Klick
+// POST /api/klick  {a: 1, s: Seitenpfad, v: vorgewählter Plan, h: Herkunft}    -> zählt einen Seitenaufruf (Pläne-Seiten)
 // GET  /api/klick?key=<geheim>[&von=JJJJ-MM-TT][&bis=JJJJ-MM-TT] -> Auswertung (nur mit Schlüssel)
-// DELETE /api/klick?key=<geheim>&id=<id> -> einzelnen Eintrag (z. B. Testklick) löschen
+// DELETE /api/klick?key=<geheim>&id=<id>[&art=aufruf] -> einzelnen Eintrag (z. B. Testklick) löschen
 import { getStore } from "@netlify/blobs";
 import { createHash, randomUUID } from "node:crypto";
 
@@ -13,6 +14,7 @@ function tagBerlin(d = new Date()) {
 
 export default async (req) => {
   const store = getStore({ name: "klicks", consistency: "strong" });
+  const aufrufStore = getStore({ name: "aufrufe", consistency: "strong" });
 
   if (req.method === "POST") {
     let daten = {};
@@ -20,8 +22,14 @@ export default async (req) => {
     const p = String(daten.p || "").replace(/[^0-9]/g, "").slice(0, 12);
     const s = String(daten.s || "").replace(/[^a-zA-Z0-9/._-]/g, "").slice(0, 160);
     const h = String(daten.h || "unbekannt").toLowerCase().replace(/[^a-z0-9.-]/g, "").slice(0, 40) || "unbekannt";
-    if (!p) return new Response(null, { status: 204 });
     const tag = tagBerlin();
+    if (daten.a) {
+      if (!/^\/(stromlaufplaene(\.html)?$|schaltplan\/)/.test(s)) return new Response(null, { status: 204 });
+      const v = String(daten.v || "").toLowerCase().replace(/[^a-z0-9-]/g, "").slice(0, 60);
+      await aufrufStore.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { s, v, h, t: new Date().toISOString() });
+      return new Response(null, { status: 204 });
+    }
+    if (!p) return new Response(null, { status: 204 });
     await store.setJSON(`${tag}/${Date.now()}-${randomUUID().slice(0, 8)}`, { p, s, h, t: new Date().toISOString() });
     return new Response(null, { status: 204 });
   }
@@ -34,15 +42,20 @@ export default async (req) => {
     }
     const von = url.searchParams.get("von") || "0000-00-00";
     const bis = url.searchParams.get("bis") || "9999-99-99";
-    const { blobs } = await store.list();
-    const klicks = [];
-    for (const b of blobs) {
-      const tag = b.key.slice(0, 10);
-      if (tag < von || tag > bis) continue;
-      const d = await store.get(b.key, { type: "json" });
-      if (d) klicks.push({ id: b.key, tag, ...d });
+    async function lese(st) {
+      const { blobs } = await st.list();
+      const liste = [];
+      for (const b of blobs) {
+        const tag = b.key.slice(0, 10);
+        if (tag < von || tag > bis) continue;
+        const d = await st.get(b.key, { type: "json" });
+        if (d) liste.push({ id: b.key, tag, ...d });
+      }
+      return liste;
     }
-    return Response.json({ anzahl: klicks.length, klicks }, { headers: { "Cache-Control": "no-store" } });
+    const [klicks, aufrufe] = await Promise.all([lese(store), lese(aufrufStore)]);
+    return Response.json({ anzahl: klicks.length, klicks, aufrufeAnzahl: aufrufe.length, aufrufe },
+      { headers: { "Cache-Control": "no-store" } });
   }
 
   if (req.method === "DELETE") {
@@ -52,7 +65,7 @@ export default async (req) => {
     }
     const id = url.searchParams.get("id") || "";
     if (!/^\d{4}-\d{2}-\d{2}\/[\w-]+$/.test(id)) return new Response("id fehlt", { status: 400 });
-    await store.delete(id);
+    await (url.searchParams.get("art") === "aufruf" ? aufrufStore : store).delete(id);
     return new Response(null, { status: 204 });
   }
 
