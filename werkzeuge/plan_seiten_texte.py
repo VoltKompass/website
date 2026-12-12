@@ -389,11 +389,50 @@ UEBERSICHT = {
         desc="Wohnmobil-Schaltpläne mit 30-A-Ladebooster: zwei 60-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.",
         text="<p>Der 30-A-Ladebooster passt zu kleineren Lichtmaschinen und kleineren Akkus. Im Plan ist er mit zwei 60-A-MIDI-Sicherungen und 16 mm² angeschlossen. Welche Größe zu deinem Fahrzeug passt, erkläre ich im Beitrag <a href=\"/ladebooster-30a-oder-50a-wirkungsgrad.html\">30 A oder 50 A Ladebooster</a>.</p>"),
     ("booster", 50): dict(
+        # Pilot 12.12.2026: Seite auf die Suche „Ladebooster 50 A anschließen / Kabelquerschnitt / Sicherung“ ausgerichtet.
+        # Werte aus dem Plan (Folie 4, Orion XS 12/12-50A) und den Beiträgen ladebooster-wohnmobil / ladebooster-lichtmaschine.
         datei="ladebooster-50a",
-        title="Schaltpläne Wohnmobil mit 50 A Ladebooster",
-        h1="Schaltpläne mit 50-A-Ladebooster",
-        desc="Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.",
-        text="<p>Der 50-A-Ladebooster lädt während der Fahrt deutlich mehr nach und passt besonders zu großen Akkus. Im Plan ist er mit zwei 80-A-MIDI-Sicherungen und 16 mm² angeschlossen; ist der Weg von der Starterbatterie länger als 3 m, zeigt der Plan die Lösung mit 25 mm². Dazu hat er eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt der Ladebooster sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Ob deine Lichtmaschine das schafft, steht im Beitrag <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a>.</p>"),
+        kurz="Schaltpläne mit 50-A-Ladebooster",
+        title="Ladebooster 50 A anschließen: Kabel, Sicherung & Schaltplan fürs Wohnmobil",
+        h1="Ladebooster 50 A im Wohnmobil anschließen: Kabel, Sicherung und Schaltplan",
+        desc="50-A-Ladebooster im Wohnmobil anschließen: 16 mm² Plusleitung, 80-A-MIDI-Sicherung auf beiden Plusseiten, D+ mit 1,5 mm², bei mehr als 3 m Leitungsweg 25 mm². Dazu fertige Schaltpläne mit LiFePO4 100 bis 640 Ah.",
+        text="<p>Ein 50-A-Ladebooster wird mit <b>16 mm²</b> angeschlossen und auf <b>beiden Plusseiten mit 80 A MIDI</b> abgesichert. Ist der Weg von der Starterbatterie zum Ladebooster länger als 3 m, verlegst du die Plusleitung in 25 mm². Das Trennrelais am Elektroblock muss deaktiviert werden. Die Werte stammen aus meinen fertigen Schaltplänen mit dem Victron Orion XS 12/12-50A.</p>",
+        kurz_titel="Die Werte aus dem Plan",
+        kurzantwort=[
+            ("Starterbatterie → Ladebooster", "16 mm² Plus, abgesichert mit 80 A MIDI"),
+            ("Leitungsweg länger als 3 m", "Plusleitung in 25 mm² bis zu einer kleinen Busbar kurz vor dem Ladebooster, von dort ein kurzes Stück 16 mm² in den Booster (25 mm² passt nicht in die Klemme des Orion XS 50 A)"),
+            ("Ladebooster → Bordbatterie", "16 mm² Plus, abgesichert mit 80 A MIDI"),
+            ("Minus", "16 mm²"),
+            ("Zündungssignal", "D+ mit 1,5 mm²"),
+            ("Trennrelais im Elektroblock", "deaktivieren, sonst umgeht es den Ladebooster"),
+        ],
+        kurz_fuss='<p style="margin:10px 0 0;font-size:.85rem;color:var(--text-2)">Beispielwerte aus dem Plan. Herstellerangaben haben Vorrang. Querschnitt für deine Leitungslänge prüfen: <a href="/kabelquerschnitt-wohnmobil-kabelrechner.html">Kabelrechner</a> · <a href="/sicherung-kabel-wohnmobil-sicherungsrechner.html">Sicherungsrechner</a></p>',
+        bild=((200, 2000), 4, "Teilplan Ladebooster 50 A: Starterbatterie, zwei 80-A-MIDI-Sicherungen, Orion XS 50 A und Verteiler (Vorschau)"),
+        bild_text="<h2 style=\"margin-top:0\">So sieht der Teilplan Ladebooster aus</h2><p>Im fertigen Plan hat der Ladebooster eine eigene Seite: jede Leitung mit Querschnitt und Länge, beide Sicherungen, alle Kabelschuhe mit Bolzengröße, die D+-Leitung und die Einstellungen für den Orion XS. Dazu die Hinweise zum Trennrelais und zur Lösung mit 25 mm² bei langem Leitungsweg.</p><p><a class=\"btn btn-primary\" href=\"#plaene\">Passenden Plan wählen</a></p>",
+        abschnitte=[
+            ("Passt ein 50-A-Ladebooster zu deiner Lichtmaschine?",
+             "<p>Die Lichtmaschine setzt die Grenze, nicht der Akku. Als grobe Faustregel nutze ich höchstens rund 40 Prozent ihres Nennstroms für den Ladebooster. An einer 180- oder 200-A-Lichtmaschine sind 50 A gut möglich. Bei 110 oder 140 A bleiben meist nur 20 bis 30 A übrig.</p>"
+             "<p>Dann musst du nicht zum kleineren Gerät greifen: Den Orion XS stellst du per App am Eingang von 1 bis 50 A ein. Auf 35 A begrenzt belastet er die Lichtmaschine wie ein 30-A-Booster, liefert wegen des besseren Wirkungsgrads aber rund 33,5 A in die Bordbatterie. Den Rechenweg zeige ich in <a href=\"/ladebooster-lichtmaschine.html\">Ladebooster und Lichtmaschine</a> und <a href=\"/ladebooster-30a-oder-50a-wirkungsgrad.html\">30 A oder 50 A Ladebooster</a>.</p>"),
+            ("Ladebooster für LiFePO4 einstellen",
+             "<p>Für LiFePO4 stellst du im Plan 14,2 V Ladespannung und 13,5 V Erhaltung ein, die Ausgleichsladung bleibt aus. Gleiche die Ladespannung immer mit dem Datenblatt deines Akkus ab und nutze am Laderegler dieselben Spannungen. Die komplette Einstellliste für den Orion XS steht im Plan.</p>"
+             "<p>Zusätzlich hat der Orion XS eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Alles zu Auswahl, Einbauort und Inbetriebnahme steht im Ratgeber <a href=\"/ladebooster-wohnmobil.html\">Ladebooster im Wohnmobil</a>.</p>"),
+            ("Welcher Akku passt zum 50-A-Ladebooster?",
+             "<p>Den 50-A-Ladebooster gibt es in meinen Plänen mit allen vier Akkugrößen. Der Ladestrom darf den maximalen Ladestrom deines Akkus laut Hersteller nicht überschreiten.</p>"
+             "<div class=\"sp-tabelle\"><table class=\"sp-werte\"><tr><th>100 Ah LiFePO4</th><td><a href=\"/schaltplan/akku-100ah.html\">8 Pläne mit 50 A</a></td></tr><tr><th>200 Ah LiFePO4</th><td><a href=\"/schaltplan/akku-200ah.html\">16 Pläne mit 50 A</a></td></tr><tr><th>320 Ah LiFePO4</th><td><a href=\"/schaltplan/akku-320ah.html\">16 Pläne mit 50 A</a></td></tr><tr><th>640 Ah LiFePO4</th><td><a href=\"/schaltplan/akku-640ah.html\">20 Pläne mit 50 A</a></td></tr></table></div>"),
+        ],
+        karten_titel="Alle Schaltpläne mit 50-A-Ladebooster",
+        faq=[
+            ("Welche Sicherung gehört zwischen Ladebooster und Batterie?",
+             "Beim 50-A-Ladebooster sitzt auf beiden Plusseiten eine 80-A-MIDI-Sicherung: eine an der Starterbatterie, eine auf der Seite der Bordbatterie."),
+            ("Welchen Kabelquerschnitt braucht ein 50-A-Ladebooster?",
+             "Im Plan 16 mm² für Plus und Minus. Ist der Weg von der Starterbatterie zum Ladebooster länger als 3 m, wird die Plusleitung in 25 mm² bis zu einer kleinen Busbar vor dem Booster verlegt und von dort mit 16 mm² angeschlossen."),
+            ("Muss das Trennrelais deaktiviert werden?",
+             "Ja. Sonst verbindet das Trennrelais Starter- und Bordbatterie direkt und umgeht den Ladebooster. Bei älteren Elektroblöcken wird das D+-Signal am Trennrelais abgeklemmt, bei modernen per Schalter auf Ladebooster-Betrieb umgestellt. Eingriffe in den Elektroblock können die Herstellergarantie berühren."),
+            ("Reicht meine Lichtmaschine für 50 A?",
+             "An einer 180- oder 200-A-Lichtmaschine sind 50 A gut möglich. Bei 110 oder 140 A begrenzt du den Eingangsstrom des Orion XS in der App, meist auf 20 bis 30 A."),
+            ("Was steht im fertigen Schaltplan?",
+             "Jede Leitung mit Querschnitt und Länge, jede Sicherung und jeder Kabelschuh einzeln, die Einstellungen für Ladebooster, Laderegler, Batteriewächter und gegebenenfalls Wechselrichter sowie eine Materialliste mit Links."),
+        ]),
     ("booster", 70): dict(
         datei="ladebooster-70a",
         title="Schaltpläne Wohnmobil mit 70 A Ladebooster",

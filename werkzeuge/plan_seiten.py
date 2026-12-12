@@ -475,6 +475,11 @@ def plan_seite(akku, wr, gruppe, alle_gruppen):
 
 
 # ---------- Übersichtsseite ----------
+def kurzname(u):
+    """Kurzer Name für Listen und Breadcrumb (Standard: die H1)."""
+    return u.get("kurz", u["h1"])
+
+
 def uebersicht_seite(art, wert, gruppen):
     u = T.UEBERSICHT[(art, wert)]
     url = f"/schaltplan/{u['datei']}.html"
@@ -501,14 +506,60 @@ def uebersicht_seite(art, wert, gruppen):
         karten.append(karte(p, titel, f"{p['preis']} · {p['seiten']} Seiten · {len(g)} Varianten", seite_url(a, w) + hash_))
 
     andere = [v for (k, _), v in T.UEBERSICHT.items() if v is not u]
-    andere_html = "".join(f'<li><a href="/schaltplan/{v["datei"]}.html">{e(v["h1"].replace("Schaltpläne mit ", "").replace("Schaltplan mit ", ""))}</a></li>' for v in andere)
-    teile = [("Startseite", "/"), ("Stromlaufpläne", "/stromlaufplaene.html"), (u["h1"], url)]
-    schema = {"@context": "https://schema.org", "@graph": [
+    andere_html = "".join(f'<li><a href="/schaltplan/{v["datei"]}.html">{e(kurzname(v).replace("Schaltpläne mit ", "").replace("Schaltplan mit ", ""))}</a></li>' for v in andere)
+    teile = [("Startseite", "/"), ("Stromlaufpläne", "/stromlaufplaene.html"), (kurzname(u), url)]
+    graph = [
         {"@type": "CollectionPage", "@id": f"{BASIS}{url}", "name": u["title"], "description": u["desc"], "inLanguage": "de-DE",
          "mainEntity": {"@type": "ItemList", "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": BASIS + seite_url(a, w)} for i, (a, w) in enumerate(sorted(treffer))]}},
-        breadcrumb_schema(teile)]}
+        breadcrumb_schema(teile)]
+    if u.get("faq"):
+        graph.append({"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in u["faq"]]})
+    schema = {"@context": "https://schema.org", "@graph": graph}
     erstes = gruppen[sorted(treffer)[0]][0]
+    zusatz_oben, zusatz_unten, karten_titel = "", "", ""
+    if u.get("kurzantwort") or u.get("abschnitte") or u.get("faq"):
+        # Links im Fließtext sichtbar machen (nur auf Übersichten mit Zusatzinhalt)
+        zusatz_oben += '<style>.sp-text a:not(.btn),.sp-panel a:not(.btn),.sp-werte a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}.sp-text h3{margin:22px 0 6px}#plaene{scroll-margin-top:90px}</style>'
+    if u.get("kurzantwort"):
+        zeilen = "".join(f"<tr><th>{e(k)}</th><td>{v}</td></tr>" for k, v in u["kurzantwort"])
+        zusatz_oben += f"""
+          <div class="sp-panel" style="margin-top:22px;max-width:860px">
+            <h2 style="font-size:1.15rem;margin:0 0 10px">{e(u.get("kurz_titel", "Kurz und knapp"))}</h2>
+            <table class="sp-werte">{zeilen}</table>
+            {u.get("kurz_fuss", "")}
+          </div>"""
+    if u.get("bild"):
+        (ba, bw), bs, btext = u["bild"]
+        bp = next(x for x in gruppen[(ba, bw)] if (x["solar"], x["booster"]) == ((STANDARD[0], wert) if art == "booster" else STANDARD))
+        zusatz_unten += f"""
+      <section class="blog-section" style="padding-top:8px">
+        <div class="wrap sp-top">
+          <a href="{seite_url(ba, bw)}{hash_}" style="display:block"><img src="/assets/stromlaufplaene/{slug(bp)}/{bs}.webp?v={BILD_V}" width="1200" height="600" alt="{e(btext)}" loading="lazy" style="width:100%;height:auto;border-radius:12px;background:#fff;border:1px solid var(--line-2)"></a>
+          <div>{u.get("bild_text", "")}</div>
+        </div>
+      </section>"""
+    for h, html_ in u.get("abschnitte", []):
+        zusatz_unten += f"""
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>{e(h)}</h2>
+          {html_}
+        </div>
+      </section>"""
+    if u.get("karten_titel"):
+        karten_titel = f'<h2>{e(u["karten_titel"])}</h2>'
+    faq_html = ""
+    if u.get("faq"):
+        fragen = "".join(f"<h3>{e(q)}</h3><p>{a}</p>" for q, a in u["faq"])
+        faq_html = f"""
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>Häufige Fragen</h2>
+          {fragen}
+        </div>
+      </section>"""
     body = f"""
   <main>
     <article>
@@ -517,14 +568,14 @@ def uebersicht_seite(art, wert, gruppen):
           {breadcrumb_html(teile)}
           <span class="eyebrow">Fertig verdrahtet · PDF mit Materialliste</span>
           <h1>{e(u["h1"])}</h1>
-          <div class="blog-lead sp-text">{u["text"]}</div>
+          <div class="blog-lead sp-text">{u["text"]}</div>{zusatz_oben}
         </div>
-      </section>
-      <section class="blog-section" style="padding-top:8px">
+      </section>{zusatz_unten}
+      <section class="blog-section" style="padding-top:8px"{' id="plaene"' if karten_titel else ''}>
         <div class="wrap">
-          <div class="sp-grid">{"".join(karten)}</div>
+          {karten_titel}<div class="sp-grid">{"".join(karten)}</div>
         </div>
-      </section>
+      </section>{faq_html}
       <section class="blog-section blog-section-alt">
         <div class="wrap">
           <h2>Weitere Übersichten</h2>
@@ -547,12 +598,13 @@ def uebersicht_seite(art, wert, gruppen):
 
 
 # ---------- Sitemap ----------
-def sitemap(urls):
+def sitemap(urls, geaendert):
     pfad = SITE / "sitemap.xml"
     xml = pfad.read_text(encoding="utf-8")
+    alt = dict(re.findall(r"<loc>" + re.escape(BASIS) + r"(/schaltplan/[^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>", xml))
     xml = re.sub(r"\s*<!-- PLAN-SEITEN START -->.*?<!-- PLAN-SEITEN ENDE -->", "", xml, flags=re.S)
     block = "\n  <!-- PLAN-SEITEN START -->" + "".join(
-        f"\n  <url>\n    <loc>{BASIS}{u}</loc>\n    <lastmod>{HEUTE}</lastmod>\n  </url>" for u in urls) + "\n  <!-- PLAN-SEITEN ENDE -->"
+        f"\n  <url>\n    <loc>{BASIS}{u}</loc>\n    <lastmod>{HEUTE if u in geaendert or u not in alt else alt[u]}</lastmod>\n  </url>" for u in urls) + "\n  <!-- PLAN-SEITEN ENDE -->"
     xml = xml.replace("\n</urlset>", block + "\n</urlset>")
     pfad.write_text(xml, encoding="utf-8")
 
@@ -569,7 +621,7 @@ def links_im_planfinder(gruppen):
         li = "".join(f'<li><a href="{seite_url(akku, w)}">{e(T.SEITEN[(akku, w)]["kurz"])}</a></li>'
                      for w in sorted(w for k, w in gruppen if k == akku))
         zeilen.append(f'<h3 style="margin:18px 0 8px;font-size:1rem">{akku} Ah LiFePO4</h3><ul class="sp-links">{li}</ul>')
-    ueb = "".join(f'<li><a href="/schaltplan/{u["datei"]}.html">{e(u["h1"])}</a></li>' for u in T.UEBERSICHT.values())
+    ueb = "".join(f'<li><a href="/schaltplan/{u["datei"]}.html">{e(kurzname(u))}</a></li>' for u in T.UEBERSICHT.values())
     block = f"""{a}
       <section class="blog-section" id="nach-akku">
         <style>.sp-links{{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}}.sp-links a{{display:inline-block;padding:7px 13px;border-radius:999px;border:1px solid var(--line-2);color:var(--text-2);text-decoration:none;font-size:.9rem}}.sp-links a:hover{{border-color:rgba(230,178,0,.55);color:#fff}}</style>
@@ -600,15 +652,22 @@ def main():
             sys.exit(f"Gruppe {k} hat nicht die 6, 8 oder 12 erwarteten Varianten")
 
     ORDNER.mkdir(exist_ok=True)
-    urls = []
+    urls, geaendert = [], set()
+
+    def schreibe(datei, inhalt, url):
+        pfad = ORDNER / datei
+        if not pfad.exists() or pfad.read_text(encoding="utf-8") != inhalt:
+            pfad.write_text(inhalt, encoding="utf-8")
+            geaendert.add(url)
+        urls.append(url)
+
     for (a, w) in sorted(gruppen):
-        (ORDNER / seite_datei(a, w)).write_text(plan_seite(a, w, gruppen[(a, w)], gruppen), encoding="utf-8")
-        urls.append(seite_url(a, w))
+        schreibe(seite_datei(a, w), plan_seite(a, w, gruppen[(a, w)], gruppen), seite_url(a, w))
     for (art, wert) in T.UEBERSICHT:
         u = T.UEBERSICHT[(art, wert)]
-        (ORDNER / f"{u['datei']}.html").write_text(uebersicht_seite(art, wert, gruppen), encoding="utf-8")
-        urls.append(f"/schaltplan/{u['datei']}.html")
-    sitemap(urls)
+        schreibe(f"{u['datei']}.html", uebersicht_seite(art, wert, gruppen), f"/schaltplan/{u['datei']}.html")
+    sitemap(urls, geaendert)
+    print("Geändert:", ", ".join(sorted(geaendert)) or "nichts")
     links_im_planfinder(gruppen)
     print(f"{len(gruppen)} Plan-Seiten + {len(T.UEBERSICHT)} Übersichten in /schaltplan/ erzeugt, Sitemap: {len(urls)} Einträge")
 

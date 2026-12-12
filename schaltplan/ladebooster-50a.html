@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Schaltpläne Wohnmobil mit 50 A Ladebooster | VoltKompass</title>
-  <meta name="description" content="Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.">
+  <title>Ladebooster 50 A anschließen: Kabel, Sicherung &amp; Schaltplan fürs Wohnmobil | VoltKompass</title>
+  <meta name="description" content="50-A-Ladebooster im Wohnmobil anschließen: 16 mm² Plusleitung, 80-A-MIDI-Sicherung auf beiden Plusseiten, D+ mit 1,5 mm², bei mehr als 3 m Leitungsweg 25 mm². Dazu fertige Schaltpläne mit LiFePO4 100 bis 640 Ah.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://voltkompass.com/schaltplan/ladebooster-50a.html">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="VoltKompass">
-  <meta property="og:title" content="Schaltpläne Wohnmobil mit 50 A Ladebooster">
-  <meta property="og:description" content="Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.">
+  <meta property="og:title" content="Ladebooster 50 A anschließen: Kabel, Sicherung &amp; Schaltplan fürs Wohnmobil">
+  <meta property="og:description" content="50-A-Ladebooster im Wohnmobil anschließen: 16 mm² Plusleitung, 80-A-MIDI-Sicherung auf beiden Plusseiten, D+ mit 1,5 mm², bei mehr als 3 m Leitungsweg 25 mm². Dazu fertige Schaltpläne mit LiFePO4 100 bis 640 Ah.">
   <meta property="og:url" content="https://voltkompass.com/schaltplan/ladebooster-50a.html">
   <meta property="og:image" content="https://voltkompass.com/assets/stromlaufplaene/plan-solar100-booster30-akku100.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -33,8 +33,8 @@
     {
       "@type": "CollectionPage",
       "@id": "https://voltkompass.com/schaltplan/ladebooster-50a.html",
-      "name": "Schaltpläne Wohnmobil mit 50 A Ladebooster",
-      "description": "Wohnmobil-Schaltpläne mit 50-A-Ladebooster: zwei 80-A-MIDI-Sicherungen, 16 mm² und D+-Leitung, mit LiFePO4 100 bis 640 Ah, Solar und optional Wechselrichter.",
+      "name": "Ladebooster 50 A anschließen: Kabel, Sicherung & Schaltplan fürs Wohnmobil",
+      "description": "50-A-Ladebooster im Wohnmobil anschließen: 16 mm² Plusleitung, 80-A-MIDI-Sicherung auf beiden Plusseiten, D+ mit 1,5 mm², bei mehr als 3 m Leitungsweg 25 mm². Dazu fertige Schaltpläne mit LiFePO4 100 bis 640 Ah.",
       "inLanguage": "de-DE",
       "mainEntity": {
         "@type": "ItemList",
@@ -139,6 +139,51 @@
           "item": "https://voltkompass.com/schaltplan/ladebooster-50a.html"
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Welche Sicherung gehört zwischen Ladebooster und Batterie?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Beim 50-A-Ladebooster sitzt auf beiden Plusseiten eine 80-A-MIDI-Sicherung: eine an der Starterbatterie, eine auf der Seite der Bordbatterie."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Welchen Kabelquerschnitt braucht ein 50-A-Ladebooster?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Im Plan 16 mm² für Plus und Minus. Ist der Weg von der Starterbatterie zum Ladebooster länger als 3 m, wird die Plusleitung in 25 mm² bis zu einer kleinen Busbar vor dem Booster verlegt und von dort mit 16 mm² angeschlossen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Muss das Trennrelais deaktiviert werden?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Sonst verbindet das Trennrelais Starter- und Bordbatterie direkt und umgeht den Ladebooster. Bei älteren Elektroblöcken wird das D+-Signal am Trennrelais abgeklemmt, bei modernen per Schalter auf Ladebooster-Betrieb umgestellt. Eingriffe in den Elektroblock können die Herstellergarantie berühren."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Reicht meine Lichtmaschine für 50 A?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An einer 180- oder 200-A-Lichtmaschine sind 50 A gut möglich. Bei 110 oder 140 A begrenzt du den Eingangsstrom des Orion XS in der App, meist auf 20 bis 30 A."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was steht im fertigen Schaltplan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jede Leitung mit Querschnitt und Länge, jede Sicherung und jeder Kabelschuh einzeln, die Einstellungen für Ladebooster, Laderegler, Batteriewächter und gegebenenfalls Wechselrichter sowie eine Materialliste mit Links."
+          }
+        }
+      ]
     }
   ]
 }
@@ -227,13 +272,48 @@
         <div class="wrap">
           <nav class="blog-breadcrumb" aria-label="Breadcrumb"><a href="/">Startseite</a><span>/</span><a href="/stromlaufplaene.html">Stromlaufpläne</a><span>/</span><span>Schaltpläne mit 50-A-Ladebooster</span></nav>
           <span class="eyebrow">Fertig verdrahtet · PDF mit Materialliste</span>
-          <h1>Schaltpläne mit 50-A-Ladebooster</h1>
-          <div class="blog-lead sp-text"><p>Der 50-A-Ladebooster lädt während der Fahrt deutlich mehr nach und passt besonders zu großen Akkus. Im Plan ist er mit zwei 80-A-MIDI-Sicherungen und 16 mm² angeschlossen; ist der Weg von der Starterbatterie länger als 3 m, zeigt der Plan die Lösung mit 25 mm². Dazu hat er eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt der Ladebooster sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Ob deine Lichtmaschine das schafft, steht im Beitrag <a href="/ladebooster-lichtmaschine.html">Ladebooster und Lichtmaschine</a>.</p></div>
+          <h1>Ladebooster 50 A im Wohnmobil anschließen: Kabel, Sicherung und Schaltplan</h1>
+          <div class="blog-lead sp-text"><p>Ein 50-A-Ladebooster wird mit <b>16 mm²</b> angeschlossen und auf <b>beiden Plusseiten mit 80 A MIDI</b> abgesichert. Ist der Weg von der Starterbatterie zum Ladebooster länger als 3 m, verlegst du die Plusleitung in 25 mm². Das Trennrelais am Elektroblock muss deaktiviert werden. Die Werte stammen aus meinen fertigen Schaltplänen mit dem Victron Orion XS 12/12-50A.</p></div><style>.sp-text a:not(.btn),.sp-panel a:not(.btn),.sp-werte a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}.sp-text h3{margin:22px 0 6px}#plaene{scroll-margin-top:90px}</style>
+          <div class="sp-panel" style="margin-top:22px;max-width:860px">
+            <h2 style="font-size:1.15rem;margin:0 0 10px">Die Werte aus dem Plan</h2>
+            <table class="sp-werte"><tr><th>Starterbatterie → Ladebooster</th><td>16 mm² Plus, abgesichert mit 80 A MIDI</td></tr><tr><th>Leitungsweg länger als 3 m</th><td>Plusleitung in 25 mm² bis zu einer kleinen Busbar kurz vor dem Ladebooster, von dort ein kurzes Stück 16 mm² in den Booster (25 mm² passt nicht in die Klemme des Orion XS 50 A)</td></tr><tr><th>Ladebooster → Bordbatterie</th><td>16 mm² Plus, abgesichert mit 80 A MIDI</td></tr><tr><th>Minus</th><td>16 mm²</td></tr><tr><th>Zündungssignal</th><td>D+ mit 1,5 mm²</td></tr><tr><th>Trennrelais im Elektroblock</th><td>deaktivieren, sonst umgeht es den Ladebooster</td></tr></table>
+            <p style="margin:10px 0 0;font-size:.85rem;color:var(--text-2)">Beispielwerte aus dem Plan. Herstellerangaben haben Vorrang. Querschnitt für deine Leitungslänge prüfen: <a href="/kabelquerschnitt-wohnmobil-kabelrechner.html">Kabelrechner</a> · <a href="/sicherung-kabel-wohnmobil-sicherungsrechner.html">Sicherungsrechner</a></p>
+          </div>
         </div>
       </section>
       <section class="blog-section" style="padding-top:8px">
+        <div class="wrap sp-top">
+          <a href="/schaltplan/wohnmobil-200ah-lifepo4-2000w-wechselrichter.html#solar200-booster50" style="display:block"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-2000w/4.webp?v=3" width="1200" height="600" alt="Teilplan Ladebooster 50 A: Starterbatterie, zwei 80-A-MIDI-Sicherungen, Orion XS 50 A und Verteiler (Vorschau)" loading="lazy" style="width:100%;height:auto;border-radius:12px;background:#fff;border:1px solid var(--line-2)"></a>
+          <div><h2 style="margin-top:0">So sieht der Teilplan Ladebooster aus</h2><p>Im fertigen Plan hat der Ladebooster eine eigene Seite: jede Leitung mit Querschnitt und Länge, beide Sicherungen, alle Kabelschuhe mit Bolzengröße, die D+-Leitung und die Einstellungen für den Orion XS. Dazu die Hinweise zum Trennrelais und zur Lösung mit 25 mm² bei langem Leitungsweg.</p><p><a class="btn btn-primary" href="#plaene">Passenden Plan wählen</a></p></div>
+        </div>
+      </section>
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>Passt ein 50-A-Ladebooster zu deiner Lichtmaschine?</h2>
+          <p>Die Lichtmaschine setzt die Grenze, nicht der Akku. Als grobe Faustregel nutze ich höchstens rund 40 Prozent ihres Nennstroms für den Ladebooster. An einer 180- oder 200-A-Lichtmaschine sind 50 A gut möglich. Bei 110 oder 140 A bleiben meist nur 20 bis 30 A übrig.</p><p>Dann musst du nicht zum kleineren Gerät greifen: Den Orion XS stellst du per App am Eingang von 1 bis 50 A ein. Auf 35 A begrenzt belastet er die Lichtmaschine wie ein 30-A-Booster, liefert wegen des besseren Wirkungsgrads aber rund 33,5 A in die Bordbatterie. Den Rechenweg zeige ich in <a href="/ladebooster-lichtmaschine.html">Ladebooster und Lichtmaschine</a> und <a href="/ladebooster-30a-oder-50a-wirkungsgrad.html">30 A oder 50 A Ladebooster</a>.</p>
+        </div>
+      </section>
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>Ladebooster für LiFePO4 einstellen</h2>
+          <p>Für LiFePO4 stellst du im Plan 14,2 V Ladespannung und 13,5 V Erhaltung ein, die Ausgleichsladung bleibt aus. Gleiche die Ladespannung immer mit dem Datenblatt deines Akkus ab und nutze am Laderegler dieselben Spannungen. Die komplette Einstellliste für den Orion XS steht im Plan.</p><p>Zusätzlich hat der Orion XS eine Starterbatterie-Ladefunktion: Ist die Starterbatterie zu schwach, lädt er sie per App 15 Minuten lang mit max. 25 A aus dem Wohnraum-Akku. Alles zu Auswahl, Einbauort und Inbetriebnahme steht im Ratgeber <a href="/ladebooster-wohnmobil.html">Ladebooster im Wohnmobil</a>.</p>
+        </div>
+      </section>
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>Welcher Akku passt zum 50-A-Ladebooster?</h2>
+          <p>Den 50-A-Ladebooster gibt es in meinen Plänen mit allen vier Akkugrößen. Der Ladestrom darf den maximalen Ladestrom deines Akkus laut Hersteller nicht überschreiten.</p><div class="sp-tabelle"><table class="sp-werte"><tr><th>100 Ah LiFePO4</th><td><a href="/schaltplan/akku-100ah.html">8 Pläne mit 50 A</a></td></tr><tr><th>200 Ah LiFePO4</th><td><a href="/schaltplan/akku-200ah.html">16 Pläne mit 50 A</a></td></tr><tr><th>320 Ah LiFePO4</th><td><a href="/schaltplan/akku-320ah.html">16 Pläne mit 50 A</a></td></tr><tr><th>640 Ah LiFePO4</th><td><a href="/schaltplan/akku-640ah.html">20 Pläne mit 50 A</a></td></tr></table></div>
+        </div>
+      </section>
+      <section class="blog-section" style="padding-top:8px" id="plaene">
         <div class="wrap">
-          <div class="sp-grid"><a class="sp-card" href="/schaltplan/wohnmobil-100ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku100.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 100 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>100 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 8 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-100ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku100-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 100 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>100 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 8 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>200 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>320 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>640 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-3000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-3000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 3000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 3000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a></div>
+          <h2>Alle Schaltpläne mit 50-A-Ladebooster</h2><div class="sp-grid"><a class="sp-card" href="/schaltplan/wohnmobil-100ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku100.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 100 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>100 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 8 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-100ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku100-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 100 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>100 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 8 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>200 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-200ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku200-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 200 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>200 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>320 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-320ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku320-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 320 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>320 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-12v-ohne-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4, reine 12-V-Anlage" loading="lazy"><h3>640 Ah LiFePO4, reine 12-V-Anlage</h3><span>15 € · 7 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-1000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-1000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 1000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 1000-W-Wechselrichter</h3><span>17 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-1500w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-1500w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 1500-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 1500-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-2000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-2000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 2000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 2000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a><a class="sp-card" href="/schaltplan/wohnmobil-640ah-lifepo4-3000w-wechselrichter.html#solar200-booster50"><img src="/assets/stromlaufplaene/plan-solar200-booster50-akku640-3000w.webp?v=3" width="1200" height="600" alt="Vorschau Schaltplan 640 Ah LiFePO4 und 3000-W-Wechselrichter" loading="lazy"><h3>640 Ah LiFePO4 und 3000-W-Wechselrichter</h3><span>18 € · 8 Seiten · 12 Varianten</span></a></div>
+        </div>
+      </section>
+      <section class="blog-section">
+        <div class="wrap sp-text">
+          <h2>Häufige Fragen</h2>
+          <h3>Welche Sicherung gehört zwischen Ladebooster und Batterie?</h3><p>Beim 50-A-Ladebooster sitzt auf beiden Plusseiten eine 80-A-MIDI-Sicherung: eine an der Starterbatterie, eine auf der Seite der Bordbatterie.</p><h3>Welchen Kabelquerschnitt braucht ein 50-A-Ladebooster?</h3><p>Im Plan 16 mm² für Plus und Minus. Ist der Weg von der Starterbatterie zum Ladebooster länger als 3 m, wird die Plusleitung in 25 mm² bis zu einer kleinen Busbar vor dem Booster verlegt und von dort mit 16 mm² angeschlossen.</p><h3>Muss das Trennrelais deaktiviert werden?</h3><p>Ja. Sonst verbindet das Trennrelais Starter- und Bordbatterie direkt und umgeht den Ladebooster. Bei älteren Elektroblöcken wird das D+-Signal am Trennrelais abgeklemmt, bei modernen per Schalter auf Ladebooster-Betrieb umgestellt. Eingriffe in den Elektroblock können die Herstellergarantie berühren.</p><h3>Reicht meine Lichtmaschine für 50 A?</h3><p>An einer 180- oder 200-A-Lichtmaschine sind 50 A gut möglich. Bei 110 oder 140 A begrenzt du den Eingangsstrom des Orion XS in der App, meist auf 20 bis 30 A.</p><h3>Was steht im fertigen Schaltplan?</h3><p>Jede Leitung mit Querschnitt und Länge, jede Sicherung und jeder Kabelschuh einzeln, die Einstellungen für Ladebooster, Laderegler, Batteriewächter und gegebenenfalls Wechselrichter sowie eine Materialliste mit Links.</p>
         </div>
       </section>
       <section class="blog-section blog-section-alt">
