@@ -43,15 +43,20 @@ export default async (req) => {
     const von = url.searchParams.get("von") || "0000-00-00";
     const bis = url.searchParams.get("bis") || "9999-99-99";
     async function lese(st) {
+      // Einträge parallel lesen (nacheinander dauerte es bei 7 Tagen > 30 s -> 502)
       const { blobs } = await st.list();
-      const liste = [];
-      for (const b of blobs) {
-        const tag = b.key.slice(0, 10);
-        if (tag < von || tag > bis) continue;
-        const d = await st.get(b.key, { type: "json" });
-        if (d) liste.push({ id: b.key, tag, ...d });
+      const keys = blobs.map((b) => b.key).filter((k) => { const t = k.slice(0, 10); return t >= von && t <= bis; });
+      const liste = new Array(keys.length);
+      let i = 0;
+      async function arbeiter() {
+        while (i < keys.length) {
+          const n = i++;
+          const d = await st.get(keys[n], { type: "json" }).catch(() => null);
+          if (d) liste[n] = { id: keys[n], tag: keys[n].slice(0, 10), ...d };
+        }
       }
-      return liste;
+      await Promise.all(Array.from({ length: 48 }, arbeiter));
+      return liste.filter(Boolean);
     }
     const [klicks, aufrufe] = await Promise.all([lese(store), lese(aufrufStore)]);
     return Response.json({ anzahl: klicks.length, klicks, aufrufeAnzahl: aufrufe.length, aufrufe },
